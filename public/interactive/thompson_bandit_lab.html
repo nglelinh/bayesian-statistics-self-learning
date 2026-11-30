@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Thompson Sampling Bandit Lab</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  body { margin: 0; padding: 14px; background: #fafbfc; color: #1b2430; }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; }
+  h2 { margin: 0 0 8px 0; font-size: 16px; color: #111827; }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 10px; font-size: 13px; }
+  .ctrl { display: flex; align-items: center; gap: 6px; }
+  button { background: #1f4e79; color: #fff; border: none; padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 600; }
+  button:hover { background: #163a5a; }
+  button.sec { background: #e2e8f0; color: #1e293b; }
+  button.sec:hover { background: #cbd5e1; }
+  canvas { width: 100%; height: 340px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; display: block; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; font-size: 13px; color: #334155; }
+  .badge { background: #eef2ff; color: #1e3a8a; padding: 3px 8px; border-radius: 6px; font-weight: 600; }
+</style></head><body>
+<div class="card">
+  <h2>Thompson Sampling Multi-Armed Bandit (Tỷ lệ thực ẩn: A=12%, B=22%, C=8%)</h2>
+  <div class="controls">
+    <button id="step1">+1 Lượt</button>
+    <button id="step25">+25 Lượt</button>
+    <button id="step200">+200 Lượt</button>
+    <button id="resetBtn" class="sec">Reset</button>
+  </div>
+  <canvas id="cv" width="840" height="350"></canvas>
+  <div class="stats" id="stats"></div>
+</div>
+<script>
+const cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+const TRUE_P = [0.12, 0.22, 0.08], NAMES = ['Nhánh A', 'Nhánh B', 'Nhánh C'], COLS = ['#1f4e79', '#ed7d31', '#16a34a'];
+let a = [1, 1, 1], b = [1, 1, 1], pulls = [0, 0, 0], wins = [0, 0, 0], lastPick = -1, lastDraws = [];
+
+function gammaSample(shape) {
+  if (shape < 1) return gammaSample(shape + 1) * Math.pow(Math.random(), 1 / shape);
+  const d = shape - 1/3, c = 1 / Math.sqrt(9 * d);
+  while (true) {
+    let x, v;
+    do {
+      x = Math.sqrt(-2*Math.log(Math.random()+1e-9))*Math.cos(2*Math.PI*Math.random());
+      v = 1 + c * x;
+    } while (v <= 0);
+    v = v*v*v;
+    const u = Math.random();
+    if (u < 1 - 0.0331*x*x*x*x || Math.log(u) < 0.5*x*x + d*(1 - v + Math.log(v))) return d * v;
+  }
+}
+function betaSample(al, be) { const x = gammaSample(al), y = gammaSample(be); return x / (x + y); }
+function logGamma(z) {
+  const g = 7, p = [0.99999999999980993,676.5203681218851,-1259.1392167224028,771.32342877765313,-176.61502916214059,12.507343278686905,-0.13857109526572012,9.9843695780195716e-6,1.5056327351493116e-7];
+  if (z < 0.5) return Math.log(Math.PI / Math.sin(Math.PI * z)) - logGamma(1 - z);
+  z -= 1; let x = p[0]; for (let i = 1; i < g + 2; i++) x += p[i] / (z + i);
+  const t = z + g + 0.5;
+  return 0.5*Math.log(2*Math.PI) + (z + 0.5)*Math.log(t) - t + Math.log(x);
+}
+function betaPdf(x, al, be) {
+  if (x <= 0 || x >= 1) return 0;
+  return Math.exp((al-1)*Math.log(x) + (be-1)*Math.log(1-x) - (logGamma(al) + logGamma(be) - logGamma(al+be)));
+}
+function run(n) {
+  for (let i = 0; i < n; i++) {
+    lastDraws = [0,1,2].map(k => betaSample(a[k], b[k]));
+    const pick = lastDraws.indexOf(Math.max(...lastDraws));
+    lastPick = pick;
+    const reward = Math.random() < TRUE_P[pick] ? 1 : 0;
+    pulls[pick]++; wins[pick] += reward;
+    a[pick] += reward; b[pick] += (1 - reward);
+  }
+  draw();
+}
+function draw() {
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  const xs = Array.from({length: 180}, (_, i) => 0.002 + i * 0.48 / 179);
+  const curves = [0,1,2].map(k => xs.map(x => betaPdf(x, a[k], b[k])));
+  const yMax = Math.max(4, ...curves.flat()) * 1.1;
+  const tx = x => 45 + (x / 0.5) * (cv.width - 65);
+  const ty = y => cv.height - 28 - (y / yMax) * (cv.height - 48);
+
+  [0,1,2].forEach(k => {
+    ctx.strokeStyle = COLS[k]; ctx.lineWidth = (k === lastPick ? 3.2 : 2.0);
+    ctx.beginPath();
+    xs.forEach((x, i) => i ? ctx.lineTo(tx(x), ty(curves[k][i])) : ctx.moveTo(tx(x), ty(curves[k][i])));
+    ctx.stroke();
+    ctx.fillStyle = COLS[k];
+    ctx.fillText(`${NAMES[k]}: Beta(${a[k]},${b[k]}) | kéo ${pulls[k]}`, 58 + k*245, 22);
+  });
+  const tot = pulls.reduce((s,v)=>s+v, 0);
+  document.getElementById('stats').innerHTML = `<span class="badge">Tổng lượt: ${tot}</span>` +
+    [0,1,2].map(k => `<span class="badge" style="color:${COLS[k]}">${NAMES[k]}: ${wins[k]}/${pulls[k]} (${pulls[k]?(100*wins[k]/pulls[k]).toFixed(1):'0.0'}%)</span>`).join('');
+}
+document.getElementById('step1').onclick = () => run(1);
+document.getElementById('step25').onclick = () => run(25);
+document.getElementById('step200').onclick = () => run(200);
+document.getElementById('resetBtn').onclick = () => { a=[1,1,1]; b=[1,1,1]; pulls=[0,0,0]; wins=[0,0,0]; lastPick=-1; draw(); };
+run(30);
+</script></body></html>

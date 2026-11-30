@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>GP Kernel Lab</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  body { margin: 0; padding: 14px; background: #fafbfc; color: #1b2430; }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; }
+  h2 { margin: 0 0 8px 0; font-size: 16px; color: #111827; }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 10px; font-size: 13px; }
+  .ctrl { display: flex; align-items: center; gap: 6px; }
+  button { background: #1f4e79; color: #fff; border: none; padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 600; }
+  button:hover { background: #163a5a; }
+  button.sec { background: #e2e8f0; color: #1e293b; }
+  button.sec:hover { background: #cbd5e1; }
+  canvas { width: 100%; height: 340px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; display: block; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; font-size: 13px; color: #334155; }
+  .badge { background: #eef2ff; color: #1e3a8a; padding: 3px 8px; border-radius: 6px; font-weight: 600; }
+</style></head><body>
+<div class="card">
+  <h2>Gaussian Process Kernel &amp; Posterior Explorer (Click trên đồ thị để thêm điểm dữ liệu)</h2>
+  <div class="controls">
+    <label class="ctrl">Length-scale ℓ: <input id="ell" type="range" min="0.3" max="3.0" step="0.1" value="1.1"><span id="ellV">1.1</span></label>
+    <label class="ctrl">Noise σₙ: <input id="sig" type="range" min="0.02" max="0.6" step="0.02" value="0.12"><span id="sigV">0.12</span></label>
+    <label class="ctrl">Kernel: <select id="kern"><option value="rbf">RBF (Smooth)</option><option value="matern">Matérn 3/2 (Rougher)</option></select></label>
+    <button id="resetBtn" class="sec">Reset điểm mẫu</button>
+    <button id="clearBtn" class="sec">Xóa hết (xem Prior)</button>
+  </div>
+  <canvas id="cv" width="840" height="360"></canvas>
+  <div class="stats" id="stats"></div>
+</div>
+<script>
+const cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+let pts = [[1.2, 0.9], [3.1, 0.1], [5.2, -0.9], [7.5, 0.8], [8.8, 0.5]];
+const xs = Array.from({length: 120}, (_, i) => i * 10 / 119);
+
+function kfn(a, b, ell, type) {
+  const d = Math.abs(a - b);
+  if (type === 'matern') { const r = Math.sqrt(3)*d/ell; return (1 + r)*Math.exp(-r); }
+  return Math.exp(-0.5 * (d*d) / (ell*ell));
+}
+function solve(A, b) {
+  const n = A.length;
+  const M = A.map((r, i) => [...r, b[i]]);
+  for (let i = 0; i < n; i++) {
+    let p = i;
+    for (let r = i+1; r < n; r++) if (Math.abs(M[r][i]) > Math.abs(M[p][i])) p = r;
+    [M[i], M[p]] = [M[p], M[i]];
+    const div = M[i][i] || 1e-9;
+    for (let j = i; j <= n; j++) M[i][j] /= div;
+    for (let r = 0; r < n; r++) if (r !== i) {
+      const f = M[r][i];
+      for (let j = i; j <= n; j++) M[r][j] -= f * M[i][j];
+    }
+  }
+  return M.map(r => r[n]);
+}
+function toPx(x, y) {
+  return [45 + (x / 10) * (cv.width - 65), cv.height / 2 - y * 68];
+}
+function draw() {
+  const ell = +document.getElementById('ell').value;
+  const sig = +document.getElementById('sig').value;
+  const kern = document.getElementById('kern').value;
+  document.getElementById('ellV').textContent = ell.toFixed(1);
+  document.getElementById('sigV').textContent = sig.toFixed(2);
+  ctx.clearRect(0, 0, cv.width, cv.height);
+
+  // Grid
+  ctx.strokeStyle = '#eef2f7'; ctx.lineWidth = 1;
+  for (let y = -2; y <= 2; y++) {
+    const [, py] = toPx(0, y);
+    ctx.beginPath(); ctx.moveTo(45, py); ctx.lineTo(cv.width - 20, py); ctx.stroke();
+  }
+
+  const n = pts.length;
+  let mu = xs.map(() => 0), sd = xs.map(() => 1.0);
+  if (n > 0) {
+    const K = Array.from({length: n}, (_, i) => Array.from({length: n}, (_, j) =>
+      kfn(pts[i][0], pts[j][0], ell, kern) + (i === j ? sig*sig + 1e-6 : 0)));
+    const alpha = solve(K, pts.map(p => p[1]));
+    xs.forEach((x, idx) => {
+      const ks = pts.map(p => kfn(x, p[0], ell, kern));
+      mu[idx] = ks.reduce((s, v, j) => s + v * alpha[j], 0);
+      const v = solve(K, ks);
+      const var_x = Math.max(0, 1.0 - ks.reduce((s, val, j) => s + val * v[j], 0));
+      sd[idx] = Math.sqrt(var_x);
+    });
+  }
+
+  // 95% band
+  ctx.fillStyle = 'rgba(59,130,246,0.22)';
+  ctx.beginPath();
+  xs.forEach((x, i) => { const [px, py] = toPx(x, mu[i] + 2*sd[i]); i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); });
+  for (let i = xs.length - 1; i >= 0; i--) { const [px, py] = toPx(xs[i], mu[i] - 2*sd[i]); ctx.lineTo(px, py); }
+  ctx.closePath(); ctx.fill();
+
+  // Mean line
+  ctx.strokeStyle = '#1f4e79'; ctx.lineWidth = 2.5;
+  ctx.beginPath();
+  xs.forEach((x, i) => { const [px, py] = toPx(x, mu[i]); i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); });
+  ctx.stroke();
+
+  // Data points
+  pts.forEach(([x, y]) => {
+    const [px, py] = toPx(x, y);
+    ctx.fillStyle = '#dc2626';
+    ctx.beginPath(); ctx.arc(px, py, 5.5, 0, Math.PI*2); ctx.fill();
+  });
+  document.getElementById('stats').innerHTML = `<span class="badge">Số quan sát: ${n}</span><span class="badge">Max σ(x): ${Math.max(...sd).toFixed(2)}</span><span class="badge">Min σ(x): ${Math.min(...sd).toFixed(2)}</span>`;
+}
+cv.addEventListener('click', (e) => {
+  const r = cv.getBoundingClientRect();
+  const px = (e.clientX - r.left) * (cv.width / r.width);
+  const py = (e.clientY - r.top) * (cv.height / r.height);
+  const x = Math.max(0, Math.min(10, (px - 45) / (cv.width - 65) * 10));
+  const y = Math.max(-2.2, Math.min(2.2, (cv.height / 2 - py) / 68));
+  pts.push([x, y]); draw();
+});
+['ell', 'sig', 'kern'].forEach(id => document.getElementById(id).addEventListener('input', draw));
+document.getElementById('resetBtn').onclick = () => { pts = [[1.2, 0.9], [3.1, 0.1], [5.2, -0.9], [7.5, 0.8], [8.8, 0.5]]; draw(); };
+document.getElementById('clearBtn').onclick = () => { pts = []; draw(); };
+draw();
+</script></body></html>

@@ -67,3 +67,4 @@ explainers/.vite/
 # Python bytecode
 __pycache__/
 *.pyc
+manim/reels/media/

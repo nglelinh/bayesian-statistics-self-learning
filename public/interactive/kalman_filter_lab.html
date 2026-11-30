@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Kalman Filter Lab</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  body { margin: 0; padding: 14px; background: #fafbfc; color: #1b2430; }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; }
+  h2 { margin: 0 0 8px 0; font-size: 16px; color: #111827; }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 10px; font-size: 13px; }
+  .ctrl { display: flex; align-items: center; gap: 6px; }
+  button { background: #1f4e79; color: #fff; border: none; padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 600; }
+  button:hover { background: #163a5a; }
+  button.sec { background: #e2e8f0; color: #1e293b; }
+  button.sec:hover { background: #cbd5e1; }
+  canvas { width: 100%; height: 340px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; display: block; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; font-size: 13px; color: #334155; }
+  .badge { background: #eef2ff; color: #1e3a8a; padding: 3px 8px; border-radius: 6px; font-weight: 600; }
+</style></head><body>
+<div class="card">
+  <h2>1D Kalman Filter Simulator — Cân bằng Động học (Q) và Cảm biến (R)</h2>
+  <div class="controls">
+    <label class="ctrl">Process noise Q: <input id="q" type="range" min="0.02" max="2.0" step="0.02" value="0.2"><span id="qV">0.20</span></label>
+    <label class="ctrl">Sensor noise R: <input id="r" type="range" min="0.2" max="8.0" step="0.2" value="2.4"><span id="rV">2.4</span></label>
+    <button id="stepBtn">+1 Bước</button>
+    <button id="runBtn">Chạy 40 bước</button>
+    <button id="resetBtn" class="sec">Reset</button>
+  </div>
+  <canvas id="cv" width="840" height="360"></canvas>
+  <div class="stats" id="stats"></div>
+</div>
+<script>
+const cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+let trueX = [0], measY = [0], estM = [0], estP = [4.0], lastK = 0;
+function randn() { return Math.sqrt(-2*Math.log(Math.random()+1e-9))*Math.cos(2*Math.PI*Math.random()); }
+function step() {
+  if (trueX.length >= 45) return;
+  const Q = +document.getElementById('q').value, R = +document.getElementById('r').value;
+  const xNew = trueX[trueX.length-1] + 0.8 + randn()*Math.sqrt(Q);
+  const yNew = xNew + randn()*Math.sqrt(R);
+  const mPred = estM[estM.length-1] + 0.8;
+  const pPred = estP[estP.length-1] + Q;
+  const K = pPred / (pPred + R);
+  lastK = K;
+  trueX.push(xNew); measY.push(yNew);
+  estM.push(mPred + K*(yNew - mPred));
+  estP.push((1 - K)*pPred);
+  draw();
+}
+function draw() {
+  document.getElementById('qV').textContent = (+document.getElementById('q').value).toFixed(2);
+  document.getElementById('rV').textContent = (+document.getElementById('r').value).toFixed(1);
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  const T = 45, yMin = -4, yMax = 40;
+  const tx = i => 45 + (i / (T-1)) * (cv.width - 65);
+  const ty = v => cv.height - 25 - ((v - yMin) / (yMax - yMin)) * (cv.height - 45);
+
+  // 95% band
+  ctx.fillStyle = 'rgba(59,130,246,0.22)';
+  ctx.beginPath();
+  estM.forEach((m, i) => { const px = tx(i), py = ty(m + 2*Math.sqrt(estP[i])); i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); });
+  for (let i = estM.length-1; i >= 0; i--) ctx.lineTo(tx(i), ty(estM[i] - 2*Math.sqrt(estP[i])));
+  ctx.closePath(); ctx.fill();
+
+  // True line
+  ctx.strokeStyle = '#111827'; ctx.lineWidth = 2;
+  ctx.beginPath(); trueX.forEach((v, i) => i ? ctx.lineTo(tx(i), ty(v)) : ctx.moveTo(tx(i), ty(v))); ctx.stroke();
+
+  // Kalman line
+  ctx.strokeStyle = '#1f4e79'; ctx.lineWidth = 2.4;
+  ctx.beginPath(); estM.forEach((v, i) => i ? ctx.lineTo(tx(i), ty(v)) : ctx.moveTo(tx(i), ty(v))); ctx.stroke();
+
+  // Measurements
+  measY.forEach((v, i) => { ctx.fillStyle = '#dc2626'; ctx.beginPath(); ctx.arc(tx(i), ty(v), 3.6, 0, Math.PI*2); ctx.fill(); });
+
+  const i = trueX.length - 1;
+  document.getElementById('stats').innerHTML = `<span class="badge">Bước t = ${i}</span><span class="badge">Kalman Gain Kₜ = ${lastK.toFixed(3)}</span><span class="badge">Độ lệch chuẩn hậu nghiệm σₜ = ${Math.sqrt(estP[i]).toFixed(2)}</span>`;
+}
+document.getElementById('stepBtn').onclick = step;
+document.getElementById('runBtn').onclick = () => { while (trueX.length < 45) step(); };
+document.getElementById('resetBtn').onclick = () => { trueX=[0]; measY=[0]; estM=[0]; estP=[4.0]; lastK=0; draw(); };
+['q','r'].forEach(id => document.getElementById(id).addEventListener('input', draw));
+for (let k = 0; k < 15; k++) step();
+</script></body></html>
