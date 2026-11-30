@@ -16,6 +16,23 @@ Trong thống kê Bayes, phân phối Chuẩn giữ hai vai trò tối quan tr�
 
 ---
 
+
+### Video ngắn: Phân phối Normal: Tham số μ, σ & Quy tắc 68–95–99.7
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-04a-normal-mu-sigma.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 1 giây: trượt tâm μ, co hẹp độ lệch chuẩn σ, tô vùng 68–95–99.7%, cộng độ chính xác Normal–Normal và nguyên lý Entropy cực đại.
+
+### Video ngắn: Trực giác CLT: Tại sao tổng lại ra hình Chuông?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-04b-clt-galton-simulation.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 1 giây: mô phỏng trung bình từ n=1, n=2 đến n=10 trên phân phối Đều và Exponential lệch, tốc độ hội tụ 1/√n và định lý Bernstein–von Mises.
+
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ hiểu vai trò của phân phối Normal, diễn giải chính xác hai tham số $$\mu$$ và $$\sigma$$, đồng thời vận dụng trực giác của định lý giới hạn trung tâm (CLT) để giải thích vì sao nhiều đại lượng tổng hợp có dạng gần chuẩn.

@@ -20,3 +20,13 @@ Tất cả 16 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×
 | `ch11_02_bayesopt.py` | `BayesianOptUcb` | `public/videos/reels/bayesian-optimization-ucb.mp4` | 25.5s | `contents/vi/chapter11/_posts/2025-01-11-11_02_bayesian_optimization.md` |
 | `ch11_03_bayesnet.py` | `BayesNetExplainingAway` | `public/videos/reels/bayesian-network-explaining-away.mp4` | 37.1s | `contents/vi/chapter11/_posts/2025-01-11-11_03_bayesian_networks.md` |
 | `ch11_04_bdl.py` | `BdlUncertainty` | `public/videos/reels/bdl-epistemic-aleatoric.mp4` | 31.3s | `contents/vi/chapter11/_posts/2025-01-11-11_04_bayesian_deep_learning.md` |
+| `ch00_01a_sample_space.py` | `SampleSpaceKolmogorov` | `public/videos/reels/ch00-01a-sample-space-kolmogorov.mp4` | 199.6s | `contents/vi/chapter00/_posts/2025-01-02-00_01_probability_basics.md` |
+| `ch00_01b_bayes_screening.py` | `BayesScreening2x2` | `public/videos/reels/ch00-01b-bayes-screening-10k.mp4` | 182.6s | `contents/vi/chapter00/_posts/2025-01-02-00_01_probability_basics.md` |
+| `ch00_02a_bernoulli_tree.py` | `BernoulliToBinomial` | `public/videos/reels/ch00-02a-bernoulli-to-binomial.mp4` | 185.3s | `contents/vi/chapter00/_posts/2025-01-02-00_02_01_bernoulli_binomial.md` |
+| `ch00_02b_beta_binomial_landing.py` | `BetaBinomialLanding` | `public/videos/reels/ch00-02b-beta-binomial-landing.mp4` | 181.6s | `contents/vi/chapter00/_posts/2025-01-02-00_02_01_bernoulli_binomial.md` |
+| `ch00_03a_poisson_process.py` | `PoissonFromBinomial` | `public/videos/reels/ch00-03a-poisson-from-binomial.mp4` | 196.7s | `contents/vi/chapter00/_posts/2025-01-02-00_02_02_poisson_exponential.md` |
+| `ch00_03b_exponential_memoryless.py` | `ExponentialMemoryless` | `public/videos/reels/ch00-03b-exponential-memoryless.mp4` | 181.8s | `contents/vi/chapter00/_posts/2025-01-02-00_02_02_poisson_exponential.md` |
+| `ch00_04a_normal_68_95_997.py` | `NormalCurveParameters` | `public/videos/reels/ch00-04a-normal-mu-sigma.mp4` | 181.2s | `contents/vi/chapter00/_posts/2025-01-02-00_02_03_normal_clt_intuition.md` |
+| `ch00_04b_clt_galton.py` | `GaltonCltIntuition` | `public/videos/reels/ch00-04b-clt-galton-simulation.mp4` | 181.0s | `contents/vi/chapter00/_posts/2025-01-02-00_02_03_normal_clt_intuition.md` |
+| `ch00_05a_beta_pseudocounts.py` | `BetaPseudocounts` | `public/videos/reels/ch00-05a-beta-pseudocounts.mp4` | 182.3s | `contents/vi/chapter00/_posts/2025-01-02-00_02_04_beta_gamma_bayesian.md` |
+| `ch00_05b_gamma_conjugate.py` | `GammaPositiveRate` | `public/videos/reels/ch00-05b-gamma-positive-rate.mp4` | 181.7s | `contents/vi/chapter00/_posts/2025-01-02-00_02_04_beta_gamma_bayesian.md` |

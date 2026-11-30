@@ -16,6 +16,23 @@ Trong thống kê Bayes, Bernoulli và Binomial là **phòng thí nghiệm đầ
 
 ---
 
+
+### Video ngắn: Từ Bernoulli đến Binomial(n, p)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-02a-bernoulli-to-binomial.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 5 giây: từ một phép thử nhị phân sang phân phối Nhị thức n=4, hệ số tổ hợp C(n,k), ảnh hưởng của tham số p và kiểm chứng tổng xác suất bằng 1.
+
+### Video ngắn: Landing Page & Cập nhật Beta–Binomial
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-02b-beta-binomial-landing.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 2 giây: so sánh cùng kỳ vọng 2 với cỡ mẫu khác nhau, cập nhật từ Beta(2,8) qua dữ liệu 6/20 và 56/200, tính bất biến thứ tự và khoảng tin cậy Bayes 95%.
+
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ phân biệt rõ phân phối Bernoulli và Binomial, hiểu cơ chế sinh dữ liệu nối giữa hai phân phối này, và biết cách diễn giải các tham số theo ngôn ngữ thực tế thay vì chỉ đọc công thức.
