@@ -132,11 +132,7 @@ def synth_segment(
     out_wav,
     voice="Algenib",
     models=DEFAULT_MODELS,
-    style_prompt=(
-        "Đọc bằng giọng nam tiếng Việt phổ thông miền Bắc, tự nhiên, rõ ràng, "
-        "truyền cảm và gần gũi như một người thầy đang giảng bài. "
-        "Chỉ đọc nguyên văn phần sau dấu hai chấm: "
-    ),
+    style_prompt="",
 ):
     if os.path.exists(out_wav) and os.path.getsize(out_wav) > 1000:
         return probe_duration(out_wav)
