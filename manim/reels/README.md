@@ -1,6 +1,6 @@
 # Manim Course Reels — Bayesian Statistics
 
-Tất cả 60 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
+Tất cả 65 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
 
 | File | Scene | Video | Thời lượng | Bài học (VI) |
 |---|---|---|---|---|
@@ -64,3 +64,8 @@ Tất cả 60 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×
 | `ch00_21b_parameter_recovery.py` | `ParameterRecoverySbc` | `public/videos/reels/ch00-21b-parameter-recovery.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_19_simulation_for_statistical_intuition.md` |
 | `ch00_22a_calibration.py` | `ProbabilityCalibration` | `public/videos/reels/ch00-22a-calibration.mp4` | 183.9s | `contents/vi/chapter00/_posts/2026-09-16-00_20_modern_applications.md` |
 | `ch00_22b_decision_pipeline.py` | `BayesianDecisionPipeline` | `public/videos/reels/ch00-22b-decision-pipeline.mp4` | 183.9s | `contents/vi/chapter00/_posts/2026-09-16-00_20_modern_applications.md` |
+| `ch00_02c_binomial_where_and_shape.py` | `BinomialWhereAndShape` | `public/videos/reels/ch00-02c-binomial-where-and-shape.mp4` | 67.7s | `contents/vi/chapter00/_posts/2025-01-02-00_02_01_bernoulli_binomial.md` |
+| `ch00_03c_poisson_exp_live_world.py` | `PoissonExpLiveWorld` | `public/videos/reels/ch00-03c-poisson-exp-live-world.mp4` | 46.8s | `contents/vi/chapter00/_posts/2025-01-02-00_02_02_poisson_exponential.md` |
+| `ch00_04c_why_normal_bell_shape.py` | `WhyNormalBellShape` | `public/videos/reels/ch00-04c-why-normal-bell-shape.mp4` | 58.8s | `contents/vi/chapter00/_posts/2025-01-02-00_02_03_normal_clt_intuition.md` |
+| `ch00_05c_beta_shape_explorer.py` | `BetaShapeExplorer` | `public/videos/reels/ch00-05c-beta-shape-explorer.mp4` | 40.9s | `contents/vi/chapter00/_posts/2025-01-02-00_02_04_beta_gamma_bayesian.md` |
+| `ch00_05d_gamma_waiting_k_events.py` | `GammaWaitingKEvents` | `public/videos/reels/ch00-05d-gamma-waiting-k-events.mp4` | 39.4s | `contents/vi/chapter00/_posts/2025-01-02-00_02_04_beta_gamma_bayesian.md` |

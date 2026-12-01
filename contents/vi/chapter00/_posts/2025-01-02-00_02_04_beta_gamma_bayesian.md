@@ -113,6 +113,14 @@ Nếu $$\alpha=2,\beta=5$$, mật độ nghiêng về phía gần 0; ngược l�
 
 *Cách đọc hình: Biểu đồ cho thấy sự thay đổi của các tham số làm dịch chuyển vị trí đỉnh và co giãn độ rộng của phân phối Beta trên đoạn $$[0,1]$$.*
 
+### Video ngắn: Phân phối Beta(α, β): 5 dáng hình kinh điển & Cập nhật từng lượt click
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-05c-beta-shape-explorer.mp4"></video>
+</div>
+
+Video dài khoảng 41 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): biến hình mượt Beta(α, β) qua 5 dáng (đều, chữ U, chữ J, lệch phải, chuông hẹp) rồi mô phỏng 20 khách truy cập cập nhật trực tiếp Beta(2, 2) → Beta(9, 15).
+
 ## 6) Phân phối Gamma cho tham số dương
 
 Một cách tham số hóa phổ biến của phân phối Gamma là dạng shape–rate (hình dạng–tốc độ):
@@ -152,6 +160,14 @@ Với tham số hóa shape–rate:
 - Khi tăng $$\alpha$$, phân phối có đỉnh rõ hơn và bớt lệch phải hơn.
 
 Phân phối Gamma phù hợp để mô tả các đại lượng dương như thời gian chờ, cường độ xảy ra sự kiện, hoặc các biến có đuôi phải dài.
+
+### Video ngắn: Phân phối Gamma(k, λ): Chờ đủ k đơn hàng & Vì sao bắt đầu từ 0?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-05d-gamma-waiting-k-events.mp4"></video>
+</div>
+
+Video dài khoảng 39 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): ghép nối tiếp 3 khoảng chờ Exponential trên dòng thời gian qua 48 lượt thử để dựng Gamma(3, 1), giải thích mật độ bằng 0 tại t = 0 và trượt mượt k từ 1 (Exponential) → 5.5 (gần Chuông).
 
 ## 8) Dạng chưa chuẩn hóa và dạng chuẩn hóa
 

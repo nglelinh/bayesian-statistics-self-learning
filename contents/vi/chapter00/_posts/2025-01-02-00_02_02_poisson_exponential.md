@@ -120,6 +120,14 @@ Nếu bỏ $$\lambda$$, biểu thức $$e^{-\lambda t}$$ mới chỉ thể hiệ
 
 Nếu các sự kiện xảy ra theo một quá trình Poisson với tốc độ $$\lambda$$, thì số sự kiện trong khoảng thời gian dài $$\Delta t$$ tuân theo phân phối $$\text{Poisson}(\lambda\Delta t)$$, còn khoảng thời gian giữa hai sự kiện liên tiếp tuân theo phân phối $$\text{Exponential}(\lambda)$$. Vì vậy, hai câu hỏi "có bao nhiêu sự kiện trong một khoảng thời gian" và "phải chờ bao lâu đến sự kiện tiếp theo" thực chất xuất phát từ cùng một mô hình.
 
+### Video ngắn: Quán Cà phê & Trạm Xe buýt: Poisson và Exponential sinh ra từ đâu?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-03c-poisson-exp-live-world.mp4"></video>
+</div>
+
+Video dài khoảng 47 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): một dòng khách duy nhất trong 48 giờ đồng thời dựng cả biểu đồ Poisson (đếm số khách) lẫn Exponential (đo khoảng chờ), rồi trượt mượt tốc độ λ từ 0.8 → 9.0.
+
 ## 5) Ví dụ ngắn
 
 Giả sử một tổng đài nhận trung bình 6 cuộc gọi mỗi giờ. Số cuộc gọi trong 1 giờ có thể mô hình hóa bằng $$Y\sim\text{Poisson}(6)$$. Khi đó, xác suất không có cuộc gọi nào trong 10 phút (tức $$1/6$$ giờ) là:

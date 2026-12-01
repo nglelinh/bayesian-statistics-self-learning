@@ -117,6 +117,14 @@ Ta có thể ước lượng nhanh mà chưa cần tra bảng hay tính tích ph
 
 Do đó, một người cao $$182$$ cm không phải trường hợp quá bất thường, mà chỉ nằm gần biên trên của vùng 95%.
 
+### Video ngắn: Vì sao Tự nhiên chuộng Hình Chuông? (Xúc xắc, Bảng Galton & Độ rộng σ)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-04c-why-normal-bell-shape.mp4"></video>
+</div>
+
+Video dài khoảng 59 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): cộng trực tiếp N = 1 → 2 → 4 → 12 viên xúc xắc (phẳng → tam giác → chuông), mô phỏng viên bi rơi qua bảng Galton 6 hàng chốt và trượt mượt μ, σ giữ nguyên diện tích bằng 1.
+
 ## 5) Khi nào không nên dùng Normal?
 
 Phân phối Normal không phù hợp khi dữ liệu bị giới hạn miền (chẳng hạn xác suất nằm trong $$[0,1]$$ hoặc thời gian chờ luôn dương), khi dữ liệu là số đếm nguyên không âm, hoặc khi phân phối bị lệch mạnh, có đuôi dày hay chứa nhiều giá trị ngoại lai (outlier). Trong các trường hợp này, giả định Normal có thể làm sai lệch đáng kể khoảng bất định.

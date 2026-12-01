@@ -114,6 +114,14 @@ $$
 
 Từ công thức trên có thể thấy hai thí nghiệm cùng kỳ vọng $$np$$ nhưng khác $$p$$ vẫn có thể có độ phân tán rất khác nhau.
 
+### Video ngắn: Băng chuyền Nhà máy & Vì sao Binomial có hình Vòm?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-02c-binomial-where-and-shape.mp4"></video>
+</div>
+
+Video dài khoảng 1 phút 8 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): mô phỏng trực tiếp băng chuyền kiểm định chip (p = 0.3), lặp 60 lô hàng dựng biểu đồ Binomial, giải thích cuộc kéo co giữa C(n, k) với pᵏ(1−p)ⁿ⁻ᵏ và trượt mượt p từ 0.08 → 0.50 → 0.92.
+
 ## 5) Ví dụ thực hành ngắn
 
 Giả sử một API có xác suất lỗi ở mỗi yêu cầu (request) là $$p=0.05$$. Trong $$n=40$$ yêu cầu độc lập, số yêu cầu lỗi $$K$$ tuân theo phân phối Binomial. Khi đó, số lỗi kỳ vọng là $$\mathbb{E}[K]=40\times 0.05=2$$, còn xác suất không có lỗi nào xảy ra là:
