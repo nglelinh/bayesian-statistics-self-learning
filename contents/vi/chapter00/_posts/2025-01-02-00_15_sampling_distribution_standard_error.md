@@ -16,26 +16,9 @@ Dù thống kê Bayes sử dụng phân phối hậu nghiệm thay cho phân ph�
 
 ---
 
-### Video ngắn: Độ lệch chuẩn (SD) vs Sai số chuẩn (SE): Hai khái niệm dễ nhầm nhất
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-17a-sd-vs-se.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): phân biệt độ phân tán dữ liệu gốc SD (không đổi khi n tăng) với độ bất định trung bình mẫu SE = SD/√n, và quy tắc tăng mẫu 4 lần để giảm sai số đi một nửa.
-
-### Video ngắn: Khoảng tin cậy (CI) vs Khoảng tin cậy Bayes (Credible Interval)
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-17b-ci-vs-credible.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): trực giác mô phỏng 20 mẫu lặp lại cho CI tần suất 95% đối chiếu với xác suất hậu nghiệm trực tiếp 95% của Credible Interval trong thống kê Bayes.
-
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ phân biệt rõ phân phối của dữ liệu gốc với phân phối của ước lượng, hiểu sai số chuẩn (standard error) là độ bất định của bộ ước lượng chứ không phải độ phân tán của dữ liệu, và vận dụng trực giác này để đọc kết quả suy luận thống kê chính xác hơn.
-
 
 ## Kiến thức cần nhớ: Biến thiên dữ liệu, Phân phối lấy mẫu và Độ bất định ước lượng
 
@@ -103,6 +86,14 @@ Giả sử cân nặng của một nhóm người có độ lệch chuẩn kho�
 
 Trong cả hai trường hợp, độ lệch chuẩn (SD) giữa các cá nhân vẫn là 12 kg; đại lượng thay đổi là độ bất định của **ước lượng trung bình**. Do đó không thể dùng SD và SE thay thế cho nhau.
 
+### Video ngắn: Độ lệch chuẩn (SD) vs Sai số chuẩn (SE): Hai khái niệm dễ nhầm nhất
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-17a-sd-vs-se.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): phân biệt độ phân tán dữ liệu gốc SD (không đổi khi n tăng) với độ bất định trung bình mẫu SE = SD/√n, và quy tắc tăng mẫu 4 lần để giảm sai số đi một nửa.
+
 ## 4) Liên hệ giữa SE và khoảng bất định
 
 Theo xấp xỉ chuẩn, khoảng bất định của ước lượng thường có dạng:
@@ -112,6 +103,14 @@ $$
 $$
 
 trong đó hệ số $$c$$ phụ thuộc vào mức độ tin cậy mong muốn (như 95% hay 90%). Dù khung suy luận là tần suất hay Bayesian, quy luật trực giác "SE càng lớn thì khoảng bất định càng rộng" vẫn giữ nguyên.
+
+### Video ngắn: Khoảng tin cậy (CI) vs Khoảng tin cậy Bayes (Credible Interval)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-17b-ci-vs-credible.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): trực giác mô phỏng 20 mẫu lặp lại cho CI tần suất 95% đối chiếu với xác suất hậu nghiệm trực tiếp 95% của Credible Interval trong thống kê Bayes.
 
 ## 5) Liên hệ với quy trình Bayesian
 
@@ -123,7 +122,6 @@ Trong thống kê Bayesian, độ lệch chuẩn hậu nghiệm (posterior SD) c
 2. Sai số chuẩn (SE) là độ lệch chuẩn của bộ ước lượng.
 3. Độ lệch chuẩn dữ liệu (SD) và sai số chuẩn (SE) đo hai đại lượng khác nhau.
 4. Khi cỡ mẫu tăng, SE giảm theo tỷ lệ $$1/\sqrt{n}$$.
-
 
 ## Giải thích: Tách bạch ba tầng độ bất định
 

@@ -16,27 +16,9 @@ Trong thống kê Bayes hiện đại, hai định lý kinh điển này là xư
 
 ---
 
-
-### Video ngắn: Luật Số Lớn (LLN): Từ Tung đồng xu đến Hội tụ MCMC
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-16a-law-large-numbers.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): 3 chuỗi tung xu độc lập hội tụ về p = 0.5, bẫy ngụy biện con bạc, phản ví dụ Cauchy và định lý Ergodic cho chuỗi MCMC.
-
-### Video ngắn: CLT & Sai số chuẩn Monte Carlo: Cần bao nhiêu mẫu MCMC là đủ?
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-16b-clt-mcse-error.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): thu hẹp chuông trung bình mẫu từ n = 4 → 16 → 64 theo quy luật 1/√n, công thức MCSE = SD/√ESS và cách đọc bảng chẩn đoán ArviZ.
-
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ hiểu vì sao trung bình mẫu trở nên ổn định khi cỡ mẫu tăng lên (Luật số lớn — LLN), vì sao tổng hoặc trung bình của nhiều biến ngẫu nhiên có xu hướng tiến gần phân phối chuẩn (Định lý giới hạn trung tâm — CLT), và vì sao hai định lý này là nền tảng cho mô phỏng, ước lượng và kiểm định thống kê.
-
 
 ## Kiến thức cần nhớ: Hội tụ xác suất, Phân phối tiệm cận và Monte Carlo Bayes gặp nhau ở đâu?
 
@@ -75,6 +57,14 @@ Trung bình chạy của năm chuỗi mô phỏng hội tụ về μ.
 </div>
 <script src="{{ '/public/js/explainers/bayes-explainer.js' | relative_url }}"></script>
 
+### Video ngắn: Luật Số Lớn (LLN): Từ Tung đồng xu đến Hội tụ MCMC
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-16a-law-large-numbers.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): 3 chuỗi tung xu độc lập hội tụ về p = 0.5, bẫy ngụy biện con bạc, phản ví dụ Cauchy và định lý Ergodic cho chuỗi MCMC.
+
 ## 2) Định lý giới hạn trung tâm (CLT): Phân phối của trung bình mẫu gần chuẩn
 
 Với điều kiện phương sai $$\sigma^2$$ hữu hạn, ta có hội tụ theo phân phối:
@@ -102,6 +92,14 @@ Histogram của trung bình mẫu tiến tới phân phối chuẩn khi n tăng,
 <div class="interactive-demo" markdown="1">
 <div data-demo="clt-explainer" data-lang="vi" data-tab="clt"></div>
 </div>
+
+### Video ngắn: CLT & Sai số chuẩn Monte Carlo: Cần bao nhiêu mẫu MCMC là đủ?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-16b-clt-mcse-error.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): thu hẹp chuông trung bình mẫu từ n = 4 → 16 → 64 theo quy luật 1/√n, công thức MCSE = SD/√ESS và cách đọc bảng chẩn đoán ArviZ.
 
 ## 3) LLN và CLT khác nhau ở điểm nào?
 
@@ -135,7 +133,6 @@ Trong thống kê Bayesian, các ước lượng Monte Carlo cũng dựa trên t
 2. CLT: phân phối của trung bình mẫu tiến gần phân phối chuẩn với phương sai $$\sigma^2/n$$.
 3. LLN nói về điểm hội tụ; CLT nói về hình dạng và độ rộng dao động quanh điểm đó.
 4. Cả hai định lý là nền tảng cho suy luận thống kê và phương pháp mô phỏng.
-
 
 ## Giải thích: Bốn bước đọc tốc độ hội tụ và sai số chuẩn
 

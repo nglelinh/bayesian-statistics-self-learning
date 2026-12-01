@@ -16,23 +16,6 @@ Trong bài mở đầu này, ta không chỉ nhắc lại các tiên đề Kolmo
 
 ---
 
-
-### Video ngắn: Không gian mẫu & Tiên đề Kolmogorov
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-01a-sample-space-kolmogorov.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 20 giây: trực quan hóa không gian mẫu Ω = {1..6}, ba tiên đề Kolmogorov, quy tắc cộng giao nhau, phần bù, tính độc lập và xác suất toàn phần.
-
-### Video ngắn: Xác suất có điều kiện & Xét nghiệm 10.000 người
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-01b-bayes-screening-10k.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 3 giây: phân tách 10.000 người thành cây tần suất tự nhiên, giải bài toán dương tính giả 16.1%, cập nhật xét nghiệm lần 2 và bẫy bỏ qua tỷ lệ nền.
-
 ## Mục tiêu Học tập
 
 Sau khi hoàn thành bài học này, bạn sẽ hiểu xác suất không chỉ là tập hợp các công thức tính toán mà là một ngôn ngữ toán học hoàn chỉnh để mô tả, định lượng và suy luận về sự không chắc chắn. Bạn sẽ nắm vững các khái niệm cơ bản về không gian mẫu, biến cố và các quy tắc xác suất, đồng thời thấy rõ vì sao chúng là nền tảng của suy diễn Bayesian. Quan trọng hơn, bạn sẽ tiếp cận xác suất như một cách mã hóa mức độ tin tưởng và cập nhật niềm tin đó khi có thêm thông tin mới.
@@ -94,6 +77,14 @@ Một hệ quả quan trọng khác là **quy tắc cộng tổng quát** cho ha
 $$P(A \cup B) = P(A) + P(B) - P(A \cap B)$$
 
 Ta phải trừ đi $$P(A \cap B)$$ để tránh đếm hai lần những kết quả thuộc cả $$A$$ lẫn $$B$$. Công thức này tương ứng với nguyên lý bao hàm - loại trừ (inclusion-exclusion principle) trong lý thuyết tập hợp, thể hiện mối liên hệ chặt chẽ giữa xác suất và lý thuyết tập hợp.
+
+### Video ngắn: Không gian mẫu & Tiên đề Kolmogorov
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-01a-sample-space-kolmogorov.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 20 giây: trực quan hóa không gian mẫu Ω = {1..6}, ba tiên đề Kolmogorov, quy tắc cộng giao nhau, phần bù, tính độc lập và xác suất toàn phần.
 
 ## Xác suất Có điều kiện: Cập nhật Niềm tin với Thông tin Mới
 
@@ -213,6 +204,14 @@ Kiểm tra lại bằng công thức Bayes:
 **Kiểm tra nhanh:** Nếu người đó làm **lần xét nghiệm thứ hai độc lập có điều kiện** và tiếp tục dương tính, hãy lấy hậu nghiệm $$0.161$$ làm prior mới: tử số mới là $$0.161 \times 0.95 = 0.15295$$, phần không bệnh là $$0.839 \times 0.05 = 0.04195$$, nên hậu nghiệm vọt lên $$0.15295 / (0.15295 + 0.04195) \approx 78.5\%$$. Đó chính là sức mạnh của cập nhật tuần tự Bayes.
 
 ---
+
+#### Video ngắn: Xác suất có điều kiện & Xét nghiệm 10.000 người
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-01b-bayes-screening-10k.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 3 giây: phân tách 10.000 người thành cây tần suất tự nhiên, giải bài toán dương tính giả 16.1%, cập nhật xét nghiệm lần 2 và bẫy bỏ qua tỷ lệ nền.
 
 ## Video tham khảo
 

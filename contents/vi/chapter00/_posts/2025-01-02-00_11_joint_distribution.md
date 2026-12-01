@@ -16,23 +16,6 @@ Bài học này rèn luyện phản xạ làm việc với bảng phân phối �
 
 ---
 
-
-### Video ngắn: Phân phối Đồng thời p(x, y) & Phép Biên hóa
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-13a-joint-marginal-table.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): bảng đồng thời 2×2, cộng ngang/dọc ra phân phối biên, kiểm tra phụ thuộc và vai trò biên hóa trong bằng chứng Bayes p(y).
-
-### Video ngắn: Điều kiện hóa: Cắt lát Bảng Đồng thời ra Định lý Bayes
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-13b-conditioning-slice-bayes.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): cắt bỏ cột Y = 0 khi quan sát Y = 1, chia tổng cột 0.55 để ra hậu nghiệm 81.8%, quy tắc nhân và cắt lát mặt liên tục.
-
 ## Kiến thức cần nhớ: Ba phép toán nền tảng trên mọi Phân phối Đồng thời
 
 1. **Phân phối đồng thời $$p(x, y)$$:** Lưu giữ *trọn vẹn* thông tin về cả hai biến cùng lúc (kể cả mối phụ thuộc giữa chúng); tổng (hoặc tích phân) trên toàn bộ không gian bằng đúng `1`.
@@ -91,6 +74,14 @@ $$f_X(x)=\int_{-\infty}^{\infty} f(x,y)\,dy,\qquad f_Y(y)=\int_{-\infty}^{\infty
 
 Về trực giác, phân phối biên thu được bằng cách lấy tổng hoặc tích phân dọc theo trục của biến còn lại.
 
+### Video ngắn: Phân phối Đồng thời p(x, y) & Phép Biên hóa
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-13a-joint-marginal-table.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): bảng đồng thời 2×2, cộng ngang/dọc ra phân phối biên, kiểm tra phụ thuộc và vai trò biên hóa trong bằng chứng Bayes p(y).
+
 ## 4) Phân phối có điều kiện và quy tắc nhân
 
 Khi đã biết $$Y=y$$ (với $$p_Y(y) > 0$$), phân phối có điều kiện của $$X$$ là:
@@ -110,6 +101,14 @@ $$p(\theta\mid x)=\frac{p(x\mid\theta)p(\theta)}{p(x)}$$
 trong đó điểm chính là phân tách phân phối đồng thời thành tích của hàm hợp lý và phân phối tiên nghiệm:
 
 $$p(\theta,x)=p(x\mid\theta)p(\theta)$$
+
+### Video ngắn: Điều kiện hóa: Cắt lát Bảng Đồng thời ra Định lý Bayes
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-13b-conditioning-slice-bayes.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): cắt bỏ cột Y = 0 khi quan sát Y = 1, chia tổng cột 0.55 để ra hậu nghiệm 81.8%, quy tắc nhân và cắt lát mặt liên tục.
 
 ## 5) Độc lập và phụ thuộc
 

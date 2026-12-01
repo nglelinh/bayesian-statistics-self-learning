@@ -16,26 +16,9 @@ Trước khi đi vào các mô hình hồi quy hay MCMC phức tạp, bài học
 
 ---
 
-### Video ngắn: Chẩn đoán Phần dư (Residual Diagnostics): Phát hiện lỗi mô hình bằng mắt
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-20a-residual-diagnostics.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): đọc biểu đồ phần dư phát hiện phi tuyến, phương sai thay đổi (hình phễu), tự tương quan chuỗi thời gian và điểm ngoại lai.
-
-### Video ngắn: Sai cấu trúc mô hình & Kiểm tra Dự báo Hậu nghiệm (PPC)
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-20b-misspecification-ppc.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): quy trình sinh dữ liệu giả lập y_rep từ hậu nghiệm để so sánh trực tiếp với dữ liệu thật y, sớm phát hiện mô hình thiếu khớp trước khi ra quyết định.
-
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ biết cách kiểm tra có hệ thống các giả định cốt lõi của mô hình (dạng phân phối, tính độc lập, cấu trúc sai số), nhận diện sớm dấu hiệu sai đặc tả mô hình (misspecification), và chuyển kết quả chẩn đoán thành bước cải tiến mô hình cụ thể.
-
 
 ## Kiến thức cần nhớ: Chẩn đoán giả định, Cơ chế sinh dữ liệu và Phản biện mô hình Bayes
 
@@ -83,6 +66,14 @@ Với một mô hình tạm ổn, phần dư cần dao động quanh 0, không t
 ![Residual check để nhìn xu hướng phần dư]({{ site.baseurl }}/img/chapter_img/chapter00/basic_model_residual_check.png)
 
 *Hình 1a: Biểu đồ phần dư (residual plot) giúp kiểm tra nhanh xem phần dư có dao động quanh 0 hay đang lộ ra cấu trúc bất thường.*
+
+#### Video ngắn: Chẩn đoán Phần dư (Residual Diagnostics): Phát hiện lỗi mô hình bằng mắt
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-20a-residual-diagnostics.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): đọc biểu đồ phần dư phát hiện phi tuyến, phương sai thay đổi (hình phễu), tự tương quan chuỗi thời gian và điểm ngoại lai.
 
 ### 2.3 Kiểm tra giá trị ngoại lai và điểm ảnh hưởng mạnh
 
@@ -263,6 +254,14 @@ Trong quy trình làm việc Bayesian (Bayesian workflow), xây dựng mô hình
 
 Mục tiêu không phải chứng minh mô hình "đúng tuyệt đối", mà là làm cho mô hình ngày càng phù hợp hơn với dữ liệu và câu hỏi nghiên cứu.
 
+### Video ngắn: Sai cấu trúc mô hình & Kiểm tra Dự báo Hậu nghiệm (PPC)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-20b-misspecification-ppc.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): quy trình sinh dữ liệu giả lập y_rep từ hậu nghiệm để so sánh trực tiếp với dữ liệu thật y, sớm phát hiện mô hình thiếu khớp trước khi ra quyết định.
+
 ## Tóm tắt nhanh
 
 1. Mọi mô hình thống kê đều đi kèm các giả định cụ thể.
@@ -270,7 +269,6 @@ Mục tiêu không phải chứng minh mô hình "đúng tuyệt đối", mà l�
 3. Bộ kiểm tra tối thiểu gồm: phân phối đầu ra, phần dư, ngoại lai/điểm ảnh hưởng và tính độc lập.
 4. Dấu hiệu sai đặc tả cần được chuyển thành điều chỉnh cụ thể ở hàm hợp lý hoặc cấu trúc mô hình.
 5. Sai mô hình là thông tin chẩn đoán để cải tiến, không phải thất bại.
-
 
 ## Giải thích: Bốn câu hỏi chẩn đoán trước khi tin kết quả
 

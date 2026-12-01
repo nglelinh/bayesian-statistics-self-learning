@@ -16,23 +16,6 @@ Câu trả lời là **Hàm Mật độ Xác suất (PDF)** — khái niệm tư
 
 ---
 
-
-### Video ngắn: PMF vs PDF: Tại sao P(X = 0.5) lại bằng đúng 0?
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-10a-pmf-vs-pdf-paradox.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 8 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): đối chiếu PMF rời rạc và PDF liên tục, thu hẹp khoảng về 0, phép tương tự mật độ khối lượng, thứ nguyên 1/đơn vị và CDF.
-
-### Video ngắn: Tại sao PDF f(x) có thể lớn hơn 1?
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-10b-pdf-area-above-one.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 8 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): nén đáy Uniform từ 1 xuống 0.2 làm chiều cao vọt lên 5.0, đỉnh Chuẩn N(0.5, 0.1²) ≈ 3.99 và log-density dương trong MCMC.
-
 ## Mục tiêu học tập
 
 Bài học này trình bày có hệ thống về **hàm mật độ xác suất (PDF)**, làm rõ **sự khác biệt bản chất giữa PDF và hàm khối lượng xác suất (PMF)**, cũng như cách diễn giải chính xác PDF trong các mô hình xác suất liên tục.
@@ -76,6 +59,14 @@ Câu trả lời là **bằng 0**. Thực chất, $$P(X = k) = 0$$ với **mọi
 $$P(a \leq X \leq b)$$
 
 Chẳng hạn, $$P(169.5 \leq X \leq 170.5)$$ là xác suất chiều cao nằm giữa 169.5 cm và 170.5 cm — đại lượng này có thể tính được và mang giá trị dương.
+
+### Video ngắn: PMF vs PDF: Tại sao P(X = 0.5) lại bằng đúng 0?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-10a-pmf-vs-pdf-paradox.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 8 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): đối chiếu PMF rời rạc và PDF liên tục, thu hẹp khoảng về 0, phép tương tự mật độ khối lượng, thứ nguyên 1/đơn vị và CDF.
 
 ## 2. Hàm Mật độ Xác suất (PDF)
 
@@ -246,6 +237,14 @@ Với phân phối chuẩn chiều cao có trung bình 170 cm và độ lệch c
 ### Sai lầm 2: Nghĩ $$f(x) \leq 1$$
 
 Do xác suất không vượt quá 1, nhiều người suy luận nhầm rằng PDF cũng phải nhỏ hơn hoặc bằng 1. Thực tế, $$f(x)$$ chỉ cần không âm và thỏa mãn $$\int f(x)dx = 1$$. Ví dụ, phân phối đều trên $$[0, 0.2]$$ có $$f(x) = 5 > 1$$ nhưng hoàn toàn hợp lệ vì diện tích bằng $$5 \times 0.2 = 1$$.
+
+#### Video ngắn: Tại sao PDF f(x) có thể lớn hơn 1?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-10b-pdf-area-above-one.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 8 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): nén đáy Uniform từ 1 xuống 0.2 làm chiều cao vọt lên 5.0, đỉnh Chuẩn N(0.5, 0.1²) ≈ 3.99 và log-density dương trong MCMC.
 
 ### Sai lầm 3: So sánh trực tiếp $$f(x)$$ giữa các đơn vị khác nhau
 

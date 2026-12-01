@@ -16,26 +16,9 @@ Năm 1946, khi nằm dưỡng bệnh và chơi trò xếp bài Solitaire, nhà t
 
 ---
 
-### Video ngắn: Mô phỏng Monte Carlo từ Ulam: Phòng thí nghiệm Trực giác Xác suất
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-21a-ulam-monte-carlo.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): kiểm chứng Nghịch lý Sinh nhật (23 người vượt 50.7%), bài toán Monty Hall (đổi cửa thắng 66.7%), và dùng mô phỏng 10.000 lần làm máy dò lỗi công thức.
-
-### Video ngắn: Kiểm chứng Phục hồi Tham số (Parameter Recovery) & SBC
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-21b-parameter-recovery.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): quy trình tạo dữ liệu từ tham số thật đã biết θ_true, chạy lại bộ suy luận để kiểm tra xem mô hình có phục hồi đúng θ_true trước khi dùng dữ liệu thật.
-
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ sử dụng mô phỏng như một công cụ suy luận thực thụ chứ không chỉ để minh họa, biết dùng mô phỏng để kiểm chứng công thức, phát hiện các điểm mù trực giác, và chuẩn bị nền tảng cho quy trình làm việc Bayesian dựa trên cơ chế sinh dữ liệu (generative story).
-
 
 ## Kiến thức cần nhớ: Mô hình sinh dữ liệu, Monte Carlo và Kiểm chứng quy trình Bayes
 
@@ -85,9 +68,25 @@ Với cùng giá trị thật $$p=0.2$$, năm lần mô phỏng điển hình c�
 
 Cả hai dãy đều xoay quanh 0.2, nhưng nhóm $$n=20$$ phân tán rộng hơn nhiều. Chỉ vài lần mô phỏng cũng đủ tạo trực giác rõ ràng về ảnh hưởng của cỡ mẫu đến độ ổn định của ước lượng.
 
+### Video ngắn: Mô phỏng Monte Carlo từ Ulam: Phòng thí nghiệm Trực giác Xác suất
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-21a-ulam-monte-carlo.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): kiểm chứng Nghịch lý Sinh nhật (23 người vượt 50.7%), bài toán Monty Hall (đổi cửa thắng 66.7%), và dùng mô phỏng 10.000 lần làm máy dò lỗi công thức.
+
 ## 5) Liên hệ trực tiếp với thống kê Bayesian
 
 Mô phỏng là "phòng thí nghiệm" cốt lõi của quy trình làm việc Bayesian (Bayesian workflow): nó cho phép thực hiện kiểm tra dự báo tiên nghiệm (prior predictive check), kiểm tra dự báo hậu nghiệm (posterior predictive check) và đánh giá độ ổn định của quyết định khi thay đổi giả định đầu vào. Nói gọn lại, mô phỏng rèn luyện tư duy "mô hình quy định dạng dữ liệu sinh ra" (model implies data).
+
+### Video ngắn: Kiểm chứng Phục hồi Tham số (Parameter Recovery) & SBC
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-21b-parameter-recovery.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): quy trình tạo dữ liệu từ tham số thật đã biết θ_true, chạy lại bộ suy luận để kiểm tra xem mô hình có phục hồi đúng θ_true trước khi dùng dữ liệu thật.
 
 ## Tóm tắt nhanh
 
@@ -95,7 +94,6 @@ Mô phỏng là "phòng thí nghiệm" cốt lõi của quy trình làm việc B
 2. Quy trình chuẩn gồm bốn bước: đặt giả định -> chọn tham số -> sinh dữ liệu lặp -> tóm tắt và đối chiếu.
 3. Mô phỏng rất hữu ích để kiểm tra nhanh (sanity check) các mô hình Bayesian.
 4. Khi trực giác mâu thuẫn với mô phỏng, hãy kiểm tra lại mã nguồn rồi xem lại chính giả định và trực giác ban đầu.
-
 
 ## Giải thích: Bốn bước kiểm chứng trực giác bằng mô phỏng
 

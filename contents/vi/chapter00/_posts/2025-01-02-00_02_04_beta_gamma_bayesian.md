@@ -16,23 +16,6 @@ Hiểu thấu đáo Beta và Gamma không chỉ giúp bạn giải tay các bài
 
 ---
 
-
-### Video ngắn: Beta(α, β): Phân phối trên [0, 1] & Dữ liệu ảo
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-05a-beta-pseudocounts.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 2 giây: các hình dáng Beta(1,1), chữ U Beta(0.5,0.5), lệch Beta(2,8), so sánh Beta(7,3) với Beta(70,30) và tính ổn định số log-beta.
-
-### Video ngắn: Phân phối Gamma: Miền dương (0, ∞) & Cặp liên hợp
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-05b-gamma-positive-rate.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 2 giây: phân phối Gamma trên miền dương, vai trò shape α và rate β, hàm Gamma mở rộng giai thừa và cập nhật Gamma–Poisson.
-
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ hiểu phân phối Beta dùng để mô tả các đại lượng nằm trong đoạn $$[0,1]$$, nắm được ý nghĩa của các tham số $$\alpha,\beta$$, hiểu vai trò của phân phối Gamma cho tham số dương, và thấy rõ chức năng của hằng số chuẩn hóa trong việc tạo ra một hàm mật độ hợp lệ.
@@ -81,6 +64,14 @@ Do đó, hàm mật độ đầy đủ có dạng:
 $$
 f(p)=\frac{1}{B(\alpha,\beta)}p^{\alpha-1}(1-p)^{\beta-1},\quad 0<p<1.
 $$
+
+### Video ngắn: Beta(α, β): Phân phối trên [0, 1] & Dữ liệu ảo
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-05a-beta-pseudocounts.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 2 giây: các hình dáng Beta(1,1), chữ U Beta(0.5,0.5), lệch Beta(2,8), so sánh Beta(7,3) với Beta(70,30) và tính ổn định số log-beta.
 
 ## 3) Hàm Gamma và cầu nối tới hàm Beta
 
@@ -144,6 +135,14 @@ $$
 $$
 
 Nếu bỏ hệ số này, biểu thức $$\lambda^{\alpha-1}e^{-\beta\lambda}$$ mới chỉ mô tả hình dạng chứ chưa phải một hàm mật độ hợp lệ.
+
+### Video ngắn: Phân phối Gamma: Miền dương (0, ∞) & Cặp liên hợp
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-05b-gamma-positive-rate.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 2 giây: phân phối Gamma trên miền dương, vai trò shape α và rate β, hàm Gamma mở rộng giai thừa và cập nhật Gamma–Poisson.
 
 ## 7) Ví dụ trực giác với Gamma
 

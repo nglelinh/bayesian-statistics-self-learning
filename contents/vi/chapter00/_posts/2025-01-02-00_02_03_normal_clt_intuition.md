@@ -16,23 +16,6 @@ Trong thống kê Bayes, phân phối Chuẩn giữ hai vai trò tối quan tr�
 
 ---
 
-
-### Video ngắn: Phân phối Normal: Tham số μ, σ & Quy tắc 68–95–99.7
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-04a-normal-mu-sigma.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 1 giây: trượt tâm μ, co hẹp độ lệch chuẩn σ, tô vùng 68–95–99.7%, cộng độ chính xác Normal–Normal và nguyên lý Entropy cực đại.
-
-### Video ngắn: Trực giác CLT: Tại sao tổng lại ra hình Chuông?
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-04b-clt-galton-simulation.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 1 giây: mô phỏng trung bình từ n=1, n=2 đến n=10 trên phân phối Đều và Exponential lệch, tốc độ hội tụ 1/√n và định lý Bernstein–von Mises.
-
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ hiểu vai trò của phân phối Normal, diễn giải chính xác hai tham số $$\mu$$ và $$\sigma$$, đồng thời vận dụng trực giác của định lý giới hạn trung tâm (CLT) để giải thích vì sao nhiều đại lượng tổng hợp có dạng gần chuẩn.
@@ -67,6 +50,14 @@ Trong đó, $$\mu$$ xác định vị trí trung tâm của phân phối, còn $
 
 *Cách đọc hình: Đường cong chuông minh họa quy tắc 68–95–99.7 quanh giá trị trung tâm $$\mu$$; mỗi dải màu thể hiện phần diện tích xác suất ứng với 1, 2 và 3 độ lệch chuẩn $$\sigma$$.*
 
+### Video ngắn: Phân phối Normal: Tham số μ, σ & Quy tắc 68–95–99.7
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-04a-normal-mu-sigma.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 1 giây: trượt tâm μ, co hẹp độ lệch chuẩn σ, tô vùng 68–95–99.7%, cộng độ chính xác Normal–Normal và nguyên lý Entropy cực đại.
+
 ## 2) Vì sao Normal xuất hiện nhiều?
 
 Định lý giới hạn trung tâm (CLT) cho biết khi cộng hoặc lấy trung bình nhiều thành phần nhiễu độc lập, đại lượng tổng hợp thường tiến gần dạng phân phối chuẩn, ngay cả khi từng thành phần riêng lẻ không có dạng chuẩn. Nhờ tính chất này, nhiều đại lượng trong thực tế như sai số đo lường, điểm trung bình hay tổng tác động của nhiều yếu tố nhỏ thường phân bố gần dạng Normal.
@@ -74,6 +65,14 @@ Trong đó, $$\mu$$ xác định vị trí trung tâm của phân phối, còn $
 ![CLT làm phân phối của trung bình mẫu dần trở nên tròn và hẹp hơn]({{ site.baseurl }}/img/chapter_img/chapter00/clt_sample_means_overlay.png)
 
 *Cách đọc hình: Các đường cong chồng lớp cho thấy khi cỡ mẫu tăng lên, phân phối của trung bình mẫu dần đối xứng dạng chuông và thu hẹp quanh kỳ vọng chung.*
+
+### Video ngắn: Trực giác CLT: Tại sao tổng lại ra hình Chuông?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-04b-clt-galton-simulation.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 1 giây: mô phỏng trung bình từ n=1, n=2 đến n=10 trên phân phối Đều và Exponential lệch, tốc độ hội tụ 1/√n và định lý Bernstein–von Mises.
 
 ## 3) Hằng số chuẩn hóa của Normal đến từ đâu?
 

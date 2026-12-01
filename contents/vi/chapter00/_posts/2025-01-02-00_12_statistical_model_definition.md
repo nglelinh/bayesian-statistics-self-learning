@@ -16,23 +16,6 @@ Bài học này giúp bạn đọc và viết lưu loát ký hiệu mô hình si
 
 ---
 
-
-### Video ngắn: Mô hình Thống kê = Câu chuyện Sinh dữ liệu
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-14a-generative-story.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): luồng sinh dữ liệu 3 tầng (Siêu tham số → Tham số → Dữ liệu), suy diễn ngược Bayes, tách Tín hiệu + Nhiễu và vòng lặp George Box.
-
-### Video ngắn: Prior Predictive Check: Bắt lỗi Tiên nghiệm trước khi chạm Dữ liệu
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-14b-prior-predictive-check.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): phát hiện prior N(0, 10²) sinh điểm thi vô lý ngoài [0, 10], sửa sang N(6.5, 1.8²), bẫy phi tuyến trên thang logit và pm.sample_prior_predictive().
-
 ## Kiến thức cần nhớ: Bốn thành phần của một Mô hình Thống kê Sinh (Generative Model)
 
 1. **Cấu trúc sinh dữ liệu (Hàm hợp lý $$p(y\mid\theta)$$):** Họ phân phối xác suất mô tả cách tín hiệu và nhiễu kết hợp để tạo ra quan sát $$y$$.
@@ -73,6 +56,14 @@ Xét ví dụ tung đồng xu: $$\theta$$ là xác suất ra Ngửa, mỗi lần
 ![Mô hình thống kê như cầu nối giữa tham số và dữ liệu]({{ site.baseurl }}/img/chapter_img/chapter00/statistical_model_definition_flow.png)
 
 *Hình 1: Mô hình thống kê đóng vai trò cầu nối giữa tham số chưa biết $$\theta$$ và dữ liệu quan sát $$x$$ thông qua cơ chế sinh dữ liệu $$p(x\mid\theta)$$, từ đó cập nhật thành phân phối hậu nghiệm $$p(\theta\mid x)$$.*
+
+### Video ngắn: Mô hình Thống kê = Câu chuyện Sinh dữ liệu
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-14a-generative-story.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): luồng sinh dữ liệu 3 tầng (Siêu tham số → Tham số → Dữ liệu), suy diễn ngược Bayes, tách Tín hiệu + Nhiễu và vòng lặp George Box.
 
 ## 3.1) Mô hình và mô phỏng khác nhau thế nào?
 
@@ -148,6 +139,14 @@ Trước khi chấm bất kỳ bài thi nào, một điểm thi tương lai $$Y 
 2. **Phương sai dự báo tiên nghiệm (phương sai hai nguồn độc lập cộng nhau!):**
    $$\mathrm{Var}(Y) = \mathrm{Var}(\mu) + \mathrm{Var}(\varepsilon) = 5^2 + 10^2 = 25 + 100 = \mathbf{125} \implies \mathrm{SD}(Y) = \sqrt{125} \approx \mathbf{11{,}18}.$$
 3. **Khoảng 95% dự báo tiên nghiệm:** $$70 \pm 1{,}96(11{,}18) = \mathbf{[48{,}1;\; 91{,}9]}$$ — nằm gọn gàng trong thang điểm 0–100! *(Trái lại, một tiên nghiệm "phẳng" cẩu thả $$\mu \sim \mathcal{N}(70, 1000^2)$$ sẽ dự báo điểm thi từ $$-1890$$ đến $$+2030$$!)*
+
+#### Video ngắn: Prior Predictive Check: Bắt lỗi Tiên nghiệm trước khi chạm Dữ liệu
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-14b-prior-predictive-check.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): phát hiện prior N(0, 10²) sinh điểm thi vô lý ngoài [0, 10], sửa sang N(6.5, 1.8²), bẫy phi tuyến trên thang logit và pm.sample_prior_predictive().
 
 ### Giải thích: Bốn nguyên tắc xây dựng mô hình thống kê chuẩn mực
 

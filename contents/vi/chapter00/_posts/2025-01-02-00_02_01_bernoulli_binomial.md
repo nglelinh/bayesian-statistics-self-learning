@@ -16,23 +16,6 @@ Trong thống kê Bayes, Bernoulli và Binomial là **phòng thí nghiệm đầ
 
 ---
 
-
-### Video ngắn: Từ Bernoulli đến Binomial(n, p)
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-02a-bernoulli-to-binomial.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 5 giây: từ một phép thử nhị phân sang phân phối Nhị thức n=4, hệ số tổ hợp C(n,k), ảnh hưởng của tham số p và kiểm chứng tổng xác suất bằng 1.
-
-### Video ngắn: Landing Page & Cập nhật Beta–Binomial
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-02b-beta-binomial-landing.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 2 giây: so sánh cùng kỳ vọng 2 với cỡ mẫu khác nhau, cập nhật từ Beta(2,8) qua dữ liệu 6/20 và 56/200, tính bất biến thứ tự và khoảng tin cậy Bayes 95%.
-
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ phân biệt rõ phân phối Bernoulli và Binomial, hiểu cơ chế sinh dữ liệu nối giữa hai phân phối này, và biết cách diễn giải các tham số theo ngôn ngữ thực tế thay vì chỉ đọc công thức.
@@ -81,6 +64,14 @@ Trong hình minh họa này, ta dùng tham số $$n=12$$ và $$p=0.35$$.
 - Mỗi cột cho biết xác suất thu được đúng $$k$$ lần thành công sau $$n$$ phép thử.
 - Đỉnh phân phối thường nằm gần $$k\approx np$$, nên khi $$p$$ tăng thì khối lượng xác suất dịch sang phải.
 - Về trực giác, biểu đồ cho thấy ngay giá trị $$k$$ nào dễ xảy ra nhất và mức độ phân tán quanh giá trị kỳ vọng.
+
+### Video ngắn: Từ Bernoulli đến Binomial(n, p)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-02a-bernoulli-to-binomial.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 5 giây: từ một phép thử nhị phân sang phân phối Nhị thức n=4, hệ số tổ hợp C(n,k), ảnh hưởng của tham số p và kiểm chứng tổng xác suất bằng 1.
 
 ## 3) Hằng số chuẩn hóa trong Bernoulli và Binomial
 
@@ -195,6 +186,14 @@ Một sản phẩm mới chưa có dữ liệu, nên bạn đặt prior không t
 **Kiểm tra nhanh:** Nếu hôm sau có thêm 10 khách nữa với 2 người mua, hậu nghiệm mới là $$\text{Beta}(5+2, 9+8) = \text{Beta}(7, 17)$$, trùng khớp hoàn toàn với việc gộp chung 20 khách, 5 người mua ngay từ đầu!
 
 ---
+
+#### Video ngắn: Landing Page & Cập nhật Beta–Binomial
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-02b-beta-binomial-landing.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 2 giây: so sánh cùng kỳ vọng 2 với cỡ mẫu khác nhau, cập nhật từ Beta(2,8) qua dữ liệu 6/20 và 56/200, tính bất biến thứ tự và khoảng tin cậy Bayes 95%.
 
 ## Video tham khảo
 

@@ -16,23 +16,6 @@ Trong thực hành Bayes hiện đại — từ đếm số cuộc gọi tổng 
 
 ---
 
-
-### Video ngắn: Quá trình Poisson: Đếm sự kiện theo thời gian
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-03a-poisson-from-binomial.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 17 giây: chia nhỏ trục 60 phút để đi từ Binomial đến giới hạn Poisson(λ), dịch chuyển λ=3→5, cảnh báo quá phân tán và tính cộng.
-
-### Video ngắn: Exponential: Thời gian chờ & Tính không nhớ
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-03b-exponential-memoryless.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 2 giây: mật độ thời gian chờ Exp(λ), chứng minh trực quan tính không nhớ, ví dụ Gamma–Poisson lỗi máy chủ và cầu nối e^(-λt).
-
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ biết cách mô hình hóa dữ liệu đếm bằng phân phối Poisson, mô hình hóa thời gian chờ bằng phân phối Exponential, và hiểu vì sao hai phân phối này là hai góc nhìn của cùng một quá trình sự kiện ngẫu nhiên theo thời gian.
@@ -67,6 +50,14 @@ $$
 
 *Cách đọc hình: Biểu đồ minh họa cách phân phối Poisson mô tả số sự kiện đếm được trong các khoảng thời gian cố định; hãy đối chiếu trục giá trị đếm với xác suất tương ứng để thấy vị trí đỉnh và độ rộng của phân phối.*
 
+### Video ngắn: Quá trình Poisson: Đếm sự kiện theo thời gian
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-03a-poisson-from-binomial.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 17 giây: chia nhỏ trục 60 phút để đi từ Binomial đến giới hạn Poisson(λ), dịch chuyển λ=3→5, cảnh báo quá phân tán và tính cộng.
+
 ## 2) Khi nào dùng Exponential?
 
 Phân phối Exponential phù hợp khi đại lượng quan tâm là thời gian chờ cho đến sự kiện tiếp theo. Nếu $$T$$ là thời gian chờ:
@@ -86,6 +77,14 @@ $$
 ![Exponential mô tả thời gian chờ tới sự kiện kế tiếp]({{ site.baseurl }}/img/chapter_img/chapter00/exponential_waiting_time_curve.png)
 
 *Cách đọc hình: Đường cong minh họa hàm mật độ Exponential cho thời gian chờ tới sự kiện kế tiếp, giảm dần theo hàm mũ khi thời gian chờ tăng lên.*
+
+### Video ngắn: Exponential: Thời gian chờ & Tính không nhớ
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-03b-exponential-memoryless.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 2 giây: mật độ thời gian chờ Exp(λ), chứng minh trực quan tính không nhớ, ví dụ Gamma–Poisson lỗi máy chủ và cầu nối e^(-λt).
 
 ## 3) Hằng số chuẩn hóa trong Poisson và Exponential
 

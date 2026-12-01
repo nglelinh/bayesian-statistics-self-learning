@@ -16,26 +16,9 @@ Câu chuyện của Stein chính là cánh cửa tự nhiên dẫn sang tư duy 
 
 ---
 
-### Video ngắn: Đánh đổi Độ chệch – Phương sai (Bias–Variance Tradeoff)
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-18a-bias-variance.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): trực quan hóa 4 bia bắn (Bias/Variance thấp-cao), công thức phân rã MSE = Bias² + Variance và lý do một chút độ chệch từ Prior giúp giảm mạnh sai số dự đoán.
-
-### Video ngắn: Nghịch lý James–Stein & Co cụm (Shrinkage) trong Bayes Phân tầng
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-18b-stein-shrinkage.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): vì sao ước lượng trung bình từng nhóm độc lập dễ quá khớp, cơ chế kéo về trung bình chung (Partial Pooling) và cầu nối tới mô hình phân tầng Bayes.
-
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ hiểu ba tiêu chí cốt lõi để đánh giá một bộ ước lượng (estimator): độ chệch (bias), phương sai (variance) và tính nhất quán (consistency), đồng thời nắm được sự đánh đổi độ chệch – phương sai (bias–variance tradeoff) như một nguyên lý thực hành khi thiết kế mô hình.
-
 
 ## Kiến thức cần nhớ: Lý thuyết ước lượng điểm, Phân rã MSE và Cầu nối sang Co cụm Bayes
 
@@ -106,6 +89,14 @@ $$
 
 Dù có độ chệch, bộ ước lượng B vẫn đạt MSE thấp hơn vì giảm được phương sai đáng kể. Đây chính là nguyên lý đứng sau các kỹ thuật co rút (shrinkage) và điều chuẩn (regularization).
 
+### Video ngắn: Đánh đổi Độ chệch – Phương sai (Bias–Variance Tradeoff)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-18a-bias-variance.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): trực quan hóa 4 bia bắn (Bias/Variance thấp-cao), công thức phân rã MSE = Bias² + Variance và lý do một chút độ chệch từ Prior giúp giảm mạnh sai số dự đoán.
+
 ## 5) Tính nhất quán (Consistency)
 
 Bộ ước lượng $$\hat\theta_n$$ được gọi là nhất quán (consistent) nếu nó hội tụ theo xác suất về giá trị thật khi cỡ mẫu tiến ra vô cùng:
@@ -120,13 +111,20 @@ Nói đơn giản, khi lượng dữ liệu ngày càng lớn, ước lượng s
 
 Trong thống kê Bayesian, ta làm việc với toàn bộ phân phối hậu nghiệm thay vì chỉ một ước lượng điểm. Dù vậy, góc nhìn bias–variance vẫn rất hữu ích: một phân phối tiên nghiệm mạnh thường giúp giảm phương sai ước lượng nhưng có thể kéo theo độ chệch nếu tiên nghiệm đặt lệch; ngược lại, tiên nghiệm yếu ít gây chệch nhưng có thể khiến phương sai lớn khi dữ liệu còn ít.
 
+### Video ngắn: Nghịch lý James–Stein & Co cụm (Shrinkage) trong Bayes Phân tầng
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-18b-stein-shrinkage.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): vì sao ước lượng trung bình từng nhóm độc lập dễ quá khớp, cơ chế kéo về trung bình chung (Partial Pooling) và cầu nối tới mô hình phân tầng Bayes.
+
 ## Tóm tắt nhanh
 
 1. Độ chệch (bias) đo sai lệch hệ thống của bộ ước lượng.
 2. Phương sai (variance) đo độ dao động của bộ ước lượng giữa các mẫu.
 3. $$\mathrm{MSE} = \mathrm{Bias}^2 + \mathrm{Var}$$.
 4. Tính nhất quán (consistency) mô tả sự hội tụ về giá trị thật khi cỡ mẫu lớn.
-
 
 ## Giải thích: Khi nào một ước lượng "có chệch" lại đánh bại ước lượng "không chệch"?
 

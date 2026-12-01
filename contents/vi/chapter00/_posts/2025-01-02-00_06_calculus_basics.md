@@ -16,23 +16,6 @@ Chính sự chênh lệch độ khó giữa hai phép toán này — lấy đạ
 
 ---
 
-
-### Video ngắn: Giải tích: Đạo hàm, Gradient & Tìm cực đại MAP
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-09a-gradient-map-ascent.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 8 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): tiếp tuyến trượt dọc log-posterior, leo đồi Gradient Ascent lên đỉnh MAP, độ cong Hessian, Autodiff và động cơ HMC.
-
-### Video ngắn: Giải tích: Từ Tích phân chuẩn hóa đến MCMC & VI
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-09b-integral-to-mcmc.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 8 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): tổng Riemann thu hẹp dx, nút thắt tích phân chuẩn hóa p(y), cơ chế triệt tiêu hằng số Z của MCMC và Suy diễn Biến phân VI.
-
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ hiểu vai trò của đạo hàm, tích phân và tối ưu hóa trong suy luận thống kê Bayesian. Cụ thể, bạn sẽ nắm cách dùng đạo hàm để phân tích độ nhạy và tìm cực trị, dùng tích phân để chuẩn hóa mật độ và tính xác suất trên miền liên tục, và dùng tối ưu hóa để tìm ước lượng xấp xỉ (như MAP) trước hoặc song song với lấy mẫu hậu nghiệm.
@@ -250,6 +233,14 @@ print(f"\nGradient tại ({x0}, {y0}): {grad}")
 print(f"Độ lớn: {np.linalg.norm(grad):.4f}")
 ```
 
+#### Video ngắn: Giải tích: Đạo hàm, Gradient & Tìm cực đại MAP
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-09a-gradient-map-ascent.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 8 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): tiếp tuyến trượt dọc log-posterior, leo đồi Gradient Ascent lên đỉnh MAP, độ cong Hessian, Autodiff và động cơ HMC.
+
 ## 2. Tích phân (Integrals)
 
 ### 2.1. Tích phân Xác định
@@ -364,6 +355,14 @@ print(f"\n∫₀¹ ∫₀² xy dy dx = {result:.6f}")
 analytical = 0.5 * 2
 print(f"Giải tích: {analytical}")
 ```
+
+### Video ngắn: Giải tích: Từ Tích phân chuẩn hóa đến MCMC & VI
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-09b-integral-to-mcmc.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 8 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): tổng Riemann thu hẹp dx, nút thắt tích phân chuẩn hóa p(y), cơ chế triệt tiêu hằng số Z của MCMC và Suy diễn Biến phân VI.
 
 ## 3. Tối ưu hóa (Optimization)
 

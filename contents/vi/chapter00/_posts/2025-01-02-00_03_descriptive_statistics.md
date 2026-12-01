@@ -16,23 +16,6 @@ Trong thống kê Bayes, thống kê mô tả không chỉ dùng để khám ph�
 
 ---
 
-
-### Video ngắn: Mean vs Median & Độ lệch chuẩn trước Ngoại lai
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-06a-mean-median-outlier.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 2 giây: kéo một ngoại lai trên trục số để thấy Mean & SD nhảy vọt trong khi Median & IQR đứng yên, phân phối lệch phải, chuẩn hóa Z-score và tóm tắt mẫu MCMC.
-
-### Video ngắn: Bộ tứ Anscombe: Đừng bao giờ tin mỗi con số tóm tắt!
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-06b-anscombe-correlation.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 2 giây: so sánh cả 4 bộ dữ liệu Anscombe có cùng Mean, SD và r = 0.816 nhưng hình dáng hoàn toàn khác nhau, tầm quan trọng của EDA và giải pháp Spearman/Student-t.
-
 ## Mục tiêu Học tập
 
 Sau khi hoàn thành bài học này, bạn sẽ hiểu rằng thống kê mô tả không chỉ là việc tính các con số tóm tắt, mà là cách nắm bắt cấu trúc, xu hướng và mức độ biến thiên của dữ liệu. Bạn sẽ biết cách diễn giải trung bình, trung vị và độ lệch chuẩn theo bản chất dữ liệu thay vì áp dụng máy móc, đồng thời hình thành trực giác chọn thống kê phù hợp trong phân tích Bayesian — nơi việc khám phá phân phối dữ liệu luôn là bước khởi đầu trước khi xây dựng mô hình.
@@ -109,6 +92,14 @@ Khi đó:
 - Trung vị là $$34.5$$.
 
 Nếu chỉ báo cáo trung bình, người đọc dễ lầm tưởng mức thu nhập điển hình vượt quá 40 triệu, trong khi thực tế 9/10 người nằm trong khoảng 30–38 triệu và chỉ một giá trị cực lớn đã kéo trung bình lên cao. Ví dụ này cho thấy các chỉ số thống kê mô tả cần được đọc song song thay vì dựa vào một con số đơn lẻ.
+
+### Video ngắn: Mean vs Median & Độ lệch chuẩn trước Ngoại lai
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-06a-mean-median-outlier.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 2 giây: kéo một ngoại lai trên trục số để thấy Mean & SD nhảy vọt trong khi Median & IQR đứng yên, phân phối lệch phải, chuẩn hóa Z-score và tóm tắt mẫu MCMC.
 
 ## Thống kê Phân tán: Đo lường Sự Không chắc chắn
 
@@ -195,6 +186,14 @@ Cần lưu ý hai điểm quan trọng khi diễn giải tương quan. Thứ nh�
 *Hình 3c: Tương quan tổng thể có thể phát sinh do cấu trúc nhóm ẩn, nên luôn cần quan sát biểu đồ trước khi tin vào một con số tóm tắt.*
 
 Trong phân tích Bayesian, mối quan hệ giữa các biến thường được mô hình hóa tường minh qua tham số mô hình. Chẳng hạn, trong hồi quy tuyến tính Bayesian, hệ số hồi quy $$\beta$$ biểu diễn mối liên hệ giữa biến giải thích và biến phản hồi, còn phân phối hậu nghiệm của $$\beta$$ định lượng độ bất định quanh ước lượng đó.
+
+### Video ngắn: Bộ tứ Anscombe: Đừng bao giờ tin mỗi con số tóm tắt!
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-06b-anscombe-correlation.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 2 giây: so sánh cả 4 bộ dữ liệu Anscombe có cùng Mean, SD và r = 0.816 nhưng hình dáng hoàn toàn khác nhau, tầm quan trọng của EDA và giải pháp Spearman/Student-t.
 
 ## Giải thích: Vì sao Mean, Median và Mode tách nhau — và ý nghĩa khi đọc mẫu MCMC
 
