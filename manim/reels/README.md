@@ -1,6 +1,6 @@
 # Manim Course Reels — Bayesian Statistics
 
-Tất cả 78 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
+Tất cả 84 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
 
 | File | Scene | Video | Thời lượng | Bài học (VI) |
 |---|---|---|---|---|
@@ -82,3 +82,9 @@ Tất cả 78 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×
 | `ch01_04a_ci_dance_vs_credible.py` | `CiDanceVsCredible` | `public/videos/reels/ch01-04a-ci-dance-vs-credible.mp4` | 20.4s | `contents/vi/chapter01/_posts/2025-01-02-01_04_bayesian_vs_frequentist.md` |
 | `ch01_04b_clinical_trial_8_of_10.py` | `ClinicalTrialComparison` | `public/videos/reels/ch01-04b-clinical-trial-8-of-10.mp4` | 16.2s | `contents/vi/chapter01/_posts/2025-01-02-01_04_bayesian_vs_frequentist.md` |
 | `ch01_05a_naive_bayes_spam_odds.py` | `NaiveBayesSpamOdds` | `public/videos/reels/ch01-05a-naive-bayes-spam-odds.mp4` | 19.2s | `contents/vi/chapter01/_posts/2026-09-16-01_05_modern_applications.md` |
+| `ch01_01c_pvalue_sample_size_trap.py` | `PvalueSampleSizeTrap` | `public/videos/reels/ch01-01c-pvalue-sample-size-trap.mp4` | 23.0s | `contents/vi/chapter01/_posts/2025-01-02-01_01_replication_crisis_pvalues.md` |
+| `ch01_01d_extraordinary_claims_esp.py` | `ExtraordinaryClaimsEsp` | `public/videos/reels/ch01-01d-extraordinary-claims-esp.mp4` | 16.2s | `contents/vi/chapter01/_posts/2025-01-02-01_01_replication_crisis_pvalues.md` |
+| `ch01_02c_two_priors_converge.py` | `TwoPriorsConverge` | `public/videos/reels/ch01-02c-two-priors-converge.mp4` | 23.6s | `contents/vi/chapter01/_posts/2025-01-02-01_02_probability_as_plausibility.md` |
+| `ch01_03c_evidence_area_normalizer.py` | `EvidenceAreaNormalizer` | `public/videos/reels/ch01-03c-evidence-area-normalizer.mp4` | 17.0s | `contents/vi/chapter01/_posts/2025-01-02-01_03_bayes_theorem_posterior.md` |
+| `ch01_03d_prior_strength_tug_of_war.py` | `PriorStrengthTugOfWar` | `public/videos/reels/ch01-03d-prior-strength-tug-of-war.mp4` | 20.0s | `contents/vi/chapter01/_posts/2025-01-02-01_03_bayes_theorem_posterior.md` |
+| `ch01_05b_fraud_detection_base_rate.py` | `FraudDetectionBaseRate` | `public/videos/reels/ch01-05b-fraud-detection-base-rate.mp4` | 17.7s | `contents/vi/chapter01/_posts/2026-09-16-01_05_modern_applications.md` |

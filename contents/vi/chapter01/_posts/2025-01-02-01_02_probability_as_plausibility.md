@@ -106,6 +106,14 @@ Ta cũng có thể hỏi trực tiếp: “xác suất đồng xu thiên về m�
 
 Nhiều người khi nghe đến “mức độ tin cậy” (degree of belief) thường lo ngại rằng thống kê Bayes quá chủ quan. Tuy nhiên, cần phân biệt giữa **chủ quan có nguyên tắc** và sự tùy tiện. Trong thống kê Bayes, bạn không được gán xác suất một cách vô căn cứ; các xác suất phải nhất quán, tuân thủ các tiên đề xác suất và chịu sự điều chỉnh của dữ liệu. Nói cách khác, Bayes cho phép đưa kiến thức ban đầu vào mô hình, nhưng buộc niềm tin đó phải có cấu trúc logic rõ ràng và sẵn sàng thay đổi trước bằng chứng mới.
 
+### Video ngắn: Lạc quan vs Bi quan: Dữ liệu kéo Hai Niềm tin về Cùng 1 Đích!
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-02c-two-priors-converge.mp4"></video>
+</div>
+
+Video dài khoảng 24 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): hai người bắt đầu với Prior trái ngược hoàn toàn (Beta(9,2) vs Beta(2,9)), nhưng sau 160 dữ liệu (θ = 0.65) cả hai đường hậu nghiệm hội tụ khít về cùng một đỉnh.
+
 ## 7. Trực giác Dutch book: vì sao niềm tin phải nhất quán?
 
 Một lập luận nổi tiếng gọi là **Dutch book argument** chỉ ra rằng nếu hệ thống xác suất của bạn không nhất quán, người khác có thể thiết kế một tổ hợp kèo cược khiến bạn chắc chắn thua bất kể kết quả nào xảy ra. Bạn chưa cần đi sâu vào khía cạnh triết học này ngay lúc đầu; điều quan trọng cần nhớ là **xác suất Bayes không phải “muốn tin gì thì tin”, mà là niềm tin có kỷ luật logic**.

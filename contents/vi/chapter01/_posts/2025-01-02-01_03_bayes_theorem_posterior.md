@@ -231,6 +231,14 @@ $$
 
 và thực hiện bước chuẩn hóa ở công đoạn sau.
 
+### Video ngắn: Mẫu số Evidence P(D): Vì sao phải Chia cho Diện tích?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-03c-evidence-area-normalizer.mp4"></video>
+</div>
+
+Video dài khoảng 17 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): tích thô Prior × Likelihood chỉ có diện tích 0.179; chia cho hằng số Evidence P(D) bơm đường cong phồng lên cho đến khi tổng diện tích bằng đúng 1.000.
+
 ## 9. Cập nhật tuần tự trong Bayes
 
 Một tính chất quan trọng của thống kê Bayes là khả năng **cập nhật tuần tự**. Giả sử hôm nay bạn có dữ liệu tuần 1, tuần sau có thêm dữ liệu tuần 2, rồi tuần tiếp theo có thêm dữ liệu tuần 3. Bạn không cần bắt đầu lại từ đầu một cách tách biệt; posterior ở bước hiện tại có thể trở thành prior cho lần cập nhật kế tiếp. Tính chất này đặc biệt phù hợp với bảng điều khiển kinh doanh, giám sát vận hành và mọi bài toán cần học liên tục từ dữ liệu đến theo thời gian.
@@ -296,6 +304,14 @@ Cùng một bộ dữ liệu nhưng posterior khác nhau vì prior đưa thông 
 ![Khi prior yếu, posterior bị dữ liệu kéo mạnh hơn]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_prior_strength_weak_posterior.png)
 
 ![Khi prior mạnh, posterior thay đổi ít hơn]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_prior_strength_strong_posterior.png)
+
+### Video ngắn: Cuộc kéo co: Prior Yếu vs Prior Mạnh khi Dữ liệu tăng từ 0 → 120
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-03d-prior-strength-tug-of-war.mp4"></video>
+</div>
+
+Video dài khoảng 20 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): so sánh song song Prior yếu Beta(2,2) và Prior mạnh Beta(20,20) trước cùng luồng dữ liệu 80% Ngửa: mẫu nhỏ thì Prior mạnh kháng cự, mẫu lớn thì dữ liệu thắng áp đảo.
 
 ## 11. Tư duy cốt lõi của định lý Bayes
 

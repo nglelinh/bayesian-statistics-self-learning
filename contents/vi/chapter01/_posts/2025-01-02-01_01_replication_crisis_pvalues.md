@@ -90,6 +90,14 @@ $$
 
 Sai. P-value phụ thuộc mạnh vào cỡ mẫu: khi cỡ mẫu rất lớn, một hiệu ứng rất nhỏ vẫn có thể tạo ra p-value nhỏ; ngược lại, khi cỡ mẫu nhỏ, một hiệu ứng tương đối lớn vẫn có thể chưa đủ để vượt qua ngưỡng 0.05.
 
+#### Video ngắn: Bẫy Cỡ mẫu Khổng lồ: Hiệu ứng tí hon nhưng vẫn ra p < 0.05!
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-01c-pvalue-sample-size-trap.mp4"></video>
+</div>
+
+Video dài khoảng 23 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): trượt cỡ mẫu n từ 50 → 12.000 cho một hiệu ứng rất nhỏ (+1%): đường cong chuẩn co hẹp dần kéo p-value từ 0.89 xuống 0.028 dù tác động thực tế không đổi.
+
 ### Hiểu lầm 3. P-value > 0.05 nghĩa là không có hiệu ứng
 
 Sai. Kết quả này có thể chỉ phản ánh rằng dữ liệu hiện có chưa đủ mạnh để phát hiện hiệu ứng.
@@ -133,6 +141,14 @@ P-value không phân biệt được một giả thuyết quen thuộc như “a
 ![Cách nhìn Frequentist: p-value đo độ lạ của dữ liệu]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_pvalue_vs_posterior_frequentist.png)
 
 ![Cách nhìn Bayesian: posterior nói trực tiếp về xác suất điều ta quan tâm]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_pvalue_vs_posterior_bayesian.png)
+
+### Video ngắn: Thí nghiệm Ngoại cảm (Bem, 2011): Cùng p = 0.01 nhưng Hai Kết luận!
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-01d-extraordinary-claims-esp.mp4"></video>
+</div>
+
+Video dài khoảng 16 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): áp cùng một bằng chứng (Bayes Factor ×10) cho thuốc cải tiến (Prior 50% → 90.9%) và năng lực ngoại cảm ESP (Prior 0.1% → chỉ 0.99%).
 
 ## 10. Vấn đề cốt lõi: p-value trả lời sai câu hỏi
 

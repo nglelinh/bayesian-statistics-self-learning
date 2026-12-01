@@ -66,6 +66,14 @@ Video dài khoảng 19 giây (mô phỏng chuyển động liên tục, sẽ b�
 
 Giao dịch gian lận chiếm tỷ lệ rất nhỏ, nên prior $$P(H)$$ rất thấp. Vì vậy, một tín hiệu “trông có vẻ khả nghi” vẫn có thể chỉ cho ra posterior ở mức vừa phải — đây chính là phiên bản công nghiệp của nghịch lý xét nghiệm bệnh hiếm. Một hệ thống đáng tin cậy phải đưa tỷ lệ nền vào phép tính và chỉ kích hoạt hành động khi posterior vượt ngưỡng được xác định từ chi phí bỏ sót gian lận và chi phí báo động giả. Một điểm xếp hạng cao không đồng nghĩa với xác suất hậu nghiệm cao.
 
+#### Video ngắn: Chống Gian lận Thẻ tín dụng: Cạm bẫy Tỷ lệ nền 0.1%!
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-05b-fraud-detection-base-rate.mp4"></video>
+</div>
+
+Video dài khoảng 18 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): trong 10.000 giao dịch (chỉ 10 ca gian lận), AI chính xác 99% vẫn tạo ra 100 cảnh báo giả (90.9%); thêm bằng chứng IP lạ + 3h sáng mới đẩy hậu nghiệm lên 90.9%.
+
 ### 3. Mô hình ngôn ngữ tự đánh giá câu trả lời của chính mình
 
 Kadavath et al. (2022) đặt ra một câu hỏi mang đậm tinh thần Bayes: sau khi mô hình ngôn ngữ đề xuất một câu trả lời, xác suất $$P(\text{True})$$ rằng câu trả lời ấy đúng là bao nhiêu? Nghiên cứu cho thấy các mô hình lớn có thể được hiệu chỉnh tốt trên các tác vụ đúng/sai có định dạng rõ ràng, và việc tham khảo nhiều mẫu tự sinh trước khi đánh giá một phương án ứng viên giúp cải thiện khả năng tự đánh giá.
