@@ -98,6 +98,14 @@ $$
 
 Nhờ hệ số này, toàn bộ khối lượng xác suất dưới đường cong chuông bằng đúng 1, giúp $$f(x)$$ trở thành một hàm mật độ hợp lệ.
 
+### Video ngắn: Ví dụ lịch sử: 5.738 Người lính Scotland (Quetelet, 1846)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-04d-quetelet-soldiers-normal.mp4"></video>
+</div>
+
+Video dài khoảng 28 giây (dữ liệu lịch sử thực tế & mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): dữ liệu thật số đo vòng ngực 5.738 binh sĩ Scotland (μ = 39.83, σ = 2.05 inch) khớp đường cong Normal cùng trực quan hóa vùng 68% – 95% – 99.7% khi may quân phục.
+
 ## 4) Ví dụ trực giác
 
 Giả sử điểm kiểm tra cuối kỳ chịu tác động đồng thời của nhiều yếu tố nhỏ như chất lượng giấc ngủ, mức độ ôn tập, độ khó từng câu hỏi và trạng thái tâm lý khi làm bài. Mỗi yếu tố chỉ gây biến thiên nhỏ, nhưng khi cộng gộp lại, phân phối điểm tổng thường có dạng gần hình chuông. Vì lý do đó, dùng mô hình Normal cho sai số hoặc cho điểm tổng hợp là lựa chọn hợp lý trong nhiều bối cảnh.

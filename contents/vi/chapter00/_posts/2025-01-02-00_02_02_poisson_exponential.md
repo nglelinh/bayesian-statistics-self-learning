@@ -157,6 +157,14 @@ Nghĩa là trong 5 phút đầu, xác suất tổng đài nhận ít nhất mộ
 
 Điểm mấu chốt là Poisson trả lời câu hỏi về số lần đếm trong một khoảng thời gian cố định, còn Exponential trả lời câu hỏi về thời gian chờ đến sự kiện kế tiếp; cả hai cùng dùng chung một tham số tốc độ $$\lambda$$.
 
+### Video ngắn: Ví dụ lịch sử: Bom bay V-1 ở London (1944) & Kỵ binh Phổ (1898)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-03d-london-v1-poisson-map.mp4"></video>
+</div>
+
+Video dài khoảng 27 giây (dữ liệu lịch sử thực tế & mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): kiểm chứng 537 quả bom V-1 trên 576 ô Nam London của R. D. Clarke (1946) và 200 quân đoàn-năm kỵ binh Phổ của Bortkiewicz (1898) khớp sát phân phối Poisson.
+
 ## 6) Cảnh báo mô hình hóa
 
 Nếu dữ liệu đếm có phương sai lớn hơn trung bình đáng kể (hiện tượng quá phân tán — overdispersion), phân phối Poisson thường quá chặt; khi đó nên cân nhắc phân phối Negative Binomial hoặc mô hình phân cấp. Ngoài ra, nếu tốc độ sự kiện thay đổi theo thời gian (như giờ cao điểm và giờ thấp điểm), giả định $$\lambda$$ là hằng số cũng không còn phù hợp.

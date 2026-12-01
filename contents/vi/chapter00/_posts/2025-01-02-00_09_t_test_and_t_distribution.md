@@ -113,6 +113,14 @@ Mô phỏng thống kê t và so với mật độ t và chuẩn khi n tăng.
 
 Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): câu chuyện Guinness, biến đổi đuôi dày từ df = 2 → 5 → 30, giá trị tới hạn 1.96 vs 4.30 và nguồn gốc Bayes khi biên hóa σ².
 
+### Video ngắn: Ví dụ lịch sử: Nhà máy bia Guinness (1908) & Sự ra đời của Phân phối Student-t
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-12c-gosset-guinness-student-t.mp4"></video>
+</div>
+
+Video dài khoảng 37 giây (dữ liệu lịch sử thực tế & mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): mô phỏng 205 mẻ lúa mạch mẫu nhỏ (n = 4) của William Gosset ('Student') cho thấy vì sao ước lượng s làm đuôi t(df = 3) dày hơn hẳn Normal, rồi trượt mượt df từ 1.5 → 30.
+
 ## Các Loại T-test
 
 Tùy thiết kế nghiên cứu, có ba dạng t-test thường gặp:

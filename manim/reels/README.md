@@ -1,6 +1,6 @@
 # Manim Course Reels — Bayesian Statistics
 
-Tất cả 65 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
+Tất cả 68 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
 
 | File | Scene | Video | Thời lượng | Bài học (VI) |
 |---|---|---|---|---|
@@ -69,3 +69,6 @@ Tất cả 65 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×
 | `ch00_04c_why_normal_bell_shape.py` | `WhyNormalBellShape` | `public/videos/reels/ch00-04c-why-normal-bell-shape.mp4` | 58.8s | `contents/vi/chapter00/_posts/2025-01-02-00_02_03_normal_clt_intuition.md` |
 | `ch00_05c_beta_shape_explorer.py` | `BetaShapeExplorer` | `public/videos/reels/ch00-05c-beta-shape-explorer.mp4` | 40.9s | `contents/vi/chapter00/_posts/2025-01-02-00_02_04_beta_gamma_bayesian.md` |
 | `ch00_05d_gamma_waiting_k_events.py` | `GammaWaitingKEvents` | `public/videos/reels/ch00-05d-gamma-waiting-k-events.mp4` | 39.4s | `contents/vi/chapter00/_posts/2025-01-02-00_02_04_beta_gamma_bayesian.md` |
+| `ch00_03d_london_v1_poisson_map.py` | `LondonV1PoissonMap` | `public/videos/reels/ch00-03d-london-v1-poisson-map.mp4` | 26.7s | `contents/vi/chapter00/_posts/2025-01-02-00_02_02_poisson_exponential.md` |
+| `ch00_04d_quetelet_soldiers_normal.py` | `QueteletSoldiersNormal` | `public/videos/reels/ch00-04d-quetelet-soldiers-normal.mp4` | 28.5s | `contents/vi/chapter00/_posts/2025-01-02-00_02_03_normal_clt_intuition.md` |
+| `ch00_12c_gosset_guinness_student_t.py` | `GossetGuinnessStudentT` | `public/videos/reels/ch00-12c-gosset-guinness-student-t.mp4` | 37.1s | `contents/vi/chapter00/_posts/2025-01-02-00_09_t_test_and_t_distribution.md` |
