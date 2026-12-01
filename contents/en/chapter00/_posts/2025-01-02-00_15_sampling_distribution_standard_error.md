@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-Open almost any scientific paper and you will see error bars plotted around a mean—yet half of readers (and plenty of authors!) confuse **Standard Deviation (SD)** with **Standard Error (SE)**. When a nutrition study reports *"mean weight loss = 4 kg, SD = 12 kg, $$n = 144$$"*, individual patients vary wildly ($$\pm 12	ext{ kg}$$), yet the *standard error of the mean* is a razor-thin **$$12 / \sqrt{144} = 1.0	ext{ kg}$$**!
+Open almost any scientific paper and you will see error bars plotted around a mean—yet half of readers (and plenty of authors!) confuse **Standard Deviation (SD)** with **Standard Error (SE)**. When a nutrition study reports *"mean weight loss = 4 kg, SD = 12 kg, $$n = 144$$"*, individual patients vary wildly ($$\pm 12\text{ kg}$$), yet the *standard error of the mean* is a razor-thin **$$12 / \sqrt{144} = 1.0\text{ kg}$$**!
 
 This lesson draws an unbreakable line between **data spread (SD)** and **estimator uncertainty (SE)**, showing how the frequentist sampling distribution compares directly to the Bayesian **posterior standard deviation**.
 
@@ -21,8 +21,8 @@ This lesson draws an unbreakable line between **data spread (SD)** and **estimat
 Four distinctions clear up every error-bar confusion forever:
 
 1. **Standard Deviation (SD, $$s$$):** Measures how spread out *individual observations* are around the mean. Collecting more data makes $$s$$ estimate $$\sigma$$ more accurately—it does **NOT** shrink $$s$$ toward zero!
-2. **Standard Error (SE, $$s/\sqrt{n}$$):** Measures how much the *sample mean* $$ar{X}_n$$ would bounce around if you repeated the entire study from scratch. As $$n 	o \infty$$, $$\mathrm{SE} 	o 0$$!
-3. **Sampling Distribution:** The theoretical distribution of a statistic ($$ar{X}_n$$, $$\hat{p}$$, $$\hat{eta}_1$$) across hypothetical repeated samples of size $$n$$.
+2. **Standard Error (SE, $$s/\sqrt{n}$$):** Measures how much the *sample mean* $$\bar{X}_n$$ would bounce around if you repeated the entire study from scratch. As $$n \to \infty$$, $$\mathrm{SE} \to 0$$!
+3. **Sampling Distribution:** The theoretical distribution of a statistic ($$\bar{X}_n$$, $$\hat{p}$$, $$\hat{\beta}_1$$) across hypothetical repeated samples of size $$n$$.
 4. **Bayesian Counterpart (Posterior SD):** Instead of imagining repeated hypothetical samples, Bayesian inference computes the exact spread of your belief about $$\mu$$ given *this* dataset—and for large $$n$$ with a weak prior, the Bayesian posterior SD converges right onto $$\mathrm{SE} = \sigma/\sqrt{n}$$!
 
 ---
@@ -118,15 +118,15 @@ If you are used to thinking in terms of sampling distribution + SE, reading post
 
 ### Worked Numerical Example: Watching SD Stay Flat While SE Collapses as $$n$$ Grows
 
-Suppose adult reaction times have population mean $$\mu = 250	ext{ ms}$$ and population SD $$\sigma = 36	ext{ ms}$$. Compare studies of size $$n = 9$$, $$n = 36$$, and $$n = 144$$:
+Suppose adult reaction times have population mean $$\mu = 250\text{ ms}$$ and population SD $$\sigma = 36\text{ ms}$$. Compare studies of size $$n = 9$$, $$n = 36$$, and $$n = 144$$:
 
 | Sample Size $$n$$ | Individual Spread ($$\sigma$$) | Standard Error ($$\mathrm{SE} = \sigma/\sqrt{n}$$) | 95% Interval for Mean $$\mu$$ ($$\pm 1.96\,\mathrm{SE}$$) |
 | :--- | :--- | :--- | :--- |
-| $$n = 9$$ | $$36.0	ext{ ms}$$ | $$36 / 3 = \mathbf{12.0	ext{ ms}}$$ | $$ar{x} \pm 23.5	ext{ ms}$$ |
-| $$n = 36$$ | $$36.0	ext{ ms}$$ | $$36 / 6 = \mathbf{6.0	ext{ ms}}$$ | $$ar{x} \pm 11.8	ext{ ms}$$ |
-| $$n = 144$$ | $$36.0	ext{ ms}$$ | $$36 / 12 = \mathbf{3.0	ext{ ms}}$$ | $$ar{x} \pm 5.9	ext{ ms}$$ |
+| $$n = 9$$ | $$36.0\text{ ms}$$ | $$36 / 3 = \mathbf{12.0\text{ ms}}$$ | $$\bar{x} \pm 23.5\text{ ms}$$ |
+| $$n = 36$$ | $$36.0\text{ ms}$$ | $$36 / 6 = \mathbf{6.0\text{ ms}}$$ | $$\bar{x} \pm 11.8\text{ ms}$$ |
+| $$n = 144$$ | $$36.0\text{ ms}$$ | $$36 / 12 = \mathbf{3.0\text{ ms}}$$ | $$\bar{x} \pm 5.9\text{ ms}$$ |
 
-Every 4× increase in sample size halves the SE while leaving individual human variability ($$36	ext{ ms}$$) completely unchanged!
+Every 4× increase in sample size halves the SE while leaving individual human variability ($$36\text{ ms}$$) completely unchanged!
 
 ### Explanation: Four Rules for Reading Error Bars Like a Statistician
 

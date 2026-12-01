@@ -22,8 +22,8 @@ Four properties turn $$\Gamma(z)$$ from an intimidating integral into an everyda
 
 1. **Continuous Factorial Extension:** For every positive integer $$n$$, $$\Gamma(n) = (n-1)!$$, and for all $$z > 0$$, the recurrence $$\Gamma(z+1) = z\,\Gamma(z)$$ lets you step any argument down by 1.
 2. **Half-Integer Anchor $$\Gamma(1/2) = \sqrt{\pi}$$:** Connects $$\Gamma$$ directly to the Gaussian integral $$\int_{-\infty}^{\infty} e^{-x^2}\,dx = \sqrt{\pi}$$, explaining why $$\sqrt{\pi}$$ appears inside the Student-$$t$$ and Chi-squared densities!
-3. **The Beta Function Normalizer:** $$B(lpha, eta) = \int_0^1 p^{lpha-1}(1-p)^{eta-1}\,dp = rac{\Gamma(lpha)\Gamma(eta)}{\Gamma(lpha+eta)}$$ is the exact normalizing constant of $$\mathrm{Beta}(lpha,eta)$$—and powers the closed-form **Beta–Binomial marginal likelihood**!
-4. **Log-Gamma (`gammaln` / `lgamma`) for Numerical Safety:** Because $$\Gamma(200) pprox 3.9	imes 10^{372}$$ overflows `float64` (max $$1.8	imes 10^{308}$$), statistical software computes $$\ln\Gamma(lpha) + \ln\Gamma(eta) - \ln\Gamma(lpha+eta)$$ directly in log space!
+3. **The Beta Function Normalizer:** $$B(\alpha, \beta) = \int_0^1 p^{\alpha-1}(1-p)^{\beta-1}\,dp = \frac{\Gamma(\alpha)\Gamma(\beta)}{\Gamma(\alpha+\beta)}$$ is the exact normalizing constant of $$\mathrm{Beta}(\alpha,\beta)$$—and powers the closed-form **Beta–Binomial marginal likelihood**!
+4. **Log-Gamma (`gammaln` / `lgamma`) for Numerical Safety:** Because $$\Gamma(200) \approx 3.9\times 10^{372}$$ overflows `float64` (max $$1.8\times 10^{308}$$), statistical software computes $$\ln\Gamma(\alpha) + \ln\Gamma(\beta) - \ln\Gamma(\alpha+\beta)$$ directly in log space!
 
 ---
 
@@ -138,26 +138,26 @@ print(gammaln(100))  # log(Gamma(100))
 ### Worked Numerical Example: Computing $$\Gamma(5/2)$$ and the Exact Normalizer of $$\mathrm{Beta}(2, 3)$$ by Hand
 
 **Part A — Stepping down a half-integer:**
-Using $$\Gamma(z+1) = z\Gamma(z)$$ and $$\Gamma(1/2) = \sqrt{\pi} pprox 1.7725$$:
-$$\Gamma\!\left(rac{5}{2}
-ight) = rac{3}{2}\,\Gamma\!\left(rac{3}{2}
-ight) = rac{3}{2}\cdotrac{1}{2}\,\Gamma\!\left(rac{1}{2}
-ight) = rac{3}{4}\sqrt{\pi} pprox \mathbf{1.3293}.$$
+Using $$\Gamma(z+1) = z\Gamma(z)$$ and $$\Gamma(1/2) = \sqrt{\pi} \approx 1.7725$$:
+$$\Gamma\!\left(\frac{5}{2}
+ight) = \frac{3}{2}\,\Gamma\!\left(\frac{3}{2}
+ight) = \frac{3}{2}\cdot\frac{1}{2}\,\Gamma\!\left(\frac{1}{2}
+ight) = \frac{3}{4}\sqrt{\pi} \approx \mathbf{1.3293}.$$
 
-**Part B — Exact normalizing constant of $$\mathrm{Beta}(lpha=2,\; eta=3)$$:**
-$$B(2, 3) = rac{\Gamma(2)\,\Gamma(3)}{\Gamma(2+3)} = rac{1!\cdot 2!}{4!} = rac{1 	imes 2}{24} = rac{1}{12}.$$
+**Part B — Exact normalizing constant of $$\mathrm{Beta}(\alpha=2,\; \beta=3)$$:**
+$$B(2, 3) = \frac{\Gamma(2)\,\Gamma(3)}{\Gamma(2+3)} = \frac{1!\cdot 2!}{4!} = \frac{1 \times 2}{24} = \frac{1}{12}.$$
 Therefore the exact PDF of $$\mathrm{Beta}(2, 3)$$ is $$f(p) = 12\,p(1-p)^2$$ on $$[0,1]$$! Verify by direct integration:
-$$\int_0^1 12(p - 2p^2 + p^3)\,dp = 12\!\left(rac{1}{2} - rac{2}{3} + rac{1}{4}
-ight) = 12\cdotrac{1}{12} = \mathbf{1}$$ — exact!
+$$\int_0^1 12(p - 2p^2 + p^3)\,dp = 12\!\left(\frac{1}{2} - \frac{2}{3} + \frac{1}{4}
+ight) = 12\cdot\frac{1}{12} = \mathbf{1}$$ — exact!
 
 ### Explanation: Four Practical Takeaways on the Gamma Function
 
 1. **Remember the off-by-one shift:** $$\Gamma(n) = (n-1)!$$, so $$\Gamma(1) = 0! = 1$$ and $$\Gamma(5) = 4! = 24$$—never $$\Gamma(5) = 5!$$.
-2. **You rarely need to integrate Beta/Gamma kernels by hand:** Whenever you see $$\int_0^1 p^{a-1}(1-p)^{b-1}\,dp$$, immediately recognize it as $$B(a,b) = rac{\Gamma(a)\Gamma(b)}{\Gamma(a+b)}$$.
+2. **You rarely need to integrate Beta/Gamma kernels by hand:** Whenever you see $$\int_0^1 p^{a-1}(1-p)^{b-1}\,dp$$, immediately recognize it as $$B(a,b) = \frac{\Gamma(a)\Gamma(b)}{\Gamma(a+b)}$$.
 3. **Always use `scipy.special.gammaln` (or `betaln`) in code:** Even for modest datasets ($$n = 200$$), calling `gamma(200)` returns `inf`, whereas `gammaln(200) ≈ 859.66` works effortlessly.
-4. **Watch the Dirichlet generalization:** For $$K$$-category probabilities $$(p_1,\dots,p_K)$$, the Dirichlet normalizer is simply $$rac{\prod_{k=1}^K \Gamma(lpha_k)}{\Gamma(\sum_k lpha_k)}$$—the direct multi-category cousin of $$B(lpha,eta)$$.
+4. **Watch the Dirichlet generalization:** For $$K$$-category probabilities $$(p_1,\dots,p_K)$$, the Dirichlet normalizer is simply $$\frac{\prod_{k=1}^K \Gamma(\alpha_k)}{\Gamma(\sum_k \alpha_k)}$$—the direct multi-category cousin of $$B(\alpha,\beta)$$.
 
-**Quick check.** Using $$B(lpha,eta) = rac{\Gamma(lpha)\Gamma(eta)}{\Gamma(lpha+eta)}$$, compute the exact normalizing constant $$1/B(3, 3)$$ for the symmetric prior $$\mathrm{Beta}(3, 3)$$.
+**Quick check.** Using $$B(\alpha,\beta) = \frac{\Gamma(\alpha)\Gamma(\beta)}{\Gamma(\alpha+\beta)}$$, compute the exact normalizing constant $$1/B(3, 3)$$ for the symmetric prior $$\mathrm{Beta}(3, 3)$$.
 
 ---
 

@@ -20,8 +20,8 @@ This optional bridge connects Chapter 0’s foundational probability directly to
 
 Three foundational ideas from Chapter 0 underpin modern production ML infrastructure:
 
-1. **Numerically Stable Streaming Moments (Welford’s Algorithm):** Computing $$rac{1}{n}\sum x_i^2 - ar{x}^2$$ on large numbers (e.g., Unix timestamps around $$1.7	imes 10^9$$) suffers catastrophic cancellation in `float64`; Welford’s online recurrence updates mean and variance in one pass with full precision.
-2. **Probabilistic Calibration & Proper Scoring Rules:** A model predicting "80% chance of rain" is **calibrated** only if it actually rains on ~80% of those days. **Brier score** $$rac{1}{n}\sum (p_i - y_i)^2$$ and **Log-Loss** reward both sharpness *and* honest calibration.
+1. **Numerically Stable Streaming Moments (Welford’s Algorithm):** Computing $$\frac{1}{n}\sum x_i^2 - \bar{x}^2$$ on large numbers (e.g., Unix timestamps around $$1.7\times 10^9$$) suffers catastrophic cancellation in `float64`; Welford’s online recurrence updates mean and variance in one pass with full precision.
+2. **Probabilistic Calibration & Proper Scoring Rules:** A model predicting "80% chance of rain" is **calibrated** only if it actually rains on ~80% of those days. **Brier score** $$\frac{1}{n}\sum (p_i - y_i)^2$$ and **Log-Loss** reward both sharpness *and* honest calibration.
 3. **Log-Space Stability Across Deep Learning & Bayesian Pipelines:** Every softmax layer subtracts `max(logits)` (the exact Log-Sum-Exp trick!) before exponentiating—preventing `NaN` gradients at billion-parameter scale.
 
 ---
@@ -86,7 +86,7 @@ Suppose two weather models predict rain probabilities across 4 days with true ou
 - **Model A (Well-calibrated):** $$p_A = [0.80,\; 0.20,\; 0.70,\; 0.30]$$.
 - **Model B (Overconfident):** $$p_B = [0.99,\; 0.01,\; 0.99,\; 0.90]$$ (confidently wrong on Day 4!).
 
-Compute the exact **Brier score** $$\mathrm{BS} = rac{1}{4}\sum_{i=1}^4 (p_i - y_i)^2$$ (lower is better):
+Compute the exact **Brier score** $$\mathrm{BS} = \frac{1}{4}\sum_{i=1}^4 (p_i - y_i)^2$$ (lower is better):
 
 | Day | Truth $$y_i$$ | Model A $$(p_A - y)^2$$ | Model B $$(p_B - y)^2$$ |
 | :--- | :--- | :--- | :--- |

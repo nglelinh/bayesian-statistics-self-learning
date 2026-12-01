@@ -20,10 +20,10 @@ This lesson builds the exact geometric and matrix intuition you need for multi-p
 
 Four linear-algebra ideas reappear constantly across Bayesian regression and MCMC:
 
-1. **Design Matrix $$\mathbf{X}$$ & Linear Predictors $$\mathbf{X}oldsymbol{eta}$$:** Packs $$n$$ observations and $$p$$ predictors into one matrix multiply, turning regression into vector geometry.
+1. **Design Matrix $$\mathbf{X}$$ & Linear Predictors $$\mathbf{X}\boldsymbol{\beta}$$:** Packs $$n$$ observations and $$p$$ predictors into one matrix multiply, turning regression into vector geometry.
 2. **Symmetric Positive-Definite (SPD) Covariance & Precision Matrices:** A valid covariance matrix $$\Sigma$$ is symmetric with all eigenvalues $$> 0$$. Its inverse $$\Lambda = \Sigma^{-1}$$ (the **precision matrix**) adds linearly in Multivariate Normal Bayesian updating!
 3. **Eigenvalues & Posterior Geometry:** The eigenvectors of $$\Sigma$$ point along the principal axes of the elliptical posterior contour, and the square roots of the eigenvalues give the standard deviations along those axes—explaining why highly correlated parameters create narrow "diagonal bananas/ridges" that slow down naive MCMC!
-4. **Cholesky Decomposition ($$\Sigma = L L^T$$):** The matrix square root of a covariance matrix—multiplying standard independent Normal draws $$\mathbf{z} \sim \mathcal{N}(\mathbf{0}, I)$$ by $$L$$ instantly generates correlated draws $$oldsymbol{\mu} + L\mathbf{z} \sim \mathcal{N}(oldsymbol{\mu}, \Sigma)$$!
+4. **Cholesky Decomposition ($$\Sigma = L L^T$$):** The matrix square root of a covariance matrix—multiplying standard independent Normal draws $$\mathbf{z} \sim \mathcal{N}(\mathbf{0}, I)$$ by $$L$$ instantly generates correlated draws $$\boldsymbol{\mu} + L\mathbf{z} \sim \mathcal{N}(\boldsymbol{\mu}, \Sigma)$$!
 
 ---
 
@@ -572,32 +572,32 @@ print(f"\nR² = {r_squared:.4f}")
 
 ---
 
-### Worked Numerical Example: Hand-Computing Cholesky & Precision Updating on a $$2	imes 2$$ Covariance Matrix
+### Worked Numerical Example: Hand-Computing Cholesky & Precision Updating on a $$2\times 2$$ Covariance Matrix
 
 Suppose a 2-parameter posterior has covariance matrix:
 
-$$\Sigma = egin{pmatrix} 4 & 2 \ 2 & 5 \end{pmatrix}.$$
+$$\Sigma = \begin{pmatrix} 4 & 2 \ 2 & 5 \end{pmatrix}.$$
 
 1. **Check correlation & positive definiteness:**
-   - Standard deviations: $$\sigma_1 = \sqrt{4} = 2$$, $$\sigma_2 = \sqrt{5} pprox 2.236$$; correlation $$
-ho = rac{2}{2\sqrt{5}} pprox 0.447$$.
+   - Standard deviations: $$\sigma_1 = \sqrt{4} = 2$$, $$\sigma_2 = \sqrt{5} \approx 2.236$$; correlation $$
+ho = \frac{2}{2\sqrt{5}} \approx 0.447$$.
    - Determinant: $$\det(\Sigma) = 4(5) - 2^2 = 16 > 0$$ and trace $$4+5=9 > 0$$ $$\implies$$ strictly positive definite!
 2. **Compute its lower-triangular Cholesky factor $$L$$ ($$\Sigma = L L^T$$) by hand:**
    - $$L_{11} = \sqrt{4} = 2$$.
-   - $$L_{21} = rac{2}{L_{11}} = rac{2}{2} = 1$$.
+   - $$L_{21} = \frac{2}{L_{11}} = \frac{2}{2} = 1$$.
    - $$L_{22} = \sqrt{5 - L_{21}^2} = \sqrt{5 - 1} = 2$$.
-   So $$L = egin{pmatrix} 2 & 0 \ 1 & 2 \end{pmatrix}$$! Verify: $$L L^T = egin{pmatrix} 2 & 0 \ 1 & 2 \end{pmatrix}egin{pmatrix} 2 & 1 \ 0 & 2 \end{pmatrix} = egin{pmatrix} 4 & 2 \ 2 & 5 \end{pmatrix}$$—exact!
+   So $$L = \begin{pmatrix} 2 & 0 \ 1 & 2 \end{pmatrix}$$! Verify: $$L L^T = \begin{pmatrix} 2 & 0 \ 1 & 2 \end{pmatrix}\begin{pmatrix} 2 & 1 \ 0 & 2 \end{pmatrix} = \begin{pmatrix} 4 & 2 \ 2 & 5 \end{pmatrix}$$—exact!
 3. **Generate one correlated draw from $$\mathbf{z} = (1, -1)^T$$:**
-   $$L\mathbf{z} = egin{pmatrix} 2(1) + 0 \ 1(1) + 2(-1) \end{pmatrix} = egin{pmatrix} 2 \ -1 \end{pmatrix}.$$
+   $$L\mathbf{z} = \begin{pmatrix} 2(1) + 0 \ 1(1) + 2(-1) \end{pmatrix} = \begin{pmatrix} 2 \ -1 \end{pmatrix}.$$
 
 ### Explanation: Four Linear-Algebra Habits for Bayesian Modeling
 
 1. **Never invert a matrix explicitly when solving $$A\mathbf{x}=\mathbf{b}$$:** Use `np.linalg.solve(A, b)` or Cholesky solves instead of `np.linalg.inv(A) @ b` for far higher speed and numerical stability.
 2. **Watch the condition number of $$\mathbf{X}^T\mathbf{X}$$:** Collinear predictors create tiny eigenvalues in $$\mathbf{X}^T\mathbf{X}$$, stretching the posterior into a razor-thin ridge—standardizing predictors (`(x - mean)/sd`) immediately improves geometry!
-3. **Think in precision matrices ($$\Sigma^{-1}$$) for Gaussian Bayes:** Just as 1D precisions add ($$	au_{	ext{post}} = 	au_{	ext{prior}} + 	au_{	ext{data}}$$), in $$d$$ dimensions $$\Sigma_{	ext{post}}^{-1} = \Sigma_{	ext{prior}}^{-1} + rac{1}{\sigma^2}\mathbf{X}^T\mathbf{X}$$!
+3. **Think in precision matrices ($$\Sigma^{-1}$$) for Gaussian Bayes:** Just as 1D precisions add ($$\tau_{\text{post}} = \tau_{\text{prior}} + \tau_{\text{data}}$$), in $$d$$ dimensions $$\Sigma_{\text{post}}^{-1} = \Sigma_{\text{prior}}^{-1} + \frac{1}{\sigma^2}\mathbf{X}^T\mathbf{X}$$!
 4. **Use Cholesky for non-centered parameterizations in Stan/PyMC:** Sampling standard Normal $$\mathbf{z}$$ and transforming via $$L\mathbf{z}$$ lets Hamiltonian Monte Carlo explore correlated posteriors effortlessly.
 
-**Quick check.** For the matrix $$\Sigma = egin{pmatrix} 4 & 2 \ 2 & 5 \end{pmatrix}$$ above (with $$\det(\Sigma) = 16$$), what is its inverse—the **precision matrix** $$\Lambda = \Sigma^{-1}$$?
+**Quick check.** For the matrix $$\Sigma = \begin{pmatrix} 4 & 2 \ 2 & 5 \end{pmatrix}$$ above (with $$\det(\Sigma) = 16$$), what is its inverse—the **precision matrix** $$\Lambda = \Sigma^{-1}$$?
 
 ---
 

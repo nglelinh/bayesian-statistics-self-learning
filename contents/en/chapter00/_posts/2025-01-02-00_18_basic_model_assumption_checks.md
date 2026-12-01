@@ -344,12 +344,12 @@ Suppose a regression model fits a 6-day time series and leaves residuals:
 
 $$e = [+2,\; +1,\; +1,\; -1,\; -1,\; -2].$$
 
-1. **Check mean and symmetry:** $$ar{e} = 0$$ and values look nicely balanced—a histogram alone looks totally fine!
+1. **Check mean and symmetry:** $$\bar{e} = 0$$ and values look nicely balanced—a histogram alone looks totally fine!
 2. **Compute the lag-1 autocorrelation $$r_1$$ by hand** across the 5 consecutive pairs $$(e_t, e_{t+1})$$:
    - Pairs: $$(2,1),\; (1,1),\; (1,-1),\; (-1,-1),\; (-1,-2)$$.
    - Numerator $$\sum_{t=1}^5 e_t e_{t+1} = 2 + 1 - 1 + 1 + 2 = \mathbf{+5}$$.
    - Denominator $$\sum_{t=1}^6 e_t^2 = 4 + 1 + 1 + 1 + 1 + 4 = \mathbf{12}$$.
-   - $$r_1 pprox rac{5}{12} pprox \mathbf{+0.417}$$!
+   - $$r_1 \approx \frac{5}{12} \approx \mathbf{+0.417}$$!
    Because positive residuals stick together on days 1–3 and negative residuals stick together on days 4–6, the errors are **not independent**—an i.i.d. model will underestimate parameter uncertainty!
 
 ### Explanation: Four Rules for Model Diagnostics Without Overreacting

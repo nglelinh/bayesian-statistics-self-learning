@@ -42,7 +42,7 @@ Sau khi hoàn thành bài học này, bạn sẽ hiểu xác suất không chỉ
 Với người học đã qua chương trình đại học, câu hỏi quan trọng nhất là: *xác suất cơ bản liên quan gì đến các phương pháp hiện đại như MCMC hay suy diễn biến phân (Variational Inference)?* Bức tranh tổng thể tựa trên ba trụ cột:
 
 - **Lý thuyết xác suất tiên đề (Axiomatic Probability):** Xây dựng trên không gian mẫu $$\Omega$$, hệ biến cố và hàm độ đo xác suất $$P$$ thỏa mãn ba tiên đề Kolmogorov (không âm, chuẩn hóa bằng 1, cộng tính). Đây là "luật giao thông" đảm bảo mọi phép tính niềm tin đều nhất quán và không tự mâu thuẫn.
-- **Xác suất có điều kiện & Độc lập có điều kiện:** Nghiên cứu cách không gian mẫu co lại khi có bằng chứng mới. Trong thống kê Bayes, khái niệm **độc lập có điều kiện** (các quan sát $$y_1, \ldots, y_n$$ độc lập khi biết tham số $$	heta$$) chính là lý do ta có thể nhân các likelihood riêng lẻ thành tích $$\prod_i p(y_i \mid 	heta)$$.
+- **Xác suất có điều kiện & Độc lập có điều kiện:** Nghiên cứu cách không gian mẫu co lại khi có bằng chứng mới. Trong thống kê Bayes, khái niệm **độc lập có điều kiện** (các quan sát $$y_1, \ldots, y_n$$ độc lập khi biết tham số $$\theta$$) chính là lý do ta có thể nhân các likelihood riêng lẻ thành tích $$\prod_i p(y_i \mid \theta)$$.
 - **Cầu nối sang Thống kê Bayes:** Định lý Bayes không phải là một tiên đề mới, mà là hệ quả đại số trực tiếp của định nghĩa xác suất có điều kiện $$P(A \cap B) = P(A \mid B)P(B) = P(B \mid A)P(A)$$. Từ đây, mọi mô hình Bayes — dù đơn giản như Beta–Binomial hay phức tạp đến mức phải dùng MCMC — đều chỉ là bài toán chuẩn hóa một tích *prior × likelihood* sao cho tổng (hoặc tích phân) bằng 1.
 
 ---
@@ -178,7 +178,7 @@ Trong các bài học tiếp theo, mọi công cụ Bayesian — từ định l�
 
 ## Giải thích: Từ bảng tần suất 2×2 đến quy tắc cập nhật Bayes
 
-Người học thường thuộc lòng công thức $$P(A \mid B) = rac{P(B \mid A)P(A)}{P(B)}$$ nhưng vẫn bị "đứng hình" khi mẫu số $$P(B)$$ bị ẩn đi. Hãy đọc chậm chuỗi bốn bước sau để thấy mọi bài toán Bayes thực chất chỉ là **cắt lát không gian mẫu**:
+Người học thường thuộc lòng công thức $$P(A \mid B) = \frac{P(B \mid A)P(A)}{P(B)}$$ nhưng vẫn bị "đứng hình" khi mẫu số $$P(B)$$ bị ẩn đi. Hãy đọc chậm chuỗi bốn bước sau để thấy mọi bài toán Bayes thực chất chỉ là **cắt lát không gian mẫu**:
 
 1. **Bắt đầu từ xác suất tiên nghiệm (Prior):** Trước khi thấy bằng chứng $$B$$, toàn bộ không gian mẫu được chia theo các giả thuyết $$A$$ và $$A^c$$ với tỷ lệ $$P(A)$$ và $$P(A^c)$$.
 2. **Đưa bằng chứng qua hàm hợp lý (Likelihood):** Trong từng lát cắt, ta hỏi dữ liệu $$B$$ có khả năng xuất hiện bao nhiêu: $$P(B \mid A)$$ và $$P(B \mid A^c)$$.
@@ -193,24 +193,24 @@ Hãy tính tay bằng **quy đổi trên 10.000 người** (cách trực quan nh
 
 | Trạng thái | Tổng số người | Kết quả Dương tính ($$+$$) | Kết quả Âm tính ($$-$$) |
 | --- | --- | --- | --- |
-| Mắc bệnh ($$D$$) | $$10\,000 	imes 0.01 = 100$$ | $$100 	imes 0.95 = 95$$ | $$100 - 95 = 5$$ |
-| Không bệnh ($$D^c$$) | $$10\,000 	imes 0.99 = 9\,900$$ | $$9\,900 	imes 0.05 = 495$$ | $$9\,900 - 495 = 9\,405$$ |
+| Mắc bệnh ($$D$$) | $$10\,000 \times 0.01 = 100$$ | $$100 \times 0.95 = 95$$ | $$100 - 95 = 5$$ |
+| Không bệnh ($$D^c$$) | $$10\,000 \times 0.99 = 9\,900$$ | $$9\,900 \times 0.05 = 495$$ | $$9\,900 - 495 = 9\,405$$ |
 | **Tổng cộng** | **$$10\,000$$** | **$$95 + 495 = 590$$** | **$$5 + 9\,405 = 9\,410$$** |
 
 Bây giờ chỉ nhìn vào cột Dương tính ($$590$$ người):
 
 $$
-P(D \mid +) = rac{95}{590} pprox 0.1610 \quad (16.1\%)
+P(D \mid +) = \frac{95}{590} \approx 0.1610 \quad (16.1\%)
 $$
 
 Kiểm tra lại bằng công thức Bayes:
-- Tử số (prior × likelihood): $$0.01 	imes 0.95 = 0.0095$$.
-- Mẫu số (bằng chứng toàn phần): $$0.0095 + 0.99 	imes 0.05 = 0.0095 + 0.0495 = 0.0590$$.
-- Hậu nghiệm: $$0.0095 / 0.0590 pprox 0.1610$$.
+- Tử số (prior × likelihood): $$0.01 \times 0.95 = 0.0095$$.
+- Mẫu số (bằng chứng toàn phần): $$0.0095 + 0.99 \times 0.05 = 0.0095 + 0.0495 = 0.0590$$.
+- Hậu nghiệm: $$0.0095 / 0.0590 \approx 0.1610$$.
 
 **Hiểu lầm cần tránh:** Nhầm $$P(+ \mid D) = 95\%$$ với $$P(D \mid +) = 16.1\%$$ (lỗi đảo ngược xác suất có điều kiện — *prosecutor's fallacy*). Khi bệnh hiếm, số ca dương tính giả ($$495$$) áp đảo số ca dương tính thật ($$95$$).
 
-**Kiểm tra nhanh:** Nếu người đó làm **lần xét nghiệm thứ hai độc lập có điều kiện** và tiếp tục dương tính, hãy lấy hậu nghiệm $$0.161$$ làm prior mới: tử số mới là $$0.161 	imes 0.95 = 0.15295$$, phần không bệnh là $$0.839 	imes 0.05 = 0.04195$$, nên hậu nghiệm vọt lên $$0.15295 / (0.15295 + 0.04195) pprox 78.5\%$$. Đó chính là sức mạnh của cập nhật tuần tự Bayes.
+**Kiểm tra nhanh:** Nếu người đó làm **lần xét nghiệm thứ hai độc lập có điều kiện** và tiếp tục dương tính, hãy lấy hậu nghiệm $$0.161$$ làm prior mới: tử số mới là $$0.161 \times 0.95 = 0.15295$$, phần không bệnh là $$0.839 \times 0.05 = 0.04195$$, nên hậu nghiệm vọt lên $$0.15295 / (0.15295 + 0.04195) \approx 78.5\%$$. Đó chính là sức mạnh của cập nhật tuần tự Bayes.
 
 ---
 

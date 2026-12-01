@@ -198,9 +198,9 @@ Compare two tiny 5-person salary datasets (in thousands of dollars):
 
 | Summary Statistic | Clean Sample `[40,45,50,55,60]` | Outlier Sample `[40,45,50,55,500]` | Change Caused by 1 Outlier |
 | :--- | :--- | :--- | :--- |
-| **Mean ($$ar{x}$$)** | $$50.0$$ | $$138.0$$ | **$$+176\%$$ explosion!** |
+| **Mean ($$\bar{x}$$)** | $$50.0$$ | $$138.0$$ | **$$+176\%$$ explosion!** |
 | **Median ($$Q_2$$)** | $$50.0$$ | $$50.0$$ | **$$0\%$$ (unchanged!)** |
-| **Sample SD ($$s$$)** | $$7.91$$ | $$202.4$$ | **$$25.6	imes$$ larger!** |
+| **Sample SD ($$s$$)** | $$7.91$$ | $$202.4$$ | **$$25.6\times$$ larger!** |
 | **IQR ($$Q_3 - Q_1$$)** | $$55 - 45 = 10.0$$ | $$55 - 45 = 10.0$$ | **$$0\%$$ (unchanged!)** |
 
 Look at `138 ± 202` on the outlier sample: it gives a lower bound of $$-64$$ thousand dollars—completely nonsensical—while `median = 50, IQR = 10` remains rock-solid!

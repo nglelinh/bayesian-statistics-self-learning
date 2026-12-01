@@ -21,11 +21,11 @@ This lesson equips you with the exact floating-point survival kit used inside St
 Four numerical-computing rules keep Bayesian software from ever returning `0.0 / 0.0 = NaN`:
 
 1. **IEEE 754 `float64` Dynamic Range:** Positive `float64` numbers span roughly $$10^{-308}$$ to $$10^{+308}$$. Multiplying even 500 typical likelihood densities (each $$\sim 0.1$$) immediately underflows below $$10^{-308}$$ to exact zero!
-2. **Log-Space Turns Products Into Sums:** $$\log\prod_{i=1}^n p(y_i\mid	heta) = \sum_{i=1}^n \log p(y_i\mid	heta)$$. Even for $$n = 1{,}000{,}000$$ data points, the sum sits comfortably around $$-2.3	imes 10^6$$—nowhere near underflow!
+2. **Log-Space Turns Products Into Sums:** $$\log\prod_{i=1}^n p(y_i\mid\theta) = \sum_{i=1}^n \log p(y_i\mid\theta)$$. Even for $$n = 1{,}000{,}000$$ data points, the sum sits comfortably around $$-2.3\times 10^6$$—nowhere near underflow!
 3. **The Log-Sum-Exp (LSE) Trick:** To normalize log-weights $$\ell_1,\dots,\ell_M$$ without `exp(-1000) == 0.0`, subtract $$m = \max_j \ell_j$$ first:
    $$\ln\sum_{j=1}^M e^{\ell_j} = m + \ln\sum_{j=1}^M e^{\ell_j - m}.$$
    Since every shifted exponent $$\ell_j - m \le 0$$ and at least one equals $$0$$ ($$e^0 = 1$$), overflow is impossible and total underflow is impossible!
-4. **Log-Ratio Acceptance in MCMC:** Metropolis–Hastings computes $$\log lpha = \log p(	heta^*) - \log p(	heta)$$ directly in log space and compares against $$\log u$$ ($$u \sim \mathrm{Uniform}(0,1)$$)—never exponentiating giant log-posteriors!
+4. **Log-Ratio Acceptance in MCMC:** Metropolis–Hastings computes $$\log \alpha = \log p(\theta^*) - \log p(\theta)$$ directly in log space and compares against $$\log u$$ ($$u \sim \mathrm{Uniform}(0,1)$$)—never exponentiating giant log-posteriors!
 
 ---
 
@@ -350,11 +350,11 @@ Suppose two candidate models have unnormalized log-posteriors $$\ell_1 = -1000.0
 - **Naive `float64` evaluation:** `np.exp(-1000.0)` returns `0.0`, `np.exp(-1001.0)` returns `0.0`, and `0.0 / (0.0 + 0.0)` explodes into **`NaN`**!
 - **Log-Sum-Exp trick by hand:**
   1. Shift by the maximum: $$m = \max(-1000.0, -1001.0) = -1000.0$$.
-  2. Compute shifted exponentials: $$e^{-1000 - (-1000)} = e^0 = 1.0$$ and $$e^{-1001 - (-1000)} = e^{-1} pprox 0.3679$$.
+  2. Compute shifted exponentials: $$e^{-1000 - (-1000)} = e^0 = 1.0$$ and $$e^{-1001 - (-1000)} = e^{-1} \approx 0.3679$$.
   3. Log-normalizer:
      $$\mathrm{LSE} = -1000.0 + \ln(1 + 0.3679) = -1000.0 + 0.3133 = \mathbf{-999.6867}.$$
   4. Exact normalized posterior probabilities:
-     $$P(M_1) = e^{-1000.0 - (-999.6867)} = e^{-0.3133} pprox \mathbf{0.7311}, \qquad P(M_2) = e^{-1.3133} pprox \mathbf{0.2689}!$$
+     $$P(M_1) = e^{-1000.0 - (-999.6867)} = e^{-0.3133} \approx \mathbf{0.7311}, \qquad P(M_2) = e^{-1.3133} \approx \mathbf{0.2689}!$$
 
 Zero underflow, zero overflow, and exact to full machine precision!
 

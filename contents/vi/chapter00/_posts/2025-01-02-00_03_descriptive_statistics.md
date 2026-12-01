@@ -184,27 +184,27 @@ Trong phân tích Bayesian, mối quan hệ giữa các biến thường đượ
 Khi nhìn vào một tập dữ liệu hay một chuỗi mẫu hậu nghiệm từ MCMC, đừng bao giờ chỉ đọc mỗi số trung bình. Hãy đi chậm qua 4 bước đọc tóm tắt:
 
 1. **So sánh Mean và Median để phát hiện độ lệch:** Nếu Mean $$>$$ Median đáng kể, phân phối lệch phải (có đuôi dài bên phải hoặc ngoại lai lớn).
-2. **Dùng SD kết hợp với IQR:** Với phân phối Chuẩn, $$	ext{IQR} pprox 1.35 	imes 	ext{SD}$$. Nếu SD lớn bất thường so với IQR, gần như chắc chắn có ngoại lai hoặc đuôi nặng.
+2. **Dùng SD kết hợp với IQR:** Với phân phối Chuẩn, $$\text{IQR} \approx 1.35 \times \text{SD}$$. Nếu SD lớn bất thường so với IQR, gần như chắc chắn có ngoại lai hoặc đuôi nặng.
 3. **Liên hệ với hàm mất mát Bayes:** Nếu bạn phải chốt một con số duy nhất từ hậu nghiệm, Mean tối ưu cho phạt sai số bậc hai, Median tối ưu cho phạt sai số bậc một, còn Mode (MAP) tối ưu cho sai số 0–1.
-4. **Kiểm tra tương quan giữa các chiều:** Tương quan $$r pprox 0$$ chỉ loại trừ quan hệ *tuyến tính*, không loại trừ quan hệ phi tuyến (như parabol $$y = x^2$$).
+4. **Kiểm tra tương quan giữa các chiều:** Tương quan $$r \approx 0$$ chỉ loại trừ quan hệ *tuyến tính*, không loại trừ quan hệ phi tuyến (như parabol $$y = x^2$$).
 
 ### Ví dụ tính toán làm từng bước: Tóm tắt mẫu dữ liệu (hoặc mẫu hậu nghiệm) bị lệch
 
 Giả sử bạn thu thập 5 quan sát về thời gian phản hồi API (tính bằng mili-giây): $$x = \{10, 12, 14, 14, 50\}$$.
 
 - **Bước 1 — Vị trí trung tâm:**
-  - Mean: $$ar{x} = rac{10 + 12 + 14 + 14 + 50}{5} = rac{100}{5} = 20	ext{ ms}$$.
-  - Median (giá trị đứng thứ 3 sau khi sắp xếp): $$14	ext{ ms}$$.
-  - Mode (xuất hiện nhiều nhất): $$14	ext{ ms}$$.
+  - Mean: $$\bar{x} = \frac{10 + 12 + 14 + 14 + 50}{5} = \frac{100}{5} = 20\text{ ms}$$.
+  - Median (giá trị đứng thứ 3 sau khi sắp xếp): $$14\text{ ms}$$.
+  - Mode (xuất hiện nhiều nhất): $$14\text{ ms}$$.
   Nhận xét: Chỉ một ngoại lai $$50$$ đã kéo Mean lên $$20$$ — cao hơn cả 4/5 giá trị thực tế!
 - **Bước 2 — Độ phân tán (tính tay phương sai mẫu hiệu chỉnh $$n-1$$):**
   - Các độ lệch $$(x_i - 20)$$: $$-10, -8, -6, -6, +30$$.
   - Tổng bình phương độ lệch: $$100 + 64 + 36 + 36 + 900 = 1136$$.
-  - Phương sai mẫu: $$s^2 = rac{1136}{5 - 1} = 284 \implies s = \sqrt{284} pprox 16.85	ext{ ms}$$.
+  - Phương sai mẫu: $$s^2 = \frac{1136}{5 - 1} = 284 \implies s = \sqrt{284} \approx 16.85\text{ ms}$$.
 - **Bước 3 — Tương phản khi bỏ ngoại lai $$50$$ (chỉ xét 4 giá trị đầu):**
-  - Mean mới: $$rac{10+12+14+14}{4} = 12.5	ext{ ms}$$; độ lệch chuẩn mới chỉ còn $$\sqrt{rac{6.25+0.25+2.25+2.25}{3}} pprox 1.91	ext{ ms}$$ — giảm gần 9 lần!
+  - Mean mới: $$\frac{10+12+14+14}{4} = 12.5\text{ ms}$$; độ lệch chuẩn mới chỉ còn $$\sqrt{\frac{6.25+0.25+2.25+2.25}{3}} \approx 1.91\text{ ms}$$ — giảm gần 9 lần!
 
-**Hiểu lầm cần tránh:** Dùng công thức $$ar{x} \pm 2s$$ để báo cáo khoảng bất định cho phân phối lệch: trong ví dụ trên, $$20 - 2(16.85) = -13.7	ext{ ms}$$ — một thời gian phản hồi âm vô nghĩa! Trong Bayes, luôn dùng phân vị hậu nghiệm (ví dụ phân vị 2.5% và 97.5%) hoặc HDI.
+**Hiểu lầm cần tránh:** Dùng công thức $$\bar{x} \pm 2s$$ để báo cáo khoảng bất định cho phân phối lệch: trong ví dụ trên, $$20 - 2(16.85) = -13.7\text{ ms}$$ — một thời gian phản hồi âm vô nghĩa! Trong Bayes, luôn dùng phân vị hậu nghiệm (ví dụ phân vị 2.5% và 97.5%) hoặc HDI.
 
 **Kiểm tra nhanh:** Nếu ta nhân toàn bộ dữ liệu với 2 (đổi đơn vị), Mean và SD tăng gấp 2 lần, còn phương sai tăng gấp $$2^2 = 4$$ lần.
 

@@ -24,8 +24,7 @@ Sau khi hoàn thành bài học này, bạn sẽ hiểu rõ bản chất của *
 
 Ba trụ cột kết nối bài T-test cổ điển với tư duy Bayes chuyên sâu:
 
-- **Hậu quả của việc ước lượng $$\sigma$$ từ mẫu nhỏ:** Khi cỡ mẫu $$n$$ nhỏ, độ lệch chuẩn mẫu $$s$$ có thể ngẫu nhiên bị ước lượng *quá nhỏ*, làm tỷ số $$t = (ar{x} - \mu_0)/(s/\sqrt{n})$$ phình to bất thường. Bậc tự do $$
-u = n - 1$$ điều chỉnh độ dày của hai đuôi để bù đắp cho chính sự bất định này.
+- **Hậu quả của việc ước lượng $$\sigma$$ từ mẫu nhỏ:** Khi cỡ mẫu $$n$$ nhỏ, độ lệch chuẩn mẫu $$s$$ có thể ngẫu nhiên bị ước lượng *quá nhỏ*, làm tỷ số $$t = (\bar{x} - \mu_0)/(s/\sqrt{n})$$ phình to bất thường. Bậc tự do $$\nu = n - 1$$ điều chỉnh độ dày của hai đuôi để bù đắp cho chính sự bất định này.
 - **Biểu diễn hỗn hợp tỷ lệ (Scale Mixture of Normals):** Về mặt giải tích, một phân phối Student-$$t$$ thực chất là hỗn hợp vô hạn các phân phối Chuẩn có cùng trung bình nhưng phương sai biến thiên theo phân phối Inverse-Gamma. Chính cấu trúc hỗn hợp này giúp Student-$$t$$ "chấp nhận" ngoại lai mà không bị kéo lệch tâm mạnh như phân phối Chuẩn.
 - **Cầu nối sang Thống kê Bayes (Mô hình BEST của Kruschke):** Thay vì chỉ ra một p-value nhị phân từ T-test, cách tiếp cận Bayes đặt likelihood Student-$$t$$ cho từng nhóm và tính phân phối hậu nghiệm của hiệu hai trung bình $$\mu_1 - \mu_2$$, hiệu độ lệch chuẩn $$\sigma_1 - \sigma_2$$ và độ lớn hiệu ứng (*effect size*) cùng một lúc.
 
@@ -51,7 +50,7 @@ Trong đó, $$\bar{x}$$ là trung bình mẫu, $$\mu_0$$ là giá trị giả th
 
 ### Diễn giải giá trị T
 
-Giá trị t cho biết trung bình mẫu nằm cách giá trị giả thuyết $$\mu_0$$ bao nhiêu lần sai số chuẩn. Nếu **$$|t|$$ lớn**, trung bình mẫu cách xa $$\mu_0$$ đáng kể, tạo bằng chứng mạnh hơn chống lại $$H_0$$; ngược lại, nếu **$$|t|$$ nhỏ**, trung bình mẫu nằm gần $$\mu_0$$ nên chưa có nhiều bằng chứng để nghi ngờ giả thuyết không.
+Giá trị t cho biết trung bình mẫu nằm cách giá trị giả thuyết $$\mu_0$$ bao nhiêu lần sai số chuẩn. Nếu **$$\vert t\vert $$ lớn**, trung bình mẫu cách xa $$\mu_0$$ đáng kể, tạo bằng chứng mạnh hơn chống lại $$H_0$$; ngược lại, nếu **$$\vert t\vert $$ nhỏ**, trung bình mẫu nằm gần $$\mu_0$$ nên chưa có nhiều bằng chứng để nghi ngờ giả thuyết không.
 
 *Cách đọc hình: Bốn biểu đồ dưới đây minh họa các mức độ cực đoan khác nhau của giá trị t và sự thay đổi tương ứng của p-value.*
 
@@ -89,7 +88,7 @@ Phân phối t có dạng hình chuông đối xứng giống phân phối chu�
 
 ### Vì sao đuôi dày hơn?
 
-Khi cỡ mẫu nhỏ, $$s$$ dao động mạnh quanh $$\sigma$$. Trong những mẫu mà $$s$$ ngẫu nhiên nhỏ hơn $$\sigma$$ thật, giá trị $$|t|$$ sẽ bị phóng đại lên. Phần đuôi dày hơn của phân phối t giúp điều chỉnh cho sự bất định này, đòi hỏi bằng chứng mạnh hơn mới bác bỏ $$H_0$$ khi mẫu nhỏ.
+Khi cỡ mẫu nhỏ, $$s$$ dao động mạnh quanh $$\sigma$$. Trong những mẫu mà $$s$$ ngẫu nhiên nhỏ hơn $$\sigma$$ thật, giá trị $$\vert t\vert $$ sẽ bị phóng đại lên. Phần đuôi dày hơn của phân phối t giúp điều chỉnh cho sự bất định này, đòi hỏi bằng chứng mạnh hơn mới bác bỏ $$H_0$$ khi mẫu nhỏ.
 
 ![So sánh Phân phối T và Phân phối Chuẩn]({{ site.baseurl }}/img/chapter_img/chapter00/t_vs_normal_distribution.png)
 
@@ -188,7 +187,7 @@ Student's two-sample t-test giả định hai nhóm có cùng phương sai (homo
 
 Một kiểm định t trả về hai đại lượng chính:
 
-1. **Giá trị t (t-value)**: đo khoảng cách giữa dữ liệu quan sát và giả thuyết không theo đơn vị sai số chuẩn; $$|t|$$ càng lớn thì bằng chứng chống lại $$H_0$$ càng mạnh.
+1. **Giá trị t (t-value)**: đo khoảng cách giữa dữ liệu quan sát và giả thuyết không theo đơn vị sai số chuẩn; $$\vert t\vert $$ càng lớn thì bằng chứng chống lại $$H_0$$ càng mạnh.
 2. **P-value**: xác suất quan sát được giá trị t ít nhất cực đoan như vậy nếu $$H_0$$ đúng. P-value nhỏ hơn mức $$\alpha$$ (thường là 0.05) thường được gọi là "có ý nghĩa thống kê", còn p-value lớn chỉ cho biết chưa có đủ bằng chứng để bác bỏ $$H_0$$.
 
 **Lưu ý quan trọng:** p-value **không** cho biết xác suất $$H_0$$ đúng và **không** đo tầm quan trọng thực tiễn của hiệu ứng; do đó luôn cần báo cáo kèm **kích thước hiệu ứng (effect size)** và **khoảng tin cậy (confidence interval)**.
@@ -261,34 +260,30 @@ Trong các chương tiếp theo, bạn sẽ thấy thống kê Bayesian khắc p
 
 Hãy đi chậm qua 4 bước để vừa làm chủ phép tính tay T-test cổ điển, vừa nhìn thấy bản chất Bayes ẩn bên trong:
 
-1. **Tính trung bình mẫu $$ar{x}$$ và độ lệch chuẩn mẫu $$s$$** (chia cho $$n - 1$$, bậc tự do $$
-u = n - 1$$).
-2. **Tính sai số chuẩn $$	ext{SE} = s/\sqrt{n}$$:** Đo độ dao động dự kiến của trung bình mẫu.
-3. **Tính thống kê $$t = rac{ar{x} - \mu_0}{	ext{SE}}$$** và so với giá trị tới hạn $$t_{
-u, 0.975}$$ (với $$
-u = 3$$ là $$3.182$$, lớn hơn hẳn mốc $$1.96$$ của phân phối Chuẩn!).
+1. **Tính trung bình mẫu $$\bar{x}$$ và độ lệch chuẩn mẫu $$s$$** (chia cho $$n - 1$$, bậc tự do $$\nu = n - 1$$).
+2. **Tính sai số chuẩn $$\text{SE} = s/\sqrt{n}$$:** Đo độ dao động dự kiến của trung bình mẫu.
+3. **Tính thống kê $$t = \frac{\bar{x} - \mu_0}{\text{SE}}$$** và so với giá trị tới hạn $$t_{\nu, 0.975}$$ (với $$\nu = 3$$ là $$3.182$$, lớn hơn hẳn mốc $$1.96$$ của phân phối Chuẩn!).
 4. **Góc nhìn Bayes tương ứng:** Với prior không thông tin chuẩn hóa $$p(\mu, \sigma^2) \propto 1/\sigma^2$$, phân phối hậu nghiệm chính xác của $$\mu$$ sau khi tích phân hóa $$\sigma^2$$ chính là phân phối Student-$$t$$ dịch chuyển:
-   $$rac{\mu - ar{x}}{s/\sqrt{n}} \;\Bigert\; 	ext{data} \;\sim\; t_{n-1}.$$
+   $$\frac{\mu - \bar{x}}{s/\sqrt{n}} \;\Big\vert\; \text{data} \;\sim\; t_{n-1}.$$
 
 ### Ví dụ tính toán làm từng bước: 4 mẻ thí nghiệm nhỏ kiểm tra hàm lượng chuẩn $$\mu_0 = 100$$
 
 Bạn đo hàm lượng hoạt chất trên $$n = 4$$ mẫu thử độc lập và thu được: $$x = \{104, 108, 102, 106\}$$.
 
 - **Bước 1 — Trung bình và độ lệch chuẩn mẫu:**
-  - $$ar{x} = rac{104 + 108 + 102 + 106}{4} = rac{420}{4} = 105$$.
+  - $$\bar{x} = \frac{104 + 108 + 102 + 106}{4} = \frac{420}{4} = 105$$.
   - Độ lệch so với $$105$$: $$-1, +3, -3, +1$$; tổng bình phương $$= 1 + 9 + 9 + 1 = 20$$.
-  - $$s^2 = rac{20}{4 - 1} = rac{20}{3} pprox 6.667 \implies s pprox 2.582$$.
+  - $$s^2 = \frac{20}{4 - 1} = \frac{20}{3} \approx 6.667 \implies s \approx 2.582$$.
 - **Bước 2 — Sai số chuẩn và thống kê $$t$$:**
-  - $$	ext{SE} = rac{2.582}{\sqrt{4}} = rac{2.582}{2} = 1.291$$.
-  - $$t = rac{105 - 100}{1.291} pprox 3.873$$ với bậc tự do $$
-u = 3$$.
+  - $$\text{SE} = \frac{2.582}{\sqrt{4}} = \frac{2.582}{2} = 1.291$$.
+  - $$t = \frac{105 - 100}{1.291} \approx 3.873$$ với bậc tự do $$\nu = 3$$.
 - **Bước 3 — Đối chiếu hai trường phái trên cùng con số:**
-  - *Frequentist:* Vì $$t = 3.873 > t_{3, 0.975} = 3.182$$, ta bác bỏ $$H_0: \mu = 100$$ ở mức $$lpha = 0.05$$ ($$p pprox 0.030$$).
-  - *Bayes (với prior tham chiếu $$1/\sigma^2$$):* Khoảng tin cậy hậu nghiệm 95% của $$\mu$$ là $$105 \pm 3.182 	imes 1.291 = [100.89, 109.11]$$, và ta được phép phát biểu trực tiếp: *"Xác suất hậu nghiệm để hàm lượng thật lớn hơn 100 là $$1 - P(T_3 \le -3.873) pprox 98.5\%$$."*
+  - *Frequentist:* Vì $$t = 3.873 > t_{3, 0.975} = 3.182$$, ta bác bỏ $$H_0: \mu = 100$$ ở mức $$\alpha = 0.05$$ ($$p \approx 0.030$$).
+  - *Bayes (với prior tham chiếu $$1/\sigma^2$$):* Khoảng tin cậy hậu nghiệm 95% của $$\mu$$ là $$105 \pm 3.182 \times 1.291 = [100.89, 109.11]$$, và ta được phép phát biểu trực tiếp: *"Xác suất hậu nghiệm để hàm lượng thật lớn hơn 100 là $$1 - P(T_3 \le -3.873) \approx 98.5\%$$."*
 
-**Hiểu lầm cần tránh:** Dùng mốc $$\pm 1.96 	imes 	ext{SE}$$ cho mẫu nhỏ $$n = 4$$: khoảng thu được sẽ chỉ là $$[102.47, 107.53]$$ — hẹp giả tạo tới gần 40% vì đã bỏ qua bất định của $$\sigma$$!
+**Hiểu lầm cần tránh:** Dùng mốc $$\pm 1.96 \times \text{SE}$$ cho mẫu nhỏ $$n = 4$$: khoảng thu được sẽ chỉ là $$[102.47, 107.53]$$ — hẹp giả tạo tới gần 40% vì đã bỏ qua bất định của $$\sigma$$!
 
-**Kiểm tra nhanh:** Khi $$n$$ tăng lên trên 30, giá trị tới hạn $$t_{n-1, 0.975}$$ tiến rất sát về $$1.96$$ (ví dụ $$t_{30, 0.975} pprox 2.042$$), cho thấy sự bất định do chưa biết $$\sigma$$ dần tan biến khi có nhiều dữ liệu.
+**Kiểm tra nhanh:** Khi $$n$$ tăng lên trên 30, giá trị tới hạn $$t_{n-1, 0.975}$$ tiến rất sát về $$1.96$$ (ví dụ $$t_{30, 0.975} \approx 2.042$$), cho thấy sự bất định do chưa biết $$\sigma$$ dần tan biến khi có nhiều dữ liệu.
 
 ---
 

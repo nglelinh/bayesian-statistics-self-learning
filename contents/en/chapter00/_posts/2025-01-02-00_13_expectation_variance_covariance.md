@@ -24,7 +24,7 @@ Four identities do 90% of the algebraic heavy lifting in probability and Bayesia
 2. **Variance Scaling & Sum Law:** $$\mathrm{Var}(aX + b) = a^2\mathrm{Var}(X)$$ (constants vanish, scales square!), and for two variables: $$\mathrm{Var}(X + Y) = \mathrm{Var}(X) + \mathrm{Var}(Y) + 2\mathrm{Cov}(X, Y)$$.
 3. **Covariance & Dimensionless Correlation:** $$\mathrm{Cov}(X, Y) = \mathbb{E}[XY] - \mathbb{E}[X]\mathbb{E}[Y]$$ depends on units; dividing by $$\sigma_X\sigma_Y$$ gives correlation $$
 ho \in [-1, 1]$$.
-4. **Law of Total Expectation & Variance (Hierarchical Bayes Engine):** $$\mathrm{Var}(Y) = \mathbb{E}[\mathrm{Var}(Y\mid	heta)] + \mathrm{Var}(\mathbb{E}[Y\mid	heta])$$ decomposes total predictive uncertainty into *within-model noise* plus *parameter uncertainty*!
+4. **Law of Total Expectation & Variance (Hierarchical Bayes Engine):** $$\mathrm{Var}(Y) = \mathbb{E}[\mathrm{Var}(Y\mid\theta)] + \mathrm{Var}(\mathbb{E}[Y\mid\theta])$$ decomposes total predictive uncertainty into *within-model noise* plus *parameter uncertainty*!
 
 ---
 
@@ -145,22 +145,22 @@ Suppose two investments $$(X, Y)$$ have 3 equally likely market scenarios (each 
 
 1. **Means:** $$\mathbb{E}[X] = 0$$, $$\mathbb{E}[Y] = 0$$.
 2. **Variances:**
-   $$\mathrm{Var}(X) = rac{36 + 0 + 36}{3} = 24, \qquad \mathrm{Var}(Y) = rac{4 + 0 + 4}{3} = rac{8}{3} pprox 2.67.$$
+   $$\mathrm{Var}(X) = \frac{36 + 0 + 36}{3} = 24, \qquad \mathrm{Var}(Y) = \frac{4 + 0 + 4}{3} = \frac{8}{3} \approx 2.67.$$
 3. **Covariance:**
-   $$\mathrm{Cov}(X, Y) = \mathbb{E}[XY] - 0 = rac{6(-2) + 0 + (-6)(2)}{3} = rac{-24}{3} = \mathbf{-8}.$$
+   $$\mathrm{Cov}(X, Y) = \mathbb{E}[XY] - 0 = \frac{6(-2) + 0 + (-6)(2)}{3} = \frac{-24}{3} = \mathbf{-8}.$$
 4. **Verify the Variance Sum Law:**
-   - Via formula: $$\mathrm{Var}(X+Y) = 24 + rac{8}{3} + 2(-8) = 8 + rac{8}{3} = rac{32}{3} pprox \mathbf{10.67}$$.
-   - Directly from column $$X+Y = (+4, 0, -4)$$: $$rac{16 + 0 + 16}{3} = rac{32}{3} pprox \mathbf{10.67}$$ — exact match! Negative covariance cut the variance of $$X$$ by more than half!
+   - Via formula: $$\mathrm{Var}(X+Y) = 24 + \frac{8}{3} + 2(-8) = 8 + \frac{8}{3} = \frac{32}{3} \approx \mathbf{10.67}$$.
+   - Directly from column $$X+Y = (+4, 0, -4)$$: $$\frac{16 + 0 + 16}{3} = \frac{32}{3} \approx \mathbf{10.67}$$ — exact match! Negative covariance cut the variance of $$X$$ by more than half!
 
 ### Explanation: Four Rules for Working With Expectations and Covariance
 
 1. **Zero covariance does NOT prove independence:** If $$X \in \{-1, 0, 1\}$$ symmetrically and $$Y = X^2$$, then $$\mathrm{Cov}(X, Y) = 0$$ even though $$Y$$ is 100% determined by $$X$$!
 2. **Never add standard deviations—add *variances* (plus $$2\mathrm{Cov}$$):** Adding $$\sigma_X + \sigma_Y$$ overestimates uncertainty whenever variables are independent or negatively correlated.
-3. **In Bayesian regression, slope $$eta_1$$ and intercept $$eta_0$$ are almost always negatively correlated:** Shifting the regression line up forces it to tilt flatter unless you **center** predictors ($$x_i - ar{x}$$), which drives $$\mathrm{Cov}(eta_0, eta_1) 	o 0$$!
-4. **Monte Carlo turns any expectation into a simple average:** Once you have $$S$$ posterior draws $$	heta^{(1)},\dots,	heta^{(S)}$$, $$\mathbb{E}[g(	heta)\mid y] pprox rac{1}{S}\sum g(	heta^{(s)})$$ works for *any* nonlinear function $$g$$!
+3. **In Bayesian regression, slope $$\beta_1$$ and intercept $$\beta_0$$ are almost always negatively correlated:** Shifting the regression line up forces it to tilt flatter unless you **center** predictors ($$x_i - \bar{x}$$), which drives $$\mathrm{Cov}(\beta_0, \beta_1) \to 0$$!
+4. **Monte Carlo turns any expectation into a simple average:** Once you have $$S$$ posterior draws $$\theta^{(1)},\dots,\theta^{(S)}$$, $$\mathbb{E}[g(\theta)\mid y] \approx \frac{1}{S}\sum g(\theta^{(s)})$$ works for *any* nonlinear function $$g$$!
 
 **Quick check.** In the 3-scenario example above, what is the exact correlation $$
-ho(X, Y) = rac{\mathrm{Cov}(X,Y)}{\sqrt{\mathrm{Var}(X)\mathrm{Var}(Y)}}$$?
+ho(X, Y) = \frac{\mathrm{Cov}(X,Y)}{\sqrt{\mathrm{Var}(X)\mathrm{Var}(Y)}}$$?
 
 ---
 

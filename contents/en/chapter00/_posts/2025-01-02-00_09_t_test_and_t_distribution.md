@@ -20,18 +20,10 @@ This lesson explains *why* estimating $$\sigma$$ thickens the tails of the sampl
 
 Four insights connect Gosset’s 1908 brewery discovery directly to modern Bayesian modeling:
 
-1. **The Price of Unknown $$\sigma$$:** Replacing known $$\sigma$$ with noisy sample $$S$$ in $$T = rac{ar{X}-\mu}{S/\sqrt{n}}$$ injects extra variability into the denominator, producing heavier tails governed by **degrees of freedom $$
-u = n - 1$$**.
-2. **Convergence to Normal as $$
-u 	o \infty$$:** At $$
-u = 3$$, the 95% critical value is $$3.182$$ (far wider than $$1.960$$); by $$
-u = 30$$ it shrinks to $$2.042$$; as $$
-u	o\infty$$, $$t_
-u 	o \mathcal{N}(0,1)$$.
+1. **The Price of Unknown $$\sigma$$:** Replacing known $$\sigma$$ with noisy sample $$S$$ in $$T = \frac{\bar{X}-\mu}{S/\sqrt{n}}$$ injects extra variability into the denominator, producing heavier tails governed by **degrees of freedom $$\nu = n - 1$$**.
+2. **Convergence to Normal as $$\nu \to \infty$$:** At $$\nu = 3$$, the 95% critical value is $$3.182$$ (far wider than $$1.960$$); by $$\nu = 30$$ it shrinks to $$2.042$$; as $$\nu\to\infty$$, $$t_\nu \to \mathcal{N}(0,1)$$.
 3. **Exact Bayesian Appearance (Marginalizing $$\sigma^2$$):** In a Bayesian Normal model with unknown mean $$\mu$$ *and* unknown variance $$\sigma^2$$, integrating out $$\sigma^2$$ yields an exact **Student-$$t$$ posterior** for $$\mu$$!
-4. **Heavy-Tailed Robustness:** Because Student-$$t$$ (with small $$
-u$, say $$
-u = 3	ext{–}5$$) assigns much higher probability to extreme values than a Gaussian, using a Student-$$t$$ likelihood in Bayesian regression makes your posterior nearly immune to wild outliers!
+4. **Heavy-Tailed Robustness:** Because Student-$$t$$ (with small $$\nu$, say $$\nu = 3\text{–}5$$) assigns much higher probability to extreme values than a Gaussian, using a Student-$$t$$ likelihood in Bayesian regression makes your posterior nearly immune to wild outliers!
 
 ---
 
@@ -122,7 +114,7 @@ Simulates the t statistic and compares it with the t and normal densities as n g
 <div class="interactive-demo" markdown="1">
 <div data-demo="pvalue-explainer" data-lang="en" data-tab="tdist"></div>
 </div>
-<script src="{{ '/public/js/explainers/bayes-explainer.js' | relative_url }}"></script>
+<script src="{{ '/public/js/explainers/bayes-explainer.js' \vert  relative_url }}"></script>
 
 ## Types of T-tests
 
@@ -281,13 +273,13 @@ This is a very small effect size. That means not only is the p-value not small e
 
 ## Comparing the T-test with the Z-test
 
-| Feature | Z-test | T-test |
-|----------|--------|--------|
-| **When to use** | Population $$\sigma$$ known | $$\sigma$$ unknown (use $$s$$) |
-| **Distribution** | Normal(0, 1) | t-distribution (df) |
-| **Tails** | Thinner | Heavier |
-| **Critical values** | Fixed | Depend on df |
-| **In practice** | Rarely used | Very common |
+\vert  Feature \vert  Z-test \vert  T-test \vert 
+\vert ----------\vert --------\vert --------\vert 
+\vert  **When to use** \vert  Population $$\sigma$$ known \vert  $$\sigma$$ unknown (use $$s$$) \vert 
+\vert  **Distribution** \vert  Normal(0, 1) \vert  t-distribution (df) \vert 
+\vert  **Tails** \vert  Thinner \vert  Heavier \vert 
+\vert  **Critical values** \vert  Fixed \vert  Depend on df \vert 
+\vert  **In practice** \vert  Rarely used \vert  Very common \vert 
 
 **Relationship:** As $$n \to \infty$$, t-distribution $$\to$$ Normal distribution
 
@@ -304,13 +296,13 @@ In later chapters, you will see how the Bayesian approach addresses these limita
 ### Worked Numerical Example: One-Sample $$t$$-Test on a Small Batch ($$n = 4$$ vs. $$n = 25$$)
 
 Suppose Guinness tests $$n = 4$$ barley batches and measures yield difference from target ($$\mu_0 = 0$$): `[2, 4, 6, 8]`:
-1. **Sample mean & SD:** $$ar{x} = 5.0$$; sum of squared deviations $$(-3)^2 + (-1)^2 + 1^2 + 3^2 = 20$$; sample variance $$s^2 = rac{20}{4-1} = 6.667 \implies s pprox 2.582$$.
+1. **Sample mean & SD:** $$\bar{x} = 5.0$$; sum of squared deviations $$(-3)^2 + (-1)^2 + 1^2 + 3^2 = 20$$; sample variance $$s^2 = \frac{20}{4-1} = 6.667 \implies s \approx 2.582$$.
 2. **Standard error & $$t$$-statistic:**
-   $$\mathrm{SE} = rac{2.582}{\sqrt{4}} = 1.291, \qquad t = rac{5.0 - 0}{1.291} = \mathbf{3.873} \quad (df = 3).$$
+   $$\mathrm{SE} = \frac{2.582}{\sqrt{4}} = 1.291, \qquad t = \frac{5.0 - 0}{1.291} = \mathbf{3.873} \quad (df = 3).$$
 3. **Compare $$t$$ critical value vs. naive Normal $$z$$:**
    - Naive $$z$$-test (WRONG for $$n=4$$!): 95% critical value $$1.960$$ $$\implies$$ CI $$5.0 \pm 2.53 = [2.47, 7.53]$$ (falsely narrow!).
    - Proper $$t$$-test ($$df = 3$$): 95% critical value $$t_{0.025;\,3} = \mathbf{3.182}$$ $$\implies$$ CI $$5.0 \pm 4.11 = [0.89, 9.11]$$ (**62% wider**!).
-   Since $$3.873 > 3.182$$ ($$p pprox 0.030 < 0.05$$), we still reject $$H_0$$, but with an *honest* uncertainty interval!
+   Since $$3.873 > 3.182$$ ($$p \approx 0.030 < 0.05$$), we still reject $$H_0$$, but with an *honest* uncertainty interval!
 
 ### Explanation: Four Rules for Using Student-$$t$$ Effectively
 
@@ -326,7 +318,7 @@ Suppose Guinness tests $$n = 4$$ barley batches and measures yield difference fr
 ## Reference videos
 
 - [Introduction to the t Distribution (non-technical)](https://www.youtube.com/watch?v=Uv6nGIgZMVw) — jbstatistics, English. **watch first**. Watch why we must use the t distribution when the standard deviation is only estimated from the sample, exactly the reason the lesson replaces the Normal with t.
-- [Introduction to t statistics | Confidence intervals | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=a2rd4Qy8yNI) — Khan Academy, English. Watch the t statistic and the corresponding confidence interval, supporting the example of comparing a sample mean with a given value.
+- [Introduction to t statistics \vert  Confidence intervals \vert  AP Statistics \vert  Khan Academy](https://www.youtube.com/watch?v=a2rd4Qy8yNI) — Khan Academy, English. Watch the t statistic and the corresponding confidence interval, supporting the example of comparing a sample mean with a given value.
 - [StatQuickie: Which t test to use](https://www.youtube.com/watch?v=nnBJeb_I-q8) — StatQuest with Josh Starmer, English. Watch how to choose the form of t-test according to the sampling design, used for the part of the lesson that distinguishes testing situations.
 
 ## Exercises

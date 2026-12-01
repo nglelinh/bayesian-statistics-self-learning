@@ -20,10 +20,10 @@ This lesson unpacks frequentist hypothesis testing honestly—null/alternative f
 
 Four distinctions clarify exactly what p-values can and cannot tell you:
 
-1. **The Exact Conditional Direction of a p-value:** $$p	ext{-value} = P(	ext{data as or more extreme} \mid H_0	ext{ true})$$. It conditions on $$H_0$$; it **cannot** compute $$P(H_0 \mid 	ext{data})$$ without a prior!
-2. **Type I ($$lpha$$) vs. Type II ($$eta$$) Error & Power ($$1-eta$$):** Fixing $$lpha = 0.05$$ bounds the long-run false-positive rate under $$H_0$$, while power measures your ability to detect a true effect of size $$\delta$$.
+1. **The Exact Conditional Direction of a p-value:** $$p\text{-value} = P(\text{data as or more extreme} \mid H_0\text{ true})$$. It conditions on $$H_0$$; it **cannot** compute $$P(H_0 \mid \text{data})$$ without a prior!
+2. **Type I ($$\alpha$$) vs. Type II ($$\beta$$) Error & Power ($$1-\beta$$):** Fixing $$\alpha = 0.05$$ bounds the long-run false-positive rate under $$H_0$$, while power measures your ability to detect a true effect of size $$\delta$$.
 3. **Statistical Significance vs. Practical Effect Size:** With $$n = 100{,}000$$ users, a microscopic $$0.1\%$$ lift produces $$p < 0.001$$ even if it is commercially worthless.
-4. **The Bayesian Contrast:** Instead of a binary reject/fail-to-reject threshold on a hypothetical sampling tail, Bayesian analysis directly computes $$P(	heta > 0 \mid 	ext{data})$$ and a full credible distribution over effect sizes.
+4. **The Bayesian Contrast:** Instead of a binary reject/fail-to-reject threshold on a hypothetical sampling tail, Bayesian analysis directly computes $$P(\theta > 0 \mid \text{data})$$ and a full credible distribution over effect sizes.
 
 ---
 
@@ -355,24 +355,24 @@ However, the Bayesian approach is not a magic solution to all problems. It has i
 
 ### Worked Numerical Example: One-Sample Z-Test by Hand (and Why Sample Size Drives p-values)
 
-Suppose a factory claims lightbulbs last $$\mu_0 = 1000	ext{ hours}$$ (known $$\sigma = 100	ext{ hours}$$). You test $$n = 25$$ bulbs and observe $$ar{x} = 955	ext{ hours}$$ (two-sided test, $$lpha = 0.05$$):
+Suppose a factory claims lightbulbs last $$\mu_0 = 1000\text{ hours}$$ (known $$\sigma = 100\text{ hours}$$). You test $$n = 25$$ bulbs and observe $$\bar{x} = 955\text{ hours}$$ (two-sided test, $$\alpha = 0.05$$):
 
-1. **Standard error of the mean:** $$\mathrm{SE} = rac{100}{\sqrt{25}} = 20	ext{ hours}$$.
-2. **Test statistic:** $$z = rac{955 - 1000}{20} = -2.25$$.
+1. **Standard error of the mean:** $$\mathrm{SE} = \frac{100}{\sqrt{25}} = 20\text{ hours}$$.
+2. **Test statistic:** $$z = \frac{955 - 1000}{20} = -2.25$$.
 3. **Two-sided p-value:** $$P(\lvert Z
-vert \ge 2.25) = 2 	imes 0.0122 = \mathbf{0.0244} < 0.05$$ $$\implies$$ reject $$H_0$$.
-4. **Now check the sample-size sensitivity:** Suppose the true difference were a tiny **5 hours** ($$ar{x} = 995$$):
+vert \ge 2.25) = 2 \times 0.0122 = \mathbf{0.0244} < 0.05$$ $$\implies$$ reject $$H_0$$.
+4. **Now check the sample-size sensitivity:** Suppose the true difference were a tiny **5 hours** ($$\bar{x} = 995$$):
    - At $$n = 25$$: $$z = -5/20 = -0.25 \implies p = 0.80$$ (not significant).
-   - At $$n = 25{,}000$$: $$\mathrm{SE} = 100/\sqrt{25{,}000} pprox 0.632 \implies z = -7.91 \implies p < 10^{-14}$$ ("highly significant" for a trivial 0.5% change!).
+   - At $$n = 25{,}000$$: $$\mathrm{SE} = 100/\sqrt{25{,}000} \approx 0.632 \implies z = -7.91 \implies p < 10^{-14}$$ ("highly significant" for a trivial 0.5% change!).
 
 ### Explanation: Four Rules for Reading p-values Without Falling Into Traps
 
 1. **Never translate `p = 0.024` as "2.4% chance $$H_0$$ is true":** That flips $$P(D\mid H_0)$$ into $$P(H_0\mid D)$$, ignoring the prior plausibility of $$H_0$$!
 2. **Never interpret `p = 0.20` as "proof of no effect":** High p-values often just mean low sample size / low statistical power.
-3. **Always pair p-values with effect size and confidence/credible intervals:** Knowing the bulb lasts $$955 \pm 39.2	ext{ hours}$$ tells you *how much* shorter it lasts, not just whether it differs from 1000.
-4. **Watch out for multiple comparisons and stopping early:** Testing 20 hypotheses at $$lpha = 0.05$$ gives a $$1 - 0.95^{20} = 64.2\%$$ chance of at least one false positive!
+3. **Always pair p-values with effect size and confidence/credible intervals:** Knowing the bulb lasts $$955 \pm 39.2\text{ hours}$$ tells you *how much* shorter it lasts, not just whether it differs from 1000.
+4. **Watch out for multiple comparisons and stopping early:** Testing 20 hypotheses at $$\alpha = 0.05$$ gives a $$1 - 0.95^{20} = 64.2\%$$ chance of at least one false positive!
 
-**Quick check.** In the lightbulb test above ($$\mu_0 = 1000, \sigma = 100, ar{x} = 955$$), if you had only tested $$n = 9$$ bulbs instead of $$25$$, what would the new $$z$$-statistic be, and would you still reject $$H_0$$ at $$lpha = 0.05$$ ($$\lvert z
+**Quick check.** In the lightbulb test above ($$\mu_0 = 1000, \sigma = 100, \bar{x} = 955$$), if you had only tested $$n = 9$$ bulbs instead of $$25$$, what would the new $$z$$-statistic be, and would you still reject $$H_0$$ at $$\alpha = 0.05$$ ($$\lvert z
 vert > 1.96$$)?
 
 ---

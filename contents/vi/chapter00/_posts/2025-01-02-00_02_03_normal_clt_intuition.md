@@ -42,8 +42,8 @@ Sau bài này, bạn sẽ hiểu vai trò của phân phối Normal, diễn gi�
 Nhìn ở bậc đại học trở lên, sự thống trị của phân phối Chuẩn đến từ ba trụ cột lý thuyết:
 
 - **Lý thuyết thông tin (Maximum Entropy):** Trong tất cả các phân phối liên tục trên $$(-\infty, +\infty)$$ có cùng trung bình $$\mu$$ và phương sai $$\sigma^2$$, phân phối Chuẩn có **entropy lớn nhất** — tức là phân phối "ít giả định thừa nhất" khi bạn chỉ biết trung tâm và độ phân tán.
-- **Lý thuyết giới hạn (CLT & Laplace Approximation):** Không chỉ tổng các biến ngẫu nhiên hội tụ về Chuẩn, mà ngay cả log-posterior $$\log p(	heta \mid y)$$ quanh đỉnh cực đại (MAP) khi khai triển Taylor bậc 2 cũng cho một parabol úp ngược — đồng nghĩa posterior gần đỉnh xấp xỉ một phân phối Chuẩn. Đây là nền tảng của xấp xỉ Laplace và nhiều biến thể Variational Inference.
-- **Cầu nối sang Prior liên hợp (Normal–Normal):** Khi dữ liệu tuân theo $$y_i \sim \mathcal{N}(\mu, \sigma^2)$$ (biết $$\sigma^2$$) và prior là $$\mu \sim \mathcal{N}(\mu_0, 	au_0^2)$$, hậu nghiệm của $$\mu$$ vẫn là phân phối Chuẩn với **độ chính xác cộng dồn** (precision $$= 1/	ext{variance}$$).
+- **Lý thuyết giới hạn (CLT & Laplace Approximation):** Không chỉ tổng các biến ngẫu nhiên hội tụ về Chuẩn, mà ngay cả log-posterior $$\log p(\theta \mid y)$$ quanh đỉnh cực đại (MAP) khi khai triển Taylor bậc 2 cũng cho một parabol úp ngược — đồng nghĩa posterior gần đỉnh xấp xỉ một phân phối Chuẩn. Đây là nền tảng của xấp xỉ Laplace và nhiều biến thể Variational Inference.
+- **Cầu nối sang Prior liên hợp (Normal–Normal):** Khi dữ liệu tuân theo $$y_i \sim \mathcal{N}(\mu, \sigma^2)$$ (biết $$\sigma^2$$) và prior là $$\mu \sim \mathcal{N}(\mu_0, \tau_0^2)$$, hậu nghiệm của $$\mu$$ vẫn là phân phối Chuẩn với **độ chính xác cộng dồn** (precision $$= 1/\text{variance}$$).
 
 ---
 
@@ -130,29 +130,29 @@ Trong mô hình hóa Bayesian, phân phối Normal xuất hiện ở nhiều vai
 
 Nếu bạn đã quen viết phân phối Chuẩn theo phương sai $$\sigma^2$$, cập nhật Bayes trông khá rắc rối. Bí quyết để mọi thứ trở nên trong suốt là chuyển sang **độ chính xác (*precision*)** — nghịch đảo của phương sai:
 
-1. **Định nghĩa độ chính xác:** Prior có độ chính xác $$\lambda_0 = rac{1}{	au_0^2}$$; trung bình mẫu $$ar{y}$$ từ $$n$$ quan sát có phương sai $$\sigma^2/n$$, nên độ chính xác của dữ liệu là $$\lambda_{	ext{data}} = rac{n}{\sigma^2}$$.
-2. **Độ chính xác hậu nghiệm là phép cộng đơn thuần:** $$\lambda_{	ext{post}} = \lambda_0 + \lambda_{	ext{data}}$$. Có thêm dữ liệu luôn làm độ chính xác tăng lên (phương sai hậu nghiệm thu nhỏ lại).
+1. **Định nghĩa độ chính xác:** Prior có độ chính xác $$\lambda_0 = \frac{1}{\tau_0^2}$$; trung bình mẫu $$\bar{y}$$ từ $$n$$ quan sát có phương sai $$\sigma^2/n$$, nên độ chính xác của dữ liệu là $$\lambda_{\text{data}} = \frac{n}{\sigma^2}$$.
+2. **Độ chính xác hậu nghiệm là phép cộng đơn thuần:** $$\lambda_{\text{post}} = \lambda_0 + \lambda_{\text{data}}$$. Có thêm dữ liệu luôn làm độ chính xác tăng lên (phương sai hậu nghiệm thu nhỏ lại).
 3. **Trung bình hậu nghiệm là trung bình có trọng số theo độ chính xác:**
-   $$\mu_{	ext{post}} = rac{\lambda_0 \mu_0 + \lambda_{	ext{data}} ar{y}}{\lambda_0 + \lambda_{	ext{data}}}.$$
+   $$\mu_{\text{post}} = \frac{\lambda_0 \mu_0 + \lambda_{\text{data}} \bar{y}}{\lambda_0 + \lambda_{\text{data}}}.$$
 4. **Trực giác kéo co:** Ai có độ chính xác cao hơn (phương sai nhỏ hơn) sẽ kéo trung bình hậu nghiệm về phía mình mạnh hơn.
 
 ### Ví dụ tính toán làm từng bước: Đo tốc độ phản ứng của một cảm biến mới
 
-Nhà sản xuất cho biết thời gian trễ trung bình $$\mu$$ của dòng cảm biến này quanh mức $$\mu_0 = 50	ext{ ms}$$ với độ lệch chuẩn tiên nghiệm $$	au_0 = 4	ext{ ms}$$ ($$	au_0^2 = 16$$). Sai số đo mỗi lần thử đã biết là $$\sigma = 6	ext{ ms}$$ ($$\sigma^2 = 36$$). Bạn đo $$n = 9$$ lần và thu được trung bình mẫu $$ar{y} = 44	ext{ ms}$$.
+Nhà sản xuất cho biết thời gian trễ trung bình $$\mu$$ của dòng cảm biến này quanh mức $$\mu_0 = 50\text{ ms}$$ với độ lệch chuẩn tiên nghiệm $$\tau_0 = 4\text{ ms}$$ ($$\tau_0^2 = 16$$). Sai số đo mỗi lần thử đã biết là $$\sigma = 6\text{ ms}$$ ($$\sigma^2 = 36$$). Bạn đo $$n = 9$$ lần và thu được trung bình mẫu $$\bar{y} = 44\text{ ms}$$.
 
 - **Bước 1 — Tính độ chính xác của prior và dữ liệu:**
-  - Prior: $$\lambda_0 = rac{1}{4^2} = rac{1}{16} = 0.0625$$.
-  - Dữ liệu: $$\lambda_{	ext{data}} = rac{n}{\sigma^2} = rac{9}{36} = rac{1}{4} = 0.2500$$.
+  - Prior: $$\lambda_0 = \frac{1}{4^2} = \frac{1}{16} = 0.0625$$.
+  - Dữ liệu: $$\lambda_{\text{data}} = \frac{n}{\sigma^2} = \frac{9}{36} = \frac{1}{4} = 0.2500$$.
 - **Bước 2 — Độ chính xác và phương sai hậu nghiệm:**
-  - $$\lambda_{	ext{post}} = 0.0625 + 0.2500 = 0.3125 = rac{5}{16}$$.
-  - Phương sai hậu nghiệm: $$	au_{	ext{post}}^2 = rac{1}{0.3125} = 3.2 \implies 	au_{	ext{post}} = \sqrt{3.2} pprox 1.79	ext{ ms}$$.
+  - $$\lambda_{\text{post}} = 0.0625 + 0.2500 = 0.3125 = \frac{5}{16}$$.
+  - Phương sai hậu nghiệm: $$\tau_{\text{post}}^2 = \frac{1}{0.3125} = 3.2 \implies \tau_{\text{post}} = \sqrt{3.2} \approx 1.79\text{ ms}$$.
 - **Bước 3 — Trung bình hậu nghiệm:**
-  $$\mu_{	ext{post}} = rac{0.0625 	imes 50 + 0.2500 	imes 44}{0.3125} = rac{3.125 + 11.0}{0.3125} = rac{14.125}{0.3125} = 45.2	ext{ ms}.$$
-  Nhận xét: Vì $$\lambda_{	ext{data}}$$ gấp 4 lần $$\lambda_0$$, dữ liệu chiếm trọng số $$4/5 = 80\%$$ và prior chiếm $$1/5 = 20\%$$: $$0.2 	imes 50 + 0.8 	imes 44 = 10 + 35.2 = 45.2	ext{ ms}$$!
+  $$\mu_{\text{post}} = \frac{0.0625 \times 50 + 0.2500 \times 44}{0.3125} = \frac{3.125 + 11.0}{0.3125} = \frac{14.125}{0.3125} = 45.2\text{ ms}.$$
+  Nhận xét: Vì $$\lambda_{\text{data}}$$ gấp 4 lần $$\lambda_0$$, dữ liệu chiếm trọng số $$4/5 = 80\%$$ và prior chiếm $$1/5 = 20\%$$: $$0.2 \times 50 + 0.8 \times 44 = 10 + 35.2 = 45.2\text{ ms}$$!
 
 **Hiểu lầm cần tránh:** Giả định mọi dữ liệu đều chuẩn khi phân phối thực tế có **đuôi nặng** (*heavy tails*, nhiều ngoại lai). Với dữ liệu có ngoại lai, likelihood Chuẩn sẽ bị kéo lệch mạnh; trong Bayes ta thường thay bằng phân phối Student-$$t$$.
 
-**Kiểm tra nhanh:** Khoảng tin cậy Bayes 95% (95% credible interval) của $$\mu$$ trong ví dụ trên là $$45.2 \pm 1.96 	imes 1.79 pprox [41.7, 48.7]	ext{ ms}$$, hẹp hơn hẳn khoảng tiên nghiệm $$50 \pm 1.96 	imes 4 = [42.2, 57.8]	ext{ ms}$$.
+**Kiểm tra nhanh:** Khoảng tin cậy Bayes 95% (95% credible interval) của $$\mu$$ trong ví dụ trên là $$45.2 \pm 1.96 \times 1.79 \approx [41.7, 48.7]\text{ ms}$$, hẹp hơn hẳn khoảng tiên nghiệm $$50 \pm 1.96 \times 4 = [42.2, 57.8]\text{ ms}$$.
 
 ---
 

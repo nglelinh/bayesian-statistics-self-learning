@@ -10,8 +10,8 @@ categories:
 lesson_type: required
 ---
 
-Every continuous Bayesian inference problem quietly runs on two engines from calculus: **integration** (summing area under the prior $$	imes$$ likelihood curve to compute the normalizing evidence $$P(D) = \int P(D\mid	heta)P(	heta)\,d	heta$$) and **differentiation** (finding the peak MAP estimate where $$
-abla_	heta \log p(	heta\mid D) = 0$$ and steering **Hamiltonian Monte Carlo / NUTS** along the gradient of the log-posterior!).
+Every continuous Bayesian inference problem quietly runs on two engines from calculus: **integration** (summing area under the prior $$\times$$ likelihood curve to compute the normalizing evidence $$P(D) = \int P(D\mid\theta)P(\theta)\,d\theta$$) and **differentiation** (finding the peak MAP estimate where $$
+abla_\theta \log p(\theta\mid D) = 0$$ and steering **Hamiltonian Monte Carlo / NUTS** along the gradient of the log-posterior!).
 
 This lesson refreshes single- and multi-variable calculus directly through a Bayesian lens: derivatives, gradients, Hessians (curvature = precision!), and integrals as expectations.
 
@@ -21,12 +21,12 @@ This lesson refreshes single- and multi-variable calculus directly through a Bay
 
 Four calculus tools power almost every algorithm in this course:
 
-1. **Derivatives & Optimization (MLE / MAP):** Setting the first derivative of the log-posterior $$rac{d}{d	heta}\log p(	heta\mid D) = 0$$ locates the **Maximum A Posteriori (MAP)** mode cleanly without ever needing to compute the normalizing integral!
-2. **Second Derivative / Hessian = Curvature = Posterior Precision:** The negative second derivative $$-rac{d^2}{d	heta^2}\log p(	heta\mid D)$$ at the mode measures how sharply peaked the posterior is—giving the **Laplace approximation** variance $$\sigma_{	ext{post}}^2 pprox \left(-\ell''(\hat{	heta})
+1. **Derivatives & Optimization (MLE / MAP):** Setting the first derivative of the log-posterior $$\frac{d}{d\theta}\log p(\theta\mid D) = 0$$ locates the **Maximum A Posteriori (MAP)** mode cleanly without ever needing to compute the normalizing integral!
+2. **Second Derivative / Hessian = Curvature = Posterior Precision:** The negative second derivative $$-\frac{d^2}{d\theta^2}\log p(\theta\mid D)$$ at the mode measures how sharply peaked the posterior is—giving the **Laplace approximation** variance $$\sigma_{\text{post}}^2 \approx \left(-\ell''(\hat{\theta})
 ight)^{-1}$$!
-3. **Gradients & Automatic Differentiation (HMC / NUTS):** Modern Bayesian samplers (Stan, PyMC) treat $$-\log p(	heta\mid D)$$ as a gravitational potential energy landscape and use exact gradients $$
-abla_	heta \log p(	heta\mid D)$$ to glide efficiently across high-dimensional posteriors.
-4. **Integrals as Expectations & Marginalization:** Posterior means $$\mathbb{E}[	heta\mid D] = \int 	heta\,p(	heta\mid D)\,d	heta$$ and posterior predictive distributions are integrals—computed analytically for conjugate models or approximated by Monte Carlo averages $$rac{1}{S}\sum 	heta^{(s)}$$.
+3. **Gradients & Automatic Differentiation (HMC / NUTS):** Modern Bayesian samplers (Stan, PyMC) treat $$-\log p(\theta\mid D)$$ as a gravitational potential energy landscape and use exact gradients $$
+abla_\theta \log p(\theta\mid D)$$ to glide efficiently across high-dimensional posteriors.
+4. **Integrals as Expectations & Marginalization:** Posterior means $$\mathbb{E}[\theta\mid D] = \int \theta\,p(\theta\mid D)\,d\theta$$ and posterior predictive distributions are integrals—computed analytically for conjugate models or approximated by Monte Carlo averages $$\frac{1}{S}\sum \theta^{(s)}$$.
 
 ---
 
@@ -548,7 +548,7 @@ $$\hat{\theta}_{MAP} = \arg\max_\theta [\log p(\mathbf{x} \mid \theta) + \log p(
 
 Approximate the posterior by a Normal distribution at the mode:
 
-$$p(\theta \mid \mathbf{x}) \approx \mathcal{N}\left(\hat{\theta}, \left[-\frac{d^2 \log p(\theta \mid \mathbf{x})}{d\theta^2}\bigg|_{\hat{\theta}}\right]^{-1}\right)$$
+$$p(\theta \mid \mathbf{x}) \approx \mathcal{N}\left(\hat{\theta}, \left[-\frac{d^2 \log p(\theta \mid \mathbf{x})}{d\theta^2}\bigg\vert _{\hat{\theta}}\right]^{-1}\right)$$
 
 ```python
 # Example: Beta posterior
@@ -608,30 +608,30 @@ print(f"True std: {np.sqrt(alpha_post * beta_post / ((alpha_post + beta_post)**2
 
 ### Worked Numerical Example: Finding the MAP Mode and Laplace Variance of $$\mathrm{Beta}(8, 12)$$ by Hand
 
-Take the unnormalized log-posterior of $$\mathrm{Beta}(lpha=8, eta=12)$$:
+Take the unnormalized log-posterior of $$\mathrm{Beta}(\alpha=8, \beta=12)$$:
 
-$$g(p) = \ln\!igl(p^{8-1}(1-p)^{12-1}igr) = 7\ln p + 11\ln(1-p).$$
+$$g(p) = \ln\!\bigl(p^{8-1}(1-p)^{12-1}\bigr) = 7\ln p + 11\ln(1-p).$$
 
-1. **First derivative $$	o$$ exact MAP mode:**
-   $$g'(p) = rac{7}{p} - rac{11}{1-p} = 0 \implies 7(1-p) = 11p \implies 18p = 7 \implies \hat{p}_{	ext{MAP}} = rac{7}{18} pprox \mathbf{0.3889}.$$
-2. **Second derivative at the mode $$	o$$ Laplace curvature & SD:**
-   $$g''(p) = -rac{7}{p^2} - rac{11}{(1-p)^2}.$$
+1. **First derivative $$\to$$ exact MAP mode:**
+   $$g'(p) = \frac{7}{p} - \frac{11}{1-p} = 0 \implies 7(1-p) = 11p \implies 18p = 7 \implies \hat{p}_{\text{MAP}} = \frac{7}{18} \approx \mathbf{0.3889}.$$
+2. **Second derivative at the mode $$\to$$ Laplace curvature & SD:**
+   $$g''(p) = -\frac{7}{p^2} - \frac{11}{(1-p)^2}.$$
    Evaluate at $$\hat{p} = 7/18$$ (so $$1-\hat{p} = 11/18$$):
-   $$-g''(\hat{p}) = rac{7}{(7/18)^2} + rac{11}{(11/18)^2} = rac{18^2}{7} + rac{18^2}{11} = 324\!\left(rac{18}{77}
-ight) pprox 75.74.$$
+   $$-g''(\hat{p}) = \frac{7}{(7/18)^2} + \frac{11}{(11/18)^2} = \frac{18^2}{7} + \frac{18^2}{11} = 324\!\left(\frac{18}{77}
+ight) \approx 75.74.$$
    Invert to get the Laplace approximate variance and SD:
-   $$\sigma_{	ext{Laplace}} = rac{1}{\sqrt{75.74}} pprox \mathbf{0.1149}$$
+   $$\sigma_{\text{Laplace}} = \frac{1}{\sqrt{75.74}} \approx \mathbf{0.1149}$$
    *(remarkably close to the exact $$\mathrm{Beta}(8,12)$$ standard deviation $$0.1069$$!)*
 
 ### Explanation: Four Calculus Insights That Make Bayesian Algorithms Click
 
 1. **Always differentiate the *log*-posterior, never the raw posterior:** Taking logs turns products of $$n$$ likelihood terms into sums, makes derivatives linear, and guarantees concavity for exponential families.
-2. **Higher curvature means *less* uncertainty:** A sharp, narrow log-posterior peak has a large negative second derivative $$-g''(\hat{	heta})$$, which translates directly into a small posterior variance!
-3. **Never confuse an integral over *data* with an integral over *parameters*:** Normalization integrates over $$	heta$$ ($$\int p(D\mid	heta)p(	heta)\,d	heta$$), which is why a likelihood function $$L(	heta)$$ by itself does *not* integrate to 1 over $$	heta$$!
-4. **Change-of-variables requires a Jacobian:** If you transform a parameter (e.g., $$\phi = \log \sigma$$ for unconstrained HMC sampling), you must multiply the density by $$\lvert rac{d\sigma}{d\phi}
+2. **Higher curvature means *less* uncertainty:** A sharp, narrow log-posterior peak has a large negative second derivative $$-g''(\hat{\theta})$$, which translates directly into a small posterior variance!
+3. **Never confuse an integral over *data* with an integral over *parameters*:** Normalization integrates over $$\theta$$ ($$\int p(D\mid\theta)p(\theta)\,d\theta$$), which is why a likelihood function $$L(\theta)$$ by itself does *not* integrate to 1 over $$\theta$$!
+4. **Change-of-variables requires a Jacobian:** If you transform a parameter (e.g., $$\phi = \log \sigma$$ for unconstrained HMC sampling), you must multiply the density by $$\lvert \frac{d\sigma}{d\phi}
 vert$$ so total probability mass is conserved.
 
-**Quick check.** For $$\mathrm{Beta}(8, 12)$$, the exact posterior mean is $$8/20 = 0.400$$ while the MAP mode we just found is $$7/18 pprox 0.389$$. Why is the mode slightly smaller than the mean? *(Hint: check which direction $$\mathrm{Beta}(8,12)$$ is skewed!)*
+**Quick check.** For $$\mathrm{Beta}(8, 12)$$, the exact posterior mean is $$8/20 = 0.400$$ while the MAP mode we just found is $$7/18 \approx 0.389$$. Why is the mode slightly smaller than the mean? *(Hint: check which direction $$\mathrm{Beta}(8,12)$$ is skewed!)*
 
 ---
 

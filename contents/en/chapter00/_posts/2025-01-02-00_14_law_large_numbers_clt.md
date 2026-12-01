@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-When an MCMC sampler generates 4,000 posterior draws and reports that your posterior mean is `0.412`, how do you know that `0.412` is actually close to the true integral $$\int 	heta\,p(	heta\mid y)\,d	heta$$—and how many extra draws would it take to pin down one more decimal digit? Two twin theorems from probability theory answer both questions: the **Law of Large Numbers (LLN)** guarantees your sample average converges to the truth, and the **Central Limit Theorem (CLT)** tells you the exact speed of convergence: **$$O(1/\sqrt{S})$$**!
+When an MCMC sampler generates 4,000 posterior draws and reports that your posterior mean is `0.412`, how do you know that `0.412` is actually close to the true integral $$\int \theta\,p(\theta\mid y)\,d\theta$$—and how many extra draws would it take to pin down one more decimal digit? Two twin theorems from probability theory answer both questions: the **Law of Large Numbers (LLN)** guarantees your sample average converges to the truth, and the **Central Limit Theorem (CLT)** tells you the exact speed of convergence: **$$O(1/\sqrt{S})$$**!
 
 This lesson builds crystal-clear intuition for LLN and CLT—not just for real-world data collection, but as the exact mathematical warranty behind **Monte Carlo integration and MCMC sampling**.
 
@@ -20,11 +20,11 @@ This lesson builds crystal-clear intuition for LLN and CLT—not just for real-w
 
 Four concepts connect classical limit theorems directly to modern Bayesian computation:
 
-1. **Law of Large Numbers (LLN):** As independent draws $$S 	o \infty$$, the sample mean $$ar{X}_S = rac{1}{S}\sum_{s=1}^S X^{(s)}$$ converges to $$\mu = \mathbb{E}[X]$$—guaranteeing that Monte Carlo expectations are consistent.
-2. **Central Limit Theorem (CLT) & Monte Carlo Standard Error (MCSE):** For large $$S$$, $$ar{X}_S pprox \mathcal{N}\!\left(\mu,\; rac{\sigma^2}{S}
-ight)$$, so the Monte Carlo standard error is $$\mathrm{MCSE} = rac{\sigma}{\sqrt{S}}$$!
-3. **The 100× Cost of One Extra Decimal Digit:** Because error shrinks like $$1/\sqrt{S}$$, cutting MCSE by $$10	imes$$ requires **$$100	imes$$ as many samples**—explaining why efficient HMC/NUTS samplers beat crude random-walk samplers by orders of magnitude.
-4. **Effective Sample Size (ESS) for Correlated MCMC Draws:** When draws are positively autocorrelated (as in MCMC), replace raw $$S$$ with the **Effective Sample Size $$S_{	ext{eff}}$$** in $$\mathrm{MCSE} = \sigma / \sqrt{S_{	ext{eff}}}$$!
+1. **Law of Large Numbers (LLN):** As independent draws $$S \to \infty$$, the sample mean $$\bar{X}_S = \frac{1}{S}\sum_{s=1}^S X^{(s)}$$ converges to $$\mu = \mathbb{E}[X]$$—guaranteeing that Monte Carlo expectations are consistent.
+2. **Central Limit Theorem (CLT) & Monte Carlo Standard Error (MCSE):** For large $$S$$, $$\bar{X}_S \approx \mathcal{N}\!\left(\mu,\; \frac{\sigma^2}{S}
+ight)$$, so the Monte Carlo standard error is $$\mathrm{MCSE} = \frac{\sigma}{\sqrt{S}}$$!
+3. **The 100× Cost of One Extra Decimal Digit:** Because error shrinks like $$1/\sqrt{S}$$, cutting MCSE by $$10\times$$ requires **$$100\times$$ as many samples**—explaining why efficient HMC/NUTS samplers beat crude random-walk samplers by orders of magnitude.
+4. **Effective Sample Size (ESS) for Correlated MCMC Draws:** When draws are positively autocorrelated (as in MCMC), replace raw $$S$$ with the **Effective Sample Size $$S_{\text{eff}}$$** in $$\mathrm{MCSE} = \sigma / \sqrt{S_{\text{eff}}}$$!
 
 ---
 
@@ -130,7 +130,7 @@ In Bayes, Monte Carlo estimates also rely on the idea of the sample mean: the mo
 
 ### Worked Numerical Example: Budgeting Monte Carlo Draws for Exact Posterior Precision
 
-Suppose a posterior distribution for conversion rate $$	heta$$ has standard deviation $$\sigma = 0.10$$, and we estimate its posterior mean by averaging $$S$$ independent Monte Carlo draws:
+Suppose a posterior distribution for conversion rate $$\theta$$ has standard deviation $$\sigma = 0.10$$, and we estimate its posterior mean by averaging $$S$$ independent Monte Carlo draws:
 
 | Independent Draws $$S$$ | $$\mathrm{MCSE} = 0.10 / \sqrt{S}$$ | 95% Monte Carlo Error Band ($$\pm 1.96\,\mathrm{MCSE}$$) | Reliable Decimal Places |
 | :--- | :--- | :--- | :--- |
@@ -139,7 +139,7 @@ Suppose a posterior distribution for conversion rate $$	heta$$ has standard devi
 | $$S = 10{,}000$$ | $$0.0010$$ | $$\pm 0.0020$$ | ~3 digits |
 | $$S = 1{,}000{,}000$$ | $$0.0001$$ | $$\pm 0.0002$$ | ~4 digits (100× more compute!) |
 
-Now check what happens if an MCMC chain draws $$S = 10{,}000$$ correlated samples with an Effective Sample Size of only $$S_{	ext{eff}} = 400$$: its true MCSE is $$0.10 / \sqrt{400} = 0.0050$$—five times noisier than 10,000 independent draws!
+Now check what happens if an MCMC chain draws $$S = 10{,}000$$ correlated samples with an Effective Sample Size of only $$S_{\text{eff}} = 400$$: its true MCSE is $$0.10 / \sqrt{400} = 0.0050$$—five times noisier than 10,000 independent draws!
 
 ### Explanation: Four Rules for Using LLN & CLT Wisely
 

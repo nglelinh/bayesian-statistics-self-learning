@@ -10,7 +10,7 @@ categories:
 lesson_type: required
 ---
 
-What actually *is* a statistical model? It is not a black-box `model.fit()` call—it is a **mathematical story of how your data could have been generated!** In Bayesian statistics, writing down a statistical model means specifying two clean ingredients: a **data-generating process** $$p(y\mid	heta)$$ (how observable measurements emerge given hidden parameters) and a **prior** $$p(	heta)$$ (what parameter values are plausible before seeing data).
+What actually *is* a statistical model? It is not a black-box `model.fit()` call—it is a **mathematical story of how your data could have been generated!** In Bayesian statistics, writing down a statistical model means specifying two clean ingredients: a **data-generating process** $$p(y\mid\theta)$$ (how observable measurements emerge given hidden parameters) and a **prior** $$p(\theta)$$ (what parameter values are plausible before seeing data).
 
 This lesson teaches you to read and write generative statistical models fluently, separate **parameters** from **data** and **hyperparameters**, and simulate synthetic data forward before ever fitting real observations.
 
@@ -20,9 +20,9 @@ This lesson teaches you to read and write generative statistical models fluently
 
 Four elements define every Bayesian statistical model you will build in this course:
 
-1. **Data-Generating Story (Likelihood $$p(y\mid	heta)$$):** A family of probability distributions indexed by unknown parameter(s) $$	heta$$ describing how noise and signal combine to produce observations $$y$$.
-2. **Prior Distribution $$p(	heta\mid\phi)$$:** Encodes domain constraints and plausible scales for $$	heta$$, controlled by fixed **hyperparameters** $$\phi$$ (or learned hyperpriors in hierarchical models).
-3. **Forward Simulation (Prior Predictive):** Because a Bayesian model is fully generative, you can sample $$	heta \sim p(	heta)$$ and then $$y_{	ext{sim}} \sim p(y\mid	heta)$$ *before* touching real data—catching absurd priors immediately (like predicting negative human heights!).
+1. **Data-Generating Story (Likelihood $$p(y\mid\theta)$$):** A family of probability distributions indexed by unknown parameter(s) $$\theta$$ describing how noise and signal combine to produce observations $$y$$.
+2. **Prior Distribution $$p(\theta\mid\phi)$$:** Encodes domain constraints and plausible scales for $$\theta$$, controlled by fixed **hyperparameters** $$\phi$$ (or learned hyperpriors in hierarchical models).
+3. **Forward Simulation (Prior Predictive):** Because a Bayesian model is fully generative, you can sample $$\theta \sim p(\theta)$$ and then $$y_{\text{sim}} \sim p(y\mid\theta)$$ *before* touching real data—catching absurd priors immediately (like predicting negative human heights!).
 4. **All Models Are Wrong, Some Are Useful (George Box):** A statistical model is a deliberate simplification; its value is judged by how well it explains observed structure, quantifies uncertainty, and predicts new observations.
 
 ---
@@ -153,16 +153,16 @@ Suppose you model exam scores $$Y$$ with known measurement noise $$\sigma = 10$$
 
 $$\mu \sim \mathcal{N}(70,\; 5^2), \qquad Y \mid \mu \sim \mathcal{N}(\mu,\; 10^2).$$
 
-What distribution does a single *future* score $$Y$$ follow before seeing any data (**Prior Predictive**)? Write $$Y = \mu + arepsilon$$ where $$\mu \sim \mathcal{N}(70, 25)$$ and $$arepsilon \sim \mathcal{N}(0, 100)$$ are independent:
+What distribution does a single *future* score $$Y$$ follow before seeing any data (**Prior Predictive**)? Write $$Y = \mu + \varepsilon$$ where $$\mu \sim \mathcal{N}(70, 25)$$ and $$\varepsilon \sim \mathcal{N}(0, 100)$$ are independent:
 1. **Prior predictive mean:** $$\mathbb{E}[Y] = 70 + 0 = 70$$.
 2. **Prior predictive variance (variances of independent sources add!):**
-   $$\mathrm{Var}(Y) = \mathrm{Var}(\mu) + \mathrm{Var}(arepsilon) = 5^2 + 10^2 = 25 + 100 = 125 \implies \mathrm{SD}(Y) = \sqrt{125} pprox \mathbf{11.18}.$$
+   $$\mathrm{Var}(Y) = \mathrm{Var}(\mu) + \mathrm{Var}(\varepsilon) = 5^2 + 10^2 = 25 + 100 = 125 \implies \mathrm{SD}(Y) = \sqrt{125} \approx \mathbf{11.18}.$$
 3. **95% Prior Predictive Range:** $$70 \pm 1.96(11.18) = [48.1,\; 91.9]$$—completely sensible for a 0–100 exam! *(Whereas a lazy "flat" prior $$\mu \sim \mathcal{N}(70, 1000^2)$$ would predict exam scores from $$-1890$$ to $$+2030$$!)*
 
 ### Explanation: Four Rules for Specifying Clean Statistical Models
 
 1. **Always write the model in mathematical notation before writing code:** Two lines like $$\mu \sim \mathcal{N}(70, 5^2); \; y_i \mid \mu \sim \mathcal{N}(\mu, 10^2)$$ clarify every assumption in seconds.
-2. **Distinguish epistemic uncertainty (about $$	heta$$) from aleatoric noise (about $$Y\mid	heta$$):** Collecting more data shrinks $$\mathrm{Var}(\mu\mid y) 	o 0$$, but never shrinks $$\sigma^2 = 100$$.
+2. **Distinguish epistemic uncertainty (about $$\theta$$) from aleatoric noise (about $$Y\mid\theta$$):** Collecting more data shrinks $$\mathrm{Var}(\mu\mid y) \to 0$$, but never shrinks $$\sigma^2 = 100$$.
 3. **Run prior predictive checks on every new model:** Simulating fake datasets from your prior instantly flags scale mistakes before you waste time running MCMC.
 4. **Start simple and expand iteratively:** Begin with a minimal baseline model (e.g., Normal or Binomial), check where its predictions fail real data, and only then add hierarchy or heavy tails.
 

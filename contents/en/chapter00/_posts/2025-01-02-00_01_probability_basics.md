@@ -21,9 +21,9 @@ This opening lesson builds the exact grammar of uncertainty—sample spaces, con
 Every Bayesian calculation in this entire course is built from just four elementary probability rules:
 
 1. **Kolmogorov Axioms & Normalization:** Probabilities lie in $$[0,1]$$, mutually exclusive events add, and the total probability of the entire sample space equals $$1$$—the exact constraint that defines the normalizing constant (evidence) in Bayes’ rule.
-2. **Conditional Probability & Product Rule:** Knowing event $$B$$ occurred shrinks the universe from $$\Omega$$ to $$B$$, giving $$P(A\mid B) = rac{P(A\cap B)}{P(B)}$$ and the product rule $$P(A\cap B) = P(A\mid B)P(B)$$.
+2. **Conditional Probability & Product Rule:** Knowing event $$B$$ occurred shrinks the universe from $$\Omega$$ to $$B$$, giving $$P(A\mid B) = \frac{P(A\cap B)}{P(B)}$$ and the product rule $$P(A\cap B) = P(A\mid B)P(B)$$.
 3. **Law of Total Probability (Marginalization):** Partitioning uncertainty across all mutually exclusive hypotheses $$H_1,\dots,H_k$$ gives $$P(D) = \sum_i P(D\mid H_i)P(H_i)$$—the denominator of Bayes’ theorem!
-4. **Independence vs. Conditional Independence:** Two events are independent when $$P(A\mid B)=P(A)$$. In Bayesian modeling, data points $$y_1,\dots,y_n$$ are rarely marginally independent, yet they *are* **conditionally independent given the parameter $$	heta$$**, letting likelihoods factor cleanly into products.
+4. **Independence vs. Conditional Independence:** Two events are independent when $$P(A\mid B)=P(A)$$. In Bayesian modeling, data points $$y_1,\dots,y_n$$ are rarely marginally independent, yet they *are* **conditionally independent given the parameter $$\theta$$**, letting likelihoods factor cleanly into products.
 
 ---
 
@@ -191,14 +191,14 @@ eg D) = 0.05$$:
 
 | Group | Population Count | Positive Test (`+`) | Negative Test (`-`) |
 | :--- | :--- | :--- | :--- |
-| **Has Disease ($$D$$)** | $$100$$ | $$100 	imes 0.99 = \mathbf{99}$$ | $$1$$ |
+| **Has Disease ($$D$$)** | $$100$$ | $$100 \times 0.99 = \mathbf{99}$$ | $$1$$ |
 | **Healthy ($$
-eg D$$)** | $$9{,}900$$ | $$9{,}900 	imes 0.05 = \mathbf{495}$$ | $$9{,}405$$ |
+eg D$$)** | $$9{,}900$$ | $$9{,}900 \times 0.05 = \mathbf{495}$$ | $$9{,}405$$ |
 | **Total** | $$10{,}000$$ | **$$594$$** | $$9{,}406$$ |
 
 Read the exact conditional probability straight off the `+` column:
 
-$$P(D \mid +) = rac{99}{99 + 495} = rac{99}{594} = rac{1}{6} pprox \mathbf{16.67\%}!$$
+$$P(D \mid +) = \frac{99}{99 + 495} = \frac{99}{594} = \frac{1}{6} \approx \mathbf{16.67\%}!$$
 
 Even with a 99%-accurate test, five out of six positive results are false alarms because healthy people outnumber sick people 99-to-1!
 
