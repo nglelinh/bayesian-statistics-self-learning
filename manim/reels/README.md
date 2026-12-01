@@ -1,6 +1,6 @@
 # Manim Course Reels — Bayesian Statistics
 
-Tất cả 16 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
+Tất cả 60 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
 
 | File | Scene | Video | Thời lượng | Bài học (VI) |
 |---|---|---|---|---|
@@ -52,3 +52,15 @@ Tất cả 16 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×
 | `ch00_15b_covariance_totalvar.py` | `CovarianceTotalVariance` | `public/videos/reels/ch00-15b-covariance-total-variance.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_13_expectation_variance_covariance.md` |
 | `ch00_16a_law_large_numbers.py` | `LawLargeNumbers` | `public/videos/reels/ch00-16a-law-large-numbers.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_14_law_large_numbers_clt.md` |
 | `ch00_16b_clt_mcse.py` | `CltMcseError` | `public/videos/reels/ch00-16b-clt-mcse-error.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_14_law_large_numbers_clt.md` |
+| `ch00_17a_sd_vs_se.py` | `SdVsSeSampling` | `public/videos/reels/ch00-17a-sd-vs-se.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_15_sampling_distribution_standard_error.md` |
+| `ch00_17b_ci_vs_credible.py` | `CiVsCredibleInterval` | `public/videos/reels/ch00-17b-ci-vs-credible.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_15_sampling_distribution_standard_error.md` |
+| `ch00_18a_bias_variance.py` | `BiasVarianceTarget` | `public/videos/reels/ch00-18a-bias-variance.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_16_point_estimation_bias_variance_consistency.md` |
+| `ch00_18b_stein_shrinkage.py` | `SteinBayesShrinkage` | `public/videos/reels/ch00-18b-stein-shrinkage.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_16_point_estimation_bias_variance_consistency.md` |
+| `ch00_19a_underflow_disaster.py` | `UnderflowDisaster` | `public/videos/reels/ch00-19a-underflow-disaster.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_17_log_probability_numerical_stability.md` |
+| `ch00_19b_log_sum_exp.py` | `LogSumExpTrick` | `public/videos/reels/ch00-19b-log-sum-exp.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_17_log_probability_numerical_stability.md` |
+| `ch00_20a_residual_diagnostics.py` | `ResidualDiagnostics` | `public/videos/reels/ch00-20a-residual-diagnostics.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_18_basic_model_assumption_checks.md` |
+| `ch00_20b_misspecification_ppc.py` | `ModelMisspecificationPpc` | `public/videos/reels/ch00-20b-misspecification-ppc.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_18_basic_model_assumption_checks.md` |
+| `ch00_21a_ulam_monte_carlo.py` | `UlamMonteCarloLab` | `public/videos/reels/ch00-21a-ulam-monte-carlo.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_19_simulation_for_statistical_intuition.md` |
+| `ch00_21b_parameter_recovery.py` | `ParameterRecoverySbc` | `public/videos/reels/ch00-21b-parameter-recovery.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_19_simulation_for_statistical_intuition.md` |
+| `ch00_22a_calibration.py` | `ProbabilityCalibration` | `public/videos/reels/ch00-22a-calibration.mp4` | 183.9s | `contents/vi/chapter00/_posts/2026-09-16-00_20_modern_applications.md` |
+| `ch00_22b_decision_pipeline.py` | `BayesianDecisionPipeline` | `public/videos/reels/ch00-22b-decision-pipeline.mp4` | 183.9s | `contents/vi/chapter00/_posts/2026-09-16-00_20_modern_applications.md` |

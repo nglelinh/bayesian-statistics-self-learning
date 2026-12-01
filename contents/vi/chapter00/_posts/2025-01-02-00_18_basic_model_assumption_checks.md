@@ -16,6 +16,22 @@ Trước khi đi vào các mô hình hồi quy hay MCMC phức tạp, bài học
 
 ---
 
+### Video ngắn: Chẩn đoán Phần dư (Residual Diagnostics): Phát hiện lỗi mô hình bằng mắt
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-20a-residual-diagnostics.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): đọc biểu đồ phần dư phát hiện phi tuyến, phương sai thay đổi (hình phễu), tự tương quan chuỗi thời gian và điểm ngoại lai.
+
+### Video ngắn: Sai cấu trúc mô hình & Kiểm tra Dự báo Hậu nghiệm (PPC)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-20b-misspecification-ppc.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): quy trình sinh dữ liệu giả lập y_rep từ hậu nghiệm để so sánh trực tiếp với dữ liệu thật y, sớm phát hiện mô hình thiếu khớp trước khi ra quyết định.
+
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ biết cách kiểm tra có hệ thống các giả định cốt lõi của mô hình (dạng phân phối, tính độc lập, cấu trúc sai số), nhận diện sớm dấu hiệu sai đặc tả mô hình (misspecification), và chuyển kết quả chẩn đoán thành bước cải tiến mô hình cụ thể.

@@ -16,6 +16,22 @@ Câu chuyện của Stein chính là cánh cửa tự nhiên dẫn sang tư duy 
 
 ---
 
+### Video ngắn: Đánh đổi Độ chệch – Phương sai (Bias–Variance Tradeoff)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-18a-bias-variance.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): trực quan hóa 4 bia bắn (Bias/Variance thấp-cao), công thức phân rã MSE = Bias² + Variance và lý do một chút độ chệch từ Prior giúp giảm mạnh sai số dự đoán.
+
+### Video ngắn: Nghịch lý James–Stein & Co cụm (Shrinkage) trong Bayes Phân tầng
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-18b-stein-shrinkage.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): vì sao ước lượng trung bình từng nhóm độc lập dễ quá khớp, cơ chế kéo về trung bình chung (Partial Pooling) và cầu nối tới mô hình phân tầng Bayes.
+
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ hiểu ba tiêu chí cốt lõi để đánh giá một bộ ước lượng (estimator): độ chệch (bias), phương sai (variance) và tính nhất quán (consistency), đồng thời nắm được sự đánh đổi độ chệch – phương sai (bias–variance tradeoff) như một nguyên lý thực hành khi thiết kế mô hình.

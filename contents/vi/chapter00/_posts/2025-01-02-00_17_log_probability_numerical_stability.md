@@ -16,6 +16,22 @@ Bài học này bóc tách **cầu nối giữa toán học lý tưởng và tí
 
 ---
 
+### Video ngắn: Thảm họa Tràn số dưới (Underflow) khi nhân hàng nghìn xác suất
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-19a-underflow-disaster.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): cách tích 1.000 xác suất nhỏ sụp xuống đúng 0.0 trong dấu phẩy động 64-bit và giải pháp chuyển toàn bộ phép nhân sang tổng log-xác suất.
+
+### Video ngắn: Thủ thuật Log-Sum-Exp: Tính tổng xác suất không bao giờ tràn số
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-19b-log-sum-exp.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): cách rút giá trị cực đại m = max(aᵢ) để cộng các log-xác suất an toàn tuyệt đối khi chuẩn hóa mẫu số định lý Bayes và tính Softmax.
+
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ hiểu vì sao thực hành Bayesian gần như luôn thao tác trên thang log, nhận diện được các sự cố số học như underflow, overflow, `-inf` và `nan`, biết cách viết log-likelihood và log-posterior đúng chuẩn, đồng thời nắm kỹ thuật log-sum-exp để chuẩn hóa trọng số hậu nghiệm an toàn.

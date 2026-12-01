@@ -16,6 +16,22 @@ Bài tổng kết Chương 0 này nối các khái niệm tưởng chừng rời
 
 ---
 
+### Video ngắn: Hiệu chuẩn Xác suất (Calibration) & Điểm Brier trong AI Hiện đại
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-22a-calibration.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): vì sao mô hình đoán 90% phải đúng khoảng 90%, cách đọc đường cong hiệu chuẩn (Reliability Diagram) và đo chất lượng xác suất bằng Brier Score / Log-Loss.
+
+### Video ngắn: Đường ống Bayes Thực chiến: Từ Dữ liệu Thô đến Quyết định Tối ưu
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-22b-decision-pipeline.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): tổng kết 4 mắt xích Chương 00 (Mô hình sinh → Log-prob/MCMC → PPC/Calibration → Lý thuyết Quyết định) qua A/B Testing, chuỗi cung ứng và AI y khoa.
+
 ## Mục tiêu học tập
 
 Sau bài đọc mở rộng này, bạn sẽ không còn xem xác suất, phân phối đồng thời (joint distribution), kỳ vọng, log-probability và mô phỏng chỉ là phần "ôn tập trước khi học Bayes", mà nhận ra chúng chính là ngôn ngữ cốt lõi mà khoa học máy tính và khoa học dữ liệu hiện đại sử dụng khi đánh giá một mô hình có được hiệu chỉnh (calibration) hay không, có ổn định số học hay không, và có phản ánh đúng cơ chế sinh dữ liệu hay không. Mục tiêu là thay đổi góc nhìn: đưa các khái niệm nền tảng trở thành câu hỏi thiết kế trực tiếp cho hệ thống thực tế.
