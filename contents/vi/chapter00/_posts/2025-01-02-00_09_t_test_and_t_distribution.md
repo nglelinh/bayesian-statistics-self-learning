@@ -16,6 +16,23 @@ Trong thống kê Bayes hiện đại, phân phối Student-$$t$$ còn có một
 
 ---
 
+
+### Video ngắn: Phân phối Student-t: Tại sao mẫu nhỏ tạo ra Đuôi dày?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-12a-student-t-heavy-tails.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): câu chuyện Guinness, biến đổi đuôi dày từ df = 2 → 5 → 30, giá trị tới hạn 1.96 vs 4.30 và nguồn gốc Bayes khi biên hóa σ².
+
+### Video ngắn: Các dạng T-test cổ điển & Mô hình Bayes Bền vững (BEST)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-12b-ttest-robust-best.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): phân biệt 3 dạng t-test, ưu tiên Welch, điểm yếu trước ngoại lai và mô hình Bayes BEST dùng likelihood Student-t.
+
 ## Mục tiêu Học tập
 
 Sau khi hoàn thành bài học này, bạn sẽ hiểu rõ bản chất của **thống kê t (t-statistic)**, **phân phối t** và **kiểm định t (t-test)** — một trong những công cụ thống kê được dùng phổ biến nhất trong nghiên cứu. Bạn sẽ nắm được vì sao cần dùng phân phối t thay cho phân phối chuẩn, cách tính và diễn giải giá trị t, cách phân biệt các dạng t-test, cũng như các giả định và hạn chế của chúng để chuẩn bị đối chiếu với cách tiếp cận Bayesian ở các chương sau.

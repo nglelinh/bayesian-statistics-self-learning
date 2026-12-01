@@ -16,6 +16,23 @@ Muốn hiểu vì sao thống kê Bayes ngày càng được giới nghiên cứ
 
 ---
 
+
+### Video ngắn: Thí nghiệm Tách trà Fisher & Bản chất P-value
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-11a-fisher-tea-pvalue.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): thí nghiệm 8 tách trà của Fisher (1/70 ≈ 0.0143), định nghĩa chuẩn p-value, ranh giới 0.05, bẫy cỡ mẫu lớn và kiểm định lặp.
+
+### Video ngắn: Sai lầm Loại I, Loại II & Góc nhìn Đối sánh Bayes
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-11b-type12-vs-bayes.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): minh họa vùng α, β và lực kiểm định Power trên H₀ vs H₁, nghịch lý 1.000 giả thuyết, vùng ROPE và suy diễn hậu nghiệm Bayes.
+
 ## Mục tiêu Học tập
 
 Sau khi hoàn thành bài học này, bạn sẽ hiểu rõ bản chất của **p-value** và kiểm định giả thuyết theo quan điểm tần suất (**frequentist**), không chỉ để áp dụng đúng mà quan trọng hơn là nhận diện rõ các giới hạn của chúng. Bạn sẽ hiểu vì sao p-value thường bị diễn giải sai, vì sao nó không trả lời trực tiếp nhiều câu hỏi mà nhà khoa học quan tâm, và vì sao **phương pháp Bayesian mang lại cách tiếp cận tự nhiên và mạch lạc hơn cho suy diễn thống kê**. Mục tiêu không phải loại bỏ hoàn toàn kiểm định giả thuyết, mà là sử dụng nó một cách phản biện và biết khi nào cần chuyển sang công cụ khác.

@@ -40,3 +40,9 @@ Tất cả 16 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×
 | `ch00_09b_integral_mcmc.py` | `IntegralToMcmc` | `public/videos/reels/ch00-09b-integral-to-mcmc.mp4` | 188.1s | `contents/vi/chapter00/_posts/2025-01-02-00_06_calculus_basics.md` |
 | `ch00_10a_pmf_vs_pdf.py` | `PmfVsPdfParadox` | `public/videos/reels/ch00-10a-pmf-vs-pdf-paradox.mp4` | 188.1s | `contents/vi/chapter00/_posts/2025-01-02-00_07_probability_density_functions.md` |
 | `ch00_10b_pdf_above_one.py` | `PdfAreaAboveOne` | `public/videos/reels/ch00-10b-pdf-area-above-one.mp4` | 188.1s | `contents/vi/chapter00/_posts/2025-01-02-00_07_probability_density_functions.md` |
+| `ch00_11a_fisher_pvalue.py` | `FisherTeaPvalue` | `public/videos/reels/ch00-11a-fisher-tea-pvalue.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_08_pvalues_and_hypothesis_testing.md` |
+| `ch00_11b_type12_bayes.py` | `Type12VsBayes` | `public/videos/reels/ch00-11b-type12-vs-bayes.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_08_pvalues_and_hypothesis_testing.md` |
+| `ch00_12a_student_t_tails.py` | `StudentTHeavyTails` | `public/videos/reels/ch00-12a-student-t-heavy-tails.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_09_t_test_and_t_distribution.md` |
+| `ch00_12b_ttest_best.py` | `TtestRobustBest` | `public/videos/reels/ch00-12b-ttest-robust-best.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_09_t_test_and_t_distribution.md` |
+| `ch00_13a_joint_marginal.py` | `JointMarginalTable` | `public/videos/reels/ch00-13a-joint-marginal-table.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_11_joint_distribution.md` |
+| `ch00_13b_conditioning_slice.py` | `ConditioningSliceBayes` | `public/videos/reels/ch00-13b-conditioning-slice-bayes.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_11_joint_distribution.md` |
