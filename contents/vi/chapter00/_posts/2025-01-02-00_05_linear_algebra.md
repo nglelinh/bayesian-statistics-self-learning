@@ -16,6 +16,23 @@ Trong thống kê Bayes, đại số tuyến tính còn mang ý nghĩa hình h�
 
 ---
 
+
+### Video ngắn: Đại số Tuyến tính: Ma trận là Phép biến đổi Không gian
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-08a-matrix-linear-transform.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 8 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): kéo dãn & trượt lưới tọa độ bằng ma trận A, định thức det(A), hồi quy đa biến y = Xβ + ε và đa cộng tuyến.
+
+### Video ngắn: Trị riêng, Vector riêng & Đám mây Hiệp phương sai Σ
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-08b-eigen-covariance-ellipse.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 8 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): hai trục chính của elip hậu nghiệm 2D, tỷ số điều kiện ảnh hưởng tốc độ MCMC, phân rã Cholesky và mẹo chuẩn hóa biến.
+
 ## Mục tiêu học tập
 
 Sau bài này, bạn sẽ hiểu vì sao đại số tuyến tính là nền tảng toán học của mô hình thống kê Bayesian: dữ liệu được biểu diễn dưới dạng vector và ma trận, tham số hồi quy được viết thành toán tử tuyến tính, và nhiều thuật toán suy diễn dựa trực tiếp vào các phép biến đổi tuyến tính. Bạn cũng sẽ nắm được ý nghĩa hình học của các phép toán thay vì chỉ thao tác ký hiệu.

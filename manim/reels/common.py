@@ -88,3 +88,16 @@ def bexpr(s, size=32, color=WHITE):
 def num(value, size=30, color=WHITE):
     """A number as plain Text (instead of Integer/DecimalNumber, which need LaTeX)."""
     return Text(str(value), font=FONT, font_size=size, color=color)
+
+def intro_card(scene, badge, title, subtitle="Khóa học Thống kê Bayes — Minh họa trực quan", hold=2.4):
+    """Clean centered opening title card (~3.6s total) before main visual."""
+    card = RoundedRectangle(width=7.8, height=5.2, corner_radius=0.3, color=GOLD, fill_color=CELL, fill_opacity=0.96, stroke_width=3.5).move_to([0, 0.4, 0])
+    eyebrow = para(badge, 24, GOLD, y=2.1, w=7.0)
+    divider = Line([-2.4, 1.55, 0], [2.4, 1.55, 0], color=DIM, stroke_width=2)
+    main_t = para(title, 34, WHITE, y=0.35, w=7.0)
+    sub_t = para(subtitle, 22, BLUE, y=-1.35, w=7.0)
+    grp = VGroup(card, eyebrow, divider, main_t, sub_t)
+    scene.play(FadeIn(card, scale=0.95), FadeIn(eyebrow), Create(divider), run_time=0.6)
+    scene.play(FadeIn(main_t, shift=UP * 0.2), FadeIn(sub_t), run_time=0.6)
+    scene.wait(hold)
+    scene.play(FadeOut(grp), run_time=0.5)

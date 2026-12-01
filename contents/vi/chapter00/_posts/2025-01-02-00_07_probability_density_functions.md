@@ -16,6 +16,23 @@ Câu trả lời là **Hàm Mật độ Xác suất (PDF)** — khái niệm tư
 
 ---
 
+
+### Video ngắn: PMF vs PDF: Tại sao P(X = 0.5) lại bằng đúng 0?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-10a-pmf-vs-pdf-paradox.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 8 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): đối chiếu PMF rời rạc và PDF liên tục, thu hẹp khoảng về 0, phép tương tự mật độ khối lượng, thứ nguyên 1/đơn vị và CDF.
+
+### Video ngắn: Tại sao PDF f(x) có thể lớn hơn 1?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-10b-pdf-area-above-one.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 8 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): nén đáy Uniform từ 1 xuống 0.2 làm chiều cao vọt lên 5.0, đỉnh Chuẩn N(0.5, 0.1²) ≈ 3.99 và log-density dương trong MCMC.
+
 ## Mục tiêu học tập
 
 Bài học này trình bày có hệ thống về **hàm mật độ xác suất (PDF)**, làm rõ **sự khác biệt bản chất giữa PDF và hàm khối lượng xác suất (PMF)**, cũng như cách diễn giải chính xác PDF trong các mô hình xác suất liên tục.

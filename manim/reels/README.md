@@ -34,3 +34,9 @@ Tất cả 16 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×
 | `ch00_06b_anscombe.py` | `AnscombeQuartet` | `public/videos/reels/ch00-06b-anscombe-correlation.mp4` | 181.5s | `contents/vi/chapter00/_posts/2025-01-02-00_03_descriptive_statistics.md` |
 | `ch00_07a_numpy_vectorization.py` | `NumpyVectorization` | `public/videos/reels/ch00-07a-numpy-vectorization.mp4` | 187.7s | `contents/vi/chapter00/_posts/2025-01-02-00_04_python_basics.md` |
 | `ch00_07b_python_monte_carlo.py` | `PythonMonteCarlo` | `public/videos/reels/ch00-07b-python-monte-carlo.mp4` | 183.2s | `contents/vi/chapter00/_posts/2025-01-02-00_04_python_basics.md` |
+| `ch00_08a_matrix_transform.py` | `MatrixLinearTransform` | `public/videos/reels/ch00-08a-matrix-linear-transform.mp4` | 188.1s | `contents/vi/chapter00/_posts/2025-01-02-00_05_linear_algebra.md` |
+| `ch00_08b_eigen_covariance.py` | `EigenCovarianceEllipse` | `public/videos/reels/ch00-08b-eigen-covariance-ellipse.mp4` | 188.1s | `contents/vi/chapter00/_posts/2025-01-02-00_05_linear_algebra.md` |
+| `ch00_09a_gradient_map.py` | `GradientMapAscent` | `public/videos/reels/ch00-09a-gradient-map-ascent.mp4` | 188.1s | `contents/vi/chapter00/_posts/2025-01-02-00_06_calculus_basics.md` |
+| `ch00_09b_integral_mcmc.py` | `IntegralToMcmc` | `public/videos/reels/ch00-09b-integral-to-mcmc.mp4` | 188.1s | `contents/vi/chapter00/_posts/2025-01-02-00_06_calculus_basics.md` |
+| `ch00_10a_pmf_vs_pdf.py` | `PmfVsPdfParadox` | `public/videos/reels/ch00-10a-pmf-vs-pdf-paradox.mp4` | 188.1s | `contents/vi/chapter00/_posts/2025-01-02-00_07_probability_density_functions.md` |
+| `ch00_10b_pdf_above_one.py` | `PdfAreaAboveOne` | `public/videos/reels/ch00-10b-pdf-area-above-one.mp4` | 188.1s | `contents/vi/chapter00/_posts/2025-01-02-00_07_probability_density_functions.md` |
