@@ -24,9 +24,6 @@ Khóa học này được xây dựng với một mục tiêu rõ ràng: giúp b
 >
 > **Câu hỏi tự kiểm tra.** Theo bạn, vì sao cách suy nghĩ “cập nhật niềm tin khi có thêm thông tin” lại gần với thực tế đời sống hơn nhiều công thức kiểm định rời rạc?
 
-![Bayesian reasoning trong đời sống hằng ngày]({{ site.baseurl }}/img/chapter_img/chapter01/bayesian_daily_life_small.png)
-
-
 ## Kiến thức cần nhớ: Lộ trình 4 tầng của Tư duy Thống kê Bayes
 
 Toàn bộ khóa học này được thiết kế như một hành trình gồm ba trụ cột liên kết chặt chẽ với nhau:
@@ -53,7 +50,13 @@ Một mô hình Bayes tốt không bắt đầu từ việc viết mã, mà bắ
 
 Đây là trọng tâm của cả khóa học: **prior** biểu diễn niềm tin ban đầu, **likelihood** cho biết dữ liệu ủng hộ từng giả thuyết hay giá trị tham số đến mức nào, còn **posterior** là niềm tin đã được cập nhật sau khi kết hợp hai nguồn thông tin đó.
 
-![Cỗ máy Bayes: từ prior đến posterior]({{ site.baseurl }}/img/chapter_img/chapter01/bayes_machine_small.png)
+#### Video ngắn: Cỗ máy Bayes: Prior × Likelihood → Posterior & Cập nhật tuần tự
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-00a-bayesian-engine-life.mp4"></video>
+</div>
+
+Video dài khoảng 28 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): trực quan hóa Prior Beta(2,2) nhân với Likelihood (7/10 Ngửa) thành Posterior Beta(9,5), rồi tiếp tục cập nhật mượt mà khi thêm dữ liệu mới.
 
 ### 4. Sử dụng công cụ hiện đại cho suy luận Bayes
 
@@ -118,7 +121,6 @@ Bạn chỉ cần sự kiên nhẫn để chấp nhận ba nguyên tắc: độ 
 ## Đi tiếp từ đây
 
 Bài tiếp theo là [1.1 Replication Crisis & P-values]({{ site.baseurl }}/contents/vi/chapter01/01_01_replication_crisis_pvalues/), nơi Chương 1 bắt đầu đặt câu hỏi: khi cách suy luận thống kê truyền thống bộc lộ nhiều giới hạn, ta có lựa chọn nào phù hợp hơn không? Nếu cần ôn lại nền tảng trước khi vào chương, bạn có thể xem [Chapter 00: Prerequisites](/vi/chapter00/).
-
 
 ## Giải thích: Chu trình làm việc Bayes 5 bước (Bayesian Workflow)
 

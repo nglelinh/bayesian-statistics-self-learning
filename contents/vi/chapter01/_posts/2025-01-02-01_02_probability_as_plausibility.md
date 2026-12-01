@@ -24,7 +24,6 @@ Sau bài này, bạn cần hiểu vì sao thống kê Bayes xem xác suất là 
 >
 > **Câu hỏi tự kiểm tra.** Vì sao câu “xác suất trời mưa ngày mai là 70%” khó diễn giải theo nghĩa tần suất nhưng lại rất tự nhiên theo quan điểm Bayes?
 
-
 ## Kiến thức cần nhớ: Diễn giải xác suất, Định lý Cox và Tính nhất quán Dutch Book
 
 Bài học này đặt nền móng triết học – toán học cho toàn bộ khóa học thông qua ba trụ cột:
@@ -55,7 +54,13 @@ Trong thống kê tần suất, tham số $$\theta$$ được xem là một hằ
 
 Thống kê Bayes đi theo một hướng phù hợp hơn với nhiều bài toán thực tế: xác suất không chỉ là tần suất dài hạn, mà còn là mức độ tin cậy, mức độ hợp lý hay mức độ sẵn sàng đặt cược vào một mệnh đề dựa trên thông tin hiện có. Nhờ đó, phát biểu “70% khả năng mưa ngày mai” được hiểu một cách tự nhiên là: với thông tin hiện tại, mệnh đề “ngày mai có mưa” đáng tin ở mức 70%. Đây không phải cách nói cảm tính, mà là nền tảng của suy luận Bayes.
 
-![Câu chuyện Linh và chiếc ô]({{ site.baseurl }}/img/chapter_img/chapter01/linh_umbrella_story.png)
+### Video ngắn: Tần suất dài hạn vs Độ hợp lý Bayes (Câu chuyện Chiếc Ô)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-02a-frequentist-vs-plausibility.mp4"></video>
+</div>
+
+Video dài khoảng 28 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): đối chiếu tần suất tung xu dài hạn với thanh độ hợp lý cập nhật trực tiếp P(Mưa hôm nay) từ 20% → 55% → 82% → 95% qua từng bằng chứng mới.
 
 ## 4. Vì sao cách hiểu Bayes gần với đời sống hơn?
 
@@ -73,14 +78,6 @@ Bác sĩ không chỉ nhìn vào triệu chứng trước mắt, mà còn kết 
 
 Một công ty khởi nghiệp thấy 3 khách hàng đầu tiên đều mua hàng. Không ai kết luận ngay rằng tỷ lệ mua hàng thực sự là 100%; thay vào đó, ta giữ một mức bất định hợp lý và tiếp tục cập nhật khi có thêm dữ liệu.
 
-![Nghe tiếng động lạ rồi cập nhật giả thuyết nguyên nhân]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_bayesian_daily_life_night_noise.png)
-
-![Đọc review nhà hàng rồi cập nhật đánh giá]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_bayesian_daily_life_restaurant.png)
-
-![Dự báo thời tiết như một quá trình cập nhật niềm tin]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_bayesian_daily_life_weather.png)
-
-![Chẩn đoán y khoa như một quá trình cập nhật niềm tin]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_bayesian_daily_life_medical.png)
-
 ## 5. Ví dụ trực quan: đồng xu của người bạn
 
 Giả sử bạn của bạn đưa một đồng xu và nói: “Tôi vừa tung 10 lần, ra 8 mặt ngửa.” Câu hỏi bạn thực sự muốn trả lời là xác suất ra ngửa của đồng xu này có thể nằm ở mức nào.
@@ -92,10 +89,6 @@ Nhà thống kê tần suất xem tham số thực là một hằng số cố đ
 ### Theo quan điểm Bayes
 
 Nhà thống kê Bayes đặt một phân phối tiền nghiệm (prior) cho $$\theta$$ trước khi thấy dữ liệu; sau khi quan sát 8/10 mặt ngửa, prior đó được cập nhật thành phân phối hậu nghiệm (posterior), cho biết vùng giá trị nào của $$\theta$$ hiện đang hợp lý hơn.
-
-![Cách nhà thống kê tần suất nhìn bài toán đồng xu]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_coin_flip_frequentist.png)
-
-![Cách nhà thống kê Bayesian nhìn bài toán đồng xu]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_coin_flip_bayesian.png)
 
 Điểm mạnh của cách tiếp cận Bayes là cho phép phát biểu trực tiếp về tham số chưa biết, mức độ tin cậy hiện tại và cách niềm tin đó dịch chuyển theo dữ liệu.
 
@@ -117,7 +110,13 @@ Nhiều người khi nghe đến “mức độ tin cậy” (degree of belief) 
 
 Một lập luận nổi tiếng gọi là **Dutch book argument** chỉ ra rằng nếu hệ thống xác suất của bạn không nhất quán, người khác có thể thiết kế một tổ hợp kèo cược khiến bạn chắc chắn thua bất kể kết quả nào xảy ra. Bạn chưa cần đi sâu vào khía cạnh triết học này ngay lúc đầu; điều quan trọng cần nhớ là **xác suất Bayes không phải “muốn tin gì thì tin”, mà là niềm tin có kỷ luật logic**.
 
-![Dutch book cartoon]({{ site.baseurl }}/img/chapter_img/chapter01/dutch_book_cartoon.png)
+### Video ngắn: Nghịch lý Dutch Book: Niềm tin bất nhất = Chắc chắn thua tiền
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-02b-dutch-book-coherence.mp4"></video>
+</div>
+
+Video dài khoảng 19 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): chứng minh trực quan bằng 2 vé cược giá 60đ (tổng 120đ > 100đ): dù trời mưa hay không mưa, người đặt niềm tin bất nhất đều lỗ chắc 20đ.
 
 ## 8. Cox và ý tưởng “xác suất là logic mở rộng”
 
@@ -150,7 +149,6 @@ Nếu chưa chấp nhận rằng xác suất có thể biểu diễn mức độ
 Nếu tóm gọn trong một câu: trường phái tần suất gắn xác suất với tần suất dài hạn của dữ liệu có thể lặp lại, còn trường phái Bayes gắn xác suất với mức độ hợp lý của niềm tin dựa trên thông tin hiện có. Không phải một bên hoàn toàn sai và bên kia hoàn toàn đúng trong mọi bối cảnh, nhưng cách hiểu Bayes linh hoạt hơn nhiều đối với các câu hỏi khoa học thực tế.
 
 > **3 ý cần nhớ.** Frequentist và Bayesian khác nhau trước hết ở cách định nghĩa xác suất chứ không chỉ ở kỹ thuật tính toán; quan điểm Bayes xem xác suất là độ hợp lý nên áp dụng tự nhiên cho giả thuyết, tham số và các sự kiện chỉ xảy ra một lần; và tính “chủ quan” trong Bayes không đồng nghĩa với tùy tiện vì mọi niềm tin đều phải tuân thủ quy tắc nhất quán của xác suất.
-
 
 ## Giải thích: Chứng minh bằng con số vì sao niềm tin bất nhất sẽ bị "Dutch Book"
 

@@ -24,7 +24,6 @@ Sau bài này, bạn cần nắm được ba nội dung chính. Thứ nhất, v�
 >
 > **Câu hỏi tự kiểm tra.** Một p-value nhỏ có thực sự đồng nghĩa với việc giả thuyết nghiên cứu là đúng không?
 
-
 ## Kiến thức cần nhớ: Kiểm định giả thuyết, Dương tính giả và Khủng hoảng tái lập
 
 Để hiểu sâu cơ chế toán học đứng sau khủng hoảng tái lập, cần liên kết ba trụ cột:
@@ -47,7 +46,13 @@ Trong khoa học, một kết quả đáng tin cậy không chỉ cần có số
 
 Hãy tưởng tượng 20 nhóm nghiên cứu độc lập cùng kiểm tra một giả thuyết mà thực chất là sai. Nếu mỗi nhóm sử dụng ngưỡng $$p < 0.05$$, thì chỉ riêng do biến động ngẫu nhiên, ta vẫn kỳ vọng có khoảng 1 nhóm thu được “kết quả có ý nghĩa thống kê”. Nếu đúng nhóm thu được kết quả “đẹp” ấy được đăng báo còn 19 nhóm còn lại không công bố, thì kho tài liệu khoa học sẽ trông như thể giả thuyết đó đã được củng cố. Đây là một trong những cơ chế đáng lo ngại nhất đằng sau khủng hoảng tái lập.
 
-![Publication bias và file drawer problem]({{ site.baseurl }}/img/chapter_img/chapter01/publication_bias.png)
+### Video ngắn: 20 Phòng Lab & Ngăn kéo Hồ sơ (File Drawer Problem)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-01a-file-drawer-phacking.mp4"></video>
+</div>
+
+Video dài khoảng 19 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): mô phỏng 20 phòng lab kiểm định một giả thuyết hoàn toàn sai với α = 0.05: 19 kết quả âm tính bị giấu vào ngăn kéo, chỉ 1 dương tính giả (p = 0.031) được đăng báo.
 
 ## 3. P-value thực chất là gì?
 
@@ -62,14 +67,6 @@ Ví dụ, nếu $$H_0$$ phát biểu rằng thuốc không có hiệu quả, cò
 ## 4. Cách đọc p-value cho đúng
 
 Giả sử một thử nghiệm cho $$p = 0.03$$. Con số này **không** có nghĩa là “xác suất giả thuyết không đúng là 3%”, và cũng không có nghĩa là “xác suất thuốc có hiệu quả là 97%”. Nó chỉ có nghĩa là nếu thuốc thực sự không có hiệu quả, thì xác suất quan sát được dữ liệu này hoặc cực đoan hơn chỉ vào khoảng 3%. Sự khác biệt nghe có vẻ tinh tế, nhưng thực chất là một khoảng cách lớn về mặt logic.
-
-![P-value không phải là xác suất H0 đúng]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_pvalue_misconception_h0_probability.png)
-
-*Hình minh họa: p-value nằm ở hướng $$P(\text{dữ liệu} \mid H_0)$$, không phải ở hướng $$P(H_0 \mid \text{dữ liệu})$$.*
-
-![1 - p cũng không phải là xác suất giả thuyết nghiên cứu đúng]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_pvalue_misconception_one_minus_p.png)
-
-*Hình minh họa: việc lấy `1 - p` rồi xem như xác suất giả thuyết nghiên cứu đúng là một suy luận sai về mặt logic.*
 
 ## 5. Những hiểu lầm phổ biến nhất về p-value
 
@@ -89,33 +86,21 @@ $$
 P(H_0 \mid \text{dữ liệu}).
 $$
 
-![Hiểu lầm 1 về p-value]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_pvalue_misconception_h0_probability.png)
-
 ### Hiểu lầm 2. P-value nhỏ nghĩa là hiệu ứng lớn
 
 Sai. P-value phụ thuộc mạnh vào cỡ mẫu: khi cỡ mẫu rất lớn, một hiệu ứng rất nhỏ vẫn có thể tạo ra p-value nhỏ; ngược lại, khi cỡ mẫu nhỏ, một hiệu ứng tương đối lớn vẫn có thể chưa đủ để vượt qua ngưỡng 0.05.
-
-![Hiểu lầm 2: p nhỏ không đồng nghĩa hiệu ứng lớn]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_pvalue_misconception_effect_size.png)
 
 ### Hiểu lầm 3. P-value > 0.05 nghĩa là không có hiệu ứng
 
 Sai. Kết quả này có thể chỉ phản ánh rằng dữ liệu hiện có chưa đủ mạnh để phát hiện hiệu ứng.
 
-![Hiểu lầm 3: p lớn không có nghĩa chắc chắn không có hiệu ứng]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_pvalue_misconception_large_p_no_effect.png)
-
 ### Hiểu lầm 4. 0.049 và 0.051 khác nhau về bản chất
 
 Thực tế hai giá trị này gần như không khác nhau. Tuy nhiên, khi biến ngưỡng 0.05 thành một ranh giới đỗ/trượt cứng nhắc, người ta thường diễn giải chúng như hai kết quả đối lập hoàn toàn.
 
-![Hiểu lầm 4: ngưỡng 0.05 như một ranh giới ma thuật]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_pvalue_misconception_alpha_threshold.png)
-
-![Tóm tắt các hiểu lầm lớn về p-value]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_pvalue_misconception_summary.png)
-
 ## 6. Vì sao p-value dễ bị lạm dụng?
 
 Khi hệ thống công bố chỉ ưu tiên kết quả “có ý nghĩa thống kê”, người nghiên cứu dễ bị cuốn vào những thao tác linh hoạt quá mức như thử nhiều biến đầu ra khác nhau, thử nhiều cách lọc dữ liệu, loại bỏ ngoại lai (outlier) có chọn lọc, dừng thu thập dữ liệu ngay khi vừa chạm ngưỡng, hoặc chỉ báo cáo phân tích cho kết quả đẹp nhất. Những hành vi này không phải lúc nào cũng xuất phát từ ý định gian lận; nhiều khi chúng bắt nguồn từ áp lực công bố và tâm lý cho rằng mình chỉ đang “khám phá dữ liệu”. Tuy vậy, hậu quả vẫn giống nhau: tỷ lệ phát hiện giả (false positive) tăng mạnh.
-
-![Các kỹ thuật p-hacking]({{ site.baseurl }}/img/chapter_img/chapter01/phacking_techniques.png)
 
 ## 7. Dừng thu thập tùy ý (Optional stopping): một ví dụ dễ gặp
 
@@ -126,6 +111,14 @@ Giả sử bạn bắt đầu với 20 người tham gia và chưa thấy p-valu
 Giả sử một nghiên cứu bắt đầu với 20 người tham gia và thu được $$p=0.18$$. Chưa hài lòng, người nghiên cứu tuyển thêm 10 người và thấy $$p=0.09$$. Vẫn chưa đạt ngưỡng, họ tuyển thêm 10 người nữa, thấy $$p=0.047$$, liền dừng ngay và công bố kết quả có ý nghĩa thống kê.
 
 Vấn đề không nằm ở riêng con số $$0.047$$, mà ở chỗ quy tắc dừng đã phụ thuộc vào chính dữ liệu đang quan sát. Nếu kế hoạch ban đầu là thu đủ 60 người rồi mới kiểm định, p-value cuối cùng hoàn toàn có thể quay lại một mức như $$0.11$$. Do đó, optional stopping làm tăng cơ hội “vừa kịp” chạm ngưỡng, ngay cả khi hiệu ứng thực rất yếu hoặc không tồn tại.
+
+### Video ngắn: Bẫy Dừng Thu thập Tùy ý (Optional Stopping)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-01b-optional-stopping-trap.mp4"></video>
+</div>
+
+Video dài khoảng 21 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): quỹ đạo p-value của một đồng xu 100% cân bằng chạm ngưỡng p < 0.05 do ngẫu nhiên rồi bật ngược trở lại, giải thích vì sao nhìn dữ liệu liên tục đẩy dương tính giả lên trên 25%.
 
 ## 8. Thiên lệch công bố (Publication bias): điều làm méo bức tranh khoa học
 
@@ -150,7 +143,6 @@ P-value không phân biệt được một giả thuyết quen thuộc như “a
 Thống kê Bayes hấp dẫn không phải vì phủ nhận p-value, mà vì hướng đến việc trả lời trực tiếp hơn những câu hỏi ta thực sự quan tâm: xác suất của giả thuyết sau khi quan sát dữ liệu, phân phối của tham số chưa biết, mức độ bất định hiện tại và cách cập nhật niềm tin khi có thông tin mới. Bài học này đóng vai trò khởi động cho Chương 1 bằng cách chỉ ra vì sao nhiều nhà nghiên cứu cảm thấy cách suy luận truyền thống là chưa đủ.
 
 > **3 ý cần nhớ.** Khủng hoảng tái lập không chỉ là lỗi cá nhân của từng nhà nghiên cứu mà còn là vấn đề của cả hệ thống suy luận và cơ chế khuyến khích công bố; p-value dễ bị hiểu sai vì nó trả lời một câu hỏi khác với câu hỏi khoa học cốt lõi; và khi p-value trở thành mục tiêu phải đạt, p-hacking cùng thiên lệch công bố gần như chắc chắn sẽ xuất hiện.
-
 
 ## Giải thích: Tại sao $$p < 0.05$$ không có nghĩa là xác suất sai chỉ 5%?
 

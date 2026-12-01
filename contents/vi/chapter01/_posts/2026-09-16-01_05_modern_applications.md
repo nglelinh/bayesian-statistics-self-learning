@@ -20,7 +20,6 @@ Bài học này khép lại Chương 1 bằng cách nối nền tảng triết h
 
 Sau bài học tùy chọn này, bạn sẽ nhìn định lý Bayes không chỉ như một công thức chẩn đoán trong sách giáo khoa, mà như quy tắc cập nhật niềm tin đang vận hành trong bộ lọc thư rác, hệ thống phát hiện gian lận và bài toán định lượng bất định của mô hình ngôn ngữ. Trọng tâm cần thay đổi nằm ở câu hỏi: không dừng ở “công thức viết thế nào?”, mà đặt câu hỏi “prior, likelihood và posterior nằm ở đâu trong một hệ thống thực tế?”.
 
-
 ## Kiến thức cần nhớ: Định lý Bayes trong Hệ thống Thông minh và Khoa học Máy tính
 
 Ba trụ cột sau cho thấy cách định lý Bayes vượt ra khỏi sách giáo khoa để vận hành các hệ thống quy mô lớn:
@@ -55,6 +54,14 @@ vẫn là phép nhân giữa prior và likelihood rồi chuẩn hóa. Trong các
 
 Mô hình sinh cổ điển của Naive Bayes vẫn được vận dụng rộng rãi: mỗi từ hoặc đơn vị văn bản (token) được xem là bằng chứng có điều kiện về nhãn thư rác, sau đó các likelihood được nhân với nhau dưới giả định độc lập có điều kiện. Các hệ thống hiện đại thay từ điển rời rạc bằng các biểu diễn đặc hơn (dense representations), nhưng cấu trúc Bayes không thay đổi: prior là tỷ lệ nền của thư rác; likelihood trả lời câu hỏi “email kiểu này xuất hiện thường xuyên hơn dưới nhãn nào?”; còn posterior là xác suất email là thư rác *sau khi đã đọc nội dung*. Nếu ngưỡng hành động bỏ qua tỷ lệ nền, hệ thống đang nhầm lẫn likelihood với posterior — đúng lỗi mà Bài 1.3 đã chỉ ra trong bài toán chẩn đoán y khoa.
 
+#### Video ngắn: Bộ lọc Spam Naive Bayes: Nhân Tỷ số Odds qua từng Từ khóa
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-05a-naive-bayes-spam-odds.mp4"></video>
+</div>
+
+Video dài khoảng 19 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): cập nhật thanh xác suất Spam và tỷ số Odds theo thời gian thực khi quét từ 'MIỄN PHÍ' (×8 → 66.7%) và 'TRÚNG THƯỞNG' (×5 → 90.9%).
+
 ### 2. Phát hiện gian lận thanh toán dưới tỷ lệ nền cực thấp
 
 Giao dịch gian lận chiếm tỷ lệ rất nhỏ, nên prior $$P(H)$$ rất thấp. Vì vậy, một tín hiệu “trông có vẻ khả nghi” vẫn có thể chỉ cho ra posterior ở mức vừa phải — đây chính là phiên bản công nghiệp của nghịch lý xét nghiệm bệnh hiếm. Một hệ thống đáng tin cậy phải đưa tỷ lệ nền vào phép tính và chỉ kích hoạt hành động khi posterior vượt ngưỡng được xác định từ chi phí bỏ sót gian lận và chi phí báo động giả. Một điểm xếp hạng cao không đồng nghĩa với xác suất hậu nghiệm cao.
@@ -80,7 +87,6 @@ Cả ba lĩnh vực — lọc thư rác/lừa đảo, phát hiện gian lận th
 ## Giới hạn và hướng mở rộng
 
 Giả định độc lập giữa các từ trong Naive Bayes là một mô hình sinh khá thô. Semantic entropy phụ thuộc vào một mô hình đánh giá tương đương nghĩa mà bản thân nó cũng chứa độ bất định. Ngoài ra, một mô hình được hiệu chỉnh tốt trên một bộ tiêu chuẩn đánh giá không bảo đảm vẫn giữ nguyên độ hiệu chỉnh khi phân phối dữ liệu dịch chuyển. Bài học này không đi lại vào lý thuyết cập nhật; Chương 2 sẽ trình bày tường minh các thành phần likelihood, prior và posterior.
-
 
 ## Giải thích: Giải phẫu bộ lọc spam Naive Bayes trên thang tỷ số Odds
 

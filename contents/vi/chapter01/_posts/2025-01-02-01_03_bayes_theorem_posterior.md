@@ -24,7 +24,6 @@ Sau bài này, bạn cần hiểu định lý Bayes như một quy tắc cập n
 >
 > **Câu hỏi tự kiểm tra.** Nếu prior là điều bạn tin trước khi thấy dữ liệu, còn likelihood là mức độ dữ liệu phù hợp với từng giả thuyết, thì posterior nên được hiểu là gì?
 
-
 ## Kiến thức cần nhớ: Bốn thành phần của Định lý Bayes và Cơ chế cập nhật tuần tự
 
 Để làm chủ hoàn toàn công thức $$P(\theta \mid y) = \frac{P(y \mid \theta)P(\theta)}{P(y)}$$, hãy nhìn rõ ba trụ cột cấu thành nó:
@@ -43,13 +42,13 @@ Hằng ngày, chúng ta đều thực hiện một quá trình suy luận gần 
 
 Giả sử bác sĩ đang cân nhắc ba khả năng: cúm, COVID-19 và viêm phổi vi khuẩn. Trước khi xem xét kỹ triệu chứng của bệnh nhân, bác sĩ đã có niềm tin ban đầu dựa trên mùa dịch, tình hình dịch tễ tại khu vực và kinh nghiệm lâm sàng; đó là **prior**. Tiếp theo, bác sĩ thu thập dữ liệu mới như sốt, ho, mất vị giác, phim X-quang hay kết quả xét nghiệm; phần thông tin này đi vào **likelihood**. Khi kết hợp hai thành phần đó lại, bác sĩ thu được niềm tin đã cập nhật về chẩn đoán hợp lý nhất; đó chính là **posterior**.
 
-![Triệu chứng ban đầu của bệnh nhân]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_doctor_diagnosis_symptoms.png)
+### Video ngắn: Bác sĩ Chẩn đoán Bệnh bằng Cập nhật Tuần tự Bayes
 
-![Prior chẩn đoán trước khi có bằng chứng mạnh]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_doctor_diagnosis_prior.png)
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-03a-doctor-sequential-bayes.mp4"></video>
+</div>
 
-![Dữ liệu mới làm thay đổi mức độ hợp lý của từng giả thuyết]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_doctor_diagnosis_new_data.png)
-
-![Posterior sau khi cập nhật bằng chứng]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_doctor_diagnosis_posterior.png)
+Video dài khoảng 21 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): 3 thanh xác suất (Cảm cúm, COVID-19, Viêm phổi) biến thiên trực tiếp khi thêm triệu chứng mất khứu giác (COVID tăng 30% → 80%) và test nhanh dương tính (99.4%).
 
 ## 3. Công thức Bayes
 
@@ -152,7 +151,13 @@ Kéo tỉ lệ nền, độ nhạy và độ đặc hiệu; bấm Bước tiếp
 
 Nhiều người dễ nhầm rằng kết quả dương tính gần như đồng nghĩa với chắc chắn mắc bệnh. Tuy nhiên, định lý Bayes cho thấy khi bệnh rất hiếm (prior thấp), ngay cả một xét nghiệm có độ chính xác khá cao cũng chưa chắc đẩy xác suất hậu nghiệm lên mức cao. Trong những tình huống như vậy, Bayes cho kết quả chính xác hơn hẳn trực giác cảm tính.
 
-![Nghịch lý xét nghiệm y khoa]({{ site.baseurl }}/img/chapter_img/chapter01/medical_test_paradox.png)
+### Video ngắn: Nghịch lý Xét nghiệm Bệnh hiếm trên Ma trận 1.000 người
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-03b-medical-screening-1000.mp4"></video>
+</div>
+
+Video dài khoảng 17 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): lưới 100 chấm trực quan (1% mắc bệnh) chỉ rõ vì sao 50 ca dương tính giả áp đảo 9 ca thật, khiến P(Bệnh | Dương tính) chỉ còn 15.3%.
 
 ### 7.1. Tính số cụ thể cho bài toán xét nghiệm bệnh hiếm (VD1)
 
@@ -297,7 +302,6 @@ Cùng một bộ dữ liệu nhưng posterior khác nhau vì prior đưa thông 
 Định lý Bayes không chỉ cung cấp một công thức tính xác suất có điều kiện, mà đề xuất một cách suy luận minh bạch: dữ liệu không tự mang ý nghĩa nếu tách khỏi mô hình, kiến thức ban đầu không phải điều cấm kỵ, dữ liệu mới có quyền điều chỉnh niềm tin cũ, và toàn bộ quá trình cập nhật đều được trình bày rõ ràng. Khi nắm được tinh thần đó, các khái niệm prior và posterior sẽ trở nên tự nhiên.
 
 > **3 ý cần nhớ.** Định lý Bayes là quy tắc cập nhật niềm tin khi có thêm bằng chứng mới; prior, likelihood và posterior không phải ba khái niệm tách rời mà là ba mắt xích của cùng một quy trình suy luận; và giá trị của Bayes nằm ở việc kết hợp kiến thức sẵn có với dữ liệu mới một cách minh bạch.
-
 
 ## Giải thích: Tính hậu nghiệm bằng bảng Bayes 4 cột và kiểm chứng cập nhật tuần tự
 

@@ -24,7 +24,6 @@ Sau bài này, bạn cần hiểu rằng sự khác nhau giữa hai trường ph
 >
 > **Câu hỏi tự kiểm tra.** Hai trường phái này khác nhau chủ yếu ở công thức tính toán, hay ở chính câu hỏi mà họ đặt ra?
 
-
 ## Kiến thức cần nhớ: Hai hệ quy chiếu của Suy luận Thống kê
 
 Để so sánh hai trường phái một cách công bằng và sắc bén ở trình độ đại học, hãy đối chiếu trên ba trục:
@@ -52,10 +51,6 @@ Nếu đồng xu thực sự cân bằng, dữ liệu như thế này có bất 
 Sau khi thấy dữ liệu này, vùng giá trị hợp lý của xác suất ra ngửa là gì?
 
 Chỉ riêng sự khác biệt trong cách đặt câu hỏi đã dẫn đến cách diễn giải hoàn toàn khác nhau.
-
-![Góc nhìn Frequentist trong so sánh tổng quát]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_frequentist_vs_bayesian_frequentist.png)
-
-![Góc nhìn Bayesian trong so sánh tổng quát]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_frequentist_vs_bayesian_bayesian.png)
 
 ## 3. Khác biệt ở định nghĩa xác suất và vai trò của tham số
 
@@ -91,6 +86,14 @@ Mỗi hàng là một thí nghiệm; xem khoảng tin cậy 95% phủ μ cố đ
 <div data-demo="interval-explainer" data-lang="vi"></div>
 </div>
 <script src="{{ '/public/js/explainers/bayes-explainer.js' | relative_url }}"></script>
+
+### Video ngắn: Điệu nhảy 20 Khoảng Tin cậy (CI) vs Khoảng Đáng tin Bayes (Credible)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-04a-ci-dance-vs-credible.mp4"></video>
+</div>
+
+Video dài khoảng 20 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): 20 khoảng CI 95% nhảy quanh θ cố định (19 xanh trúng, 1 đỏ trượt) đối chiếu với 1 đường hậu nghiệm Bayes duy nhất chứa trực tiếp 95% xác suất trên [0.50, 0.83].
 
 ## 5. P-value và xác suất hậu nghiệm (Posterior probability)
 
@@ -134,9 +137,13 @@ $$
 
 Nghĩa là sau khi có kết quả dương tính, xác suất thực sự mắc bệnh mới chỉ vào khoảng $$16.7\%$$ chứ không phải gần $$99\%$$. Ví dụ này cho thấy rõ: phương pháp tần suất thường báo cáo đặc tính của xét nghiệm dưới một giả thuyết cho trước, còn phương pháp Bayes trả lời trực tiếp xác suất mắc bệnh mà bác sĩ và bệnh nhân cần biết.
 
-![Phân tích thử nghiệm lâm sàng theo Frequentist]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_clinical_trial_frequentist.png)
+### Video ngắn: Thử nghiệm Lâm sàng (16/20 vs 12/20): Frequentist bác bỏ hay Bayes giữ lại?
 
-![Phân tích thử nghiệm lâm sàng theo Bayesian]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_clinical_trial_bayesian.png)
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-04b-clinical-trial-8-of-10.mp4"></video>
+</div>
+
+Video dài khoảng 16 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): cùng một dữ liệu thử thuốc: kiểm định Frequentist cho p = 0.134 (> 0.05) trong khi phân phối hậu nghiệm Bayes chỉ ra P(thuốc tốt hơn) = 89.8%.
 
 ## 7. Thế mạnh của trường phái Frequentist
 
@@ -160,8 +167,6 @@ Thống kê Bayes đòi hỏi phải lựa chọn prior, chi phí tính toán đ
 
 Trong thực hành hiện đại, nhiều nhà phân tích kết hợp cả hai cách tiếp cận: dùng tư duy tần suất cho một số kiểm tra nhanh hoặc mốc so sánh cơ sở, và dùng Bayes cho mô hình chính cũng như phần diễn giải kết quả. Điều quan trọng không phải là chọn phe một cách cứng nhắc, mà là dùng đúng công cụ cho câu hỏi đặt ra và diễn giải kết quả trung thực với phương pháp đã chọn.
 
-![Cây quyết định: khi nào nghĩ theo Frequentist, khi nào theo Bayes]({{ site.baseurl }}/img/chapter_img/chapter01/decision_tree_freq_vs_bayes.png)
-
 ## 11. Vì sao khóa học này tập trung vào Bayes?
 
 Trong phần lớn các bài toán hiện đại mà người học quan tâm, thống kê Bayes trả lời trực tiếp hơn những câu hỏi cốt lõi: tham số có khả năng nằm ở đâu, độ bất định còn lại lớn đến mức nào, xác suất giả thuyết này vượt trội hơn giả thuyết kia là bao nhiêu, và dự báo tương lai nên được hiểu ra sao. Nói gọn lại, kết quả Bayes thường sát với thông tin mà nhà nghiên cứu, bác sĩ, kỹ sư hay chuyên viên phân tích sản phẩm thực sự cần.
@@ -174,7 +179,6 @@ Nếu cần một cách phân biệt ngắn gọn: trường phái tần suất 
 > 1. Frequentist và Bayesian khác nhau từ nền tảng triết học: đại lượng nào ngẫu nhiên, đại lượng nào cố định và xác suất biểu thị điều gì.
 > 2. Frequentist thường trả lời câu hỏi về dữ liệu giả định dưới một giả thuyết, còn Bayesian trả lời trực tiếp về tham số hoặc giả thuyết sau khi thấy dữ liệu.
 > 3. Trong nhiều bài toán thực tế, câu trả lời theo hướng Bayes gần hơn với câu hỏi mà người dùng thực sự muốn đặt ra.
-
 
 ## Giải thích: Cùng một bảng số liệu, hai cách phát biểu khác nhau ra sao?
 
