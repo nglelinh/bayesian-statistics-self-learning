@@ -46,3 +46,9 @@ Tất cả 16 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×
 | `ch00_12b_ttest_best.py` | `TtestRobustBest` | `public/videos/reels/ch00-12b-ttest-robust-best.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_09_t_test_and_t_distribution.md` |
 | `ch00_13a_joint_marginal.py` | `JointMarginalTable` | `public/videos/reels/ch00-13a-joint-marginal-table.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_11_joint_distribution.md` |
 | `ch00_13b_conditioning_slice.py` | `ConditioningSliceBayes` | `public/videos/reels/ch00-13b-conditioning-slice-bayes.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_11_joint_distribution.md` |
+| `ch00_14a_generative_story.py` | `GenerativeStory` | `public/videos/reels/ch00-14a-generative-story.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_12_statistical_model_definition.md` |
+| `ch00_14b_prior_predictive.py` | `PriorPredictiveCheck` | `public/videos/reels/ch00-14b-prior-predictive-check.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_12_statistical_model_definition.md` |
+| `ch00_15a_linearity_variance.py` | `LinearitySumVariance` | `public/videos/reels/ch00-15a-linearity-sum-variance.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_13_expectation_variance_covariance.md` |
+| `ch00_15b_covariance_totalvar.py` | `CovarianceTotalVariance` | `public/videos/reels/ch00-15b-covariance-total-variance.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_13_expectation_variance_covariance.md` |
+| `ch00_16a_law_large_numbers.py` | `LawLargeNumbers` | `public/videos/reels/ch00-16a-law-large-numbers.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_14_law_large_numbers_clt.md` |
+| `ch00_16b_clt_mcse.py` | `CltMcseError` | `public/videos/reels/ch00-16b-clt-mcse-error.mp4` | 183.9s | `contents/vi/chapter00/_posts/2025-01-02-00_14_law_large_numbers_clt.md` |

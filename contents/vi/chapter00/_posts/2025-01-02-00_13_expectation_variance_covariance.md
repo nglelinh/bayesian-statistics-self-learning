@@ -16,6 +16,23 @@ Bài học này rèn luyện thành phản xạ các quy tắc tuyến tính c�
 
 ---
 
+
+### Video ngắn: Tính tuyến tính của Kỳ vọng & Phương sai Tổng hai Cổ phiếu
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-15a-linearity-sum-variance.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): trượt tương quan ρ từ +1 → 0 → −1 xem SD(X+Y) thay đổi từ 20% về 0%, tính tuyến tính kỳ vọng, số hạng chéo +2Cov và dự báo hồi quy Bayes.
+
+### Video ngắn: Hiệp phương sai, Tương quan & Định luật Phương sai Toàn phần
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-15b-covariance-total-variance.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): hình học 4 góc phần tư của Cov(X,Y), chuẩn hóa ρ ∈ [−1, 1], tách bất định Aleatoric + Epistemic qua Định luật Phương sai Toàn phần và phản ví dụ Y = X².
+
 ## Kiến thức cần nhớ: Bốn đồng nhất thức Moment trụ cột trong Thống kê Bayes
 
 1. **Tính tuyến tính của Kỳ vọng (Luôn đúng mọi lúc!):** $$\mathbb{E}[aX + bY + c] = a\mathbb{E}[X] + b\mathbb{E}[Y] + c$$ đúng **kể cả khi $$X$$ và $$Y$$ phụ thuộc chặt vào nhau**!

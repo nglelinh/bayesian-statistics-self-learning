@@ -16,6 +16,23 @@ Bài học này giúp bạn đọc và viết lưu loát ký hiệu mô hình si
 
 ---
 
+
+### Video ngắn: Mô hình Thống kê = Câu chuyện Sinh dữ liệu
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-14a-generative-story.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): luồng sinh dữ liệu 3 tầng (Siêu tham số → Tham số → Dữ liệu), suy diễn ngược Bayes, tách Tín hiệu + Nhiễu và vòng lặp George Box.
+
+### Video ngắn: Prior Predictive Check: Bắt lỗi Tiên nghiệm trước khi chạm Dữ liệu
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-14b-prior-predictive-check.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): phát hiện prior N(0, 10²) sinh điểm thi vô lý ngoài [0, 10], sửa sang N(6.5, 1.8²), bẫy phi tuyến trên thang logit và pm.sample_prior_predictive().
+
 ## Kiến thức cần nhớ: Bốn thành phần của một Mô hình Thống kê Sinh (Generative Model)
 
 1. **Cấu trúc sinh dữ liệu (Hàm hợp lý $$p(y\mid\theta)$$):** Họ phân phối xác suất mô tả cách tín hiệu và nhiễu kết hợp để tạo ra quan sát $$y$$.
