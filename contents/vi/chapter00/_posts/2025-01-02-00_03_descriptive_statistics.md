@@ -16,6 +16,23 @@ Trong thống kê Bayes, thống kê mô tả không chỉ dùng để khám ph�
 
 ---
 
+
+### Video ngắn: Mean vs Median & Độ lệch chuẩn trước Ngoại lai
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-06a-mean-median-outlier.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 2 giây: kéo một ngoại lai trên trục số để thấy Mean & SD nhảy vọt trong khi Median & IQR đứng yên, phân phối lệch phải, chuẩn hóa Z-score và tóm tắt mẫu MCMC.
+
+### Video ngắn: Bộ tứ Anscombe: Đừng bao giờ tin mỗi con số tóm tắt!
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-06b-anscombe-correlation.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 2 giây: so sánh cả 4 bộ dữ liệu Anscombe có cùng Mean, SD và r = 0.816 nhưng hình dáng hoàn toàn khác nhau, tầm quan trọng của EDA và giải pháp Spearman/Student-t.
+
 ## Mục tiêu Học tập
 
 Sau khi hoàn thành bài học này, bạn sẽ hiểu rằng thống kê mô tả không chỉ là việc tính các con số tóm tắt, mà là cách nắm bắt cấu trúc, xu hướng và mức độ biến thiên của dữ liệu. Bạn sẽ biết cách diễn giải trung bình, trung vị và độ lệch chuẩn theo bản chất dữ liệu thay vì áp dụng máy móc, đồng thời hình thành trực giác chọn thống kê phù hợp trong phân tích Bayesian — nơi việc khám phá phân phối dữ liệu luôn là bước khởi đầu trước khi xây dựng mô hình.

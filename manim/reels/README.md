@@ -30,3 +30,7 @@ Tất cả 16 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×
 | `ch00_04b_clt_galton.py` | `GaltonCltIntuition` | `public/videos/reels/ch00-04b-clt-galton-simulation.mp4` | 181.0s | `contents/vi/chapter00/_posts/2025-01-02-00_02_03_normal_clt_intuition.md` |
 | `ch00_05a_beta_pseudocounts.py` | `BetaPseudocounts` | `public/videos/reels/ch00-05a-beta-pseudocounts.mp4` | 182.3s | `contents/vi/chapter00/_posts/2025-01-02-00_02_04_beta_gamma_bayesian.md` |
 | `ch00_05b_gamma_conjugate.py` | `GammaPositiveRate` | `public/videos/reels/ch00-05b-gamma-positive-rate.mp4` | 181.7s | `contents/vi/chapter00/_posts/2025-01-02-00_02_04_beta_gamma_bayesian.md` |
+| `ch00_06a_mean_median.py` | `MeanMedianOutlier` | `public/videos/reels/ch00-06a-mean-median-outlier.mp4` | 181.9s | `contents/vi/chapter00/_posts/2025-01-02-00_03_descriptive_statistics.md` |
+| `ch00_06b_anscombe.py` | `AnscombeQuartet` | `public/videos/reels/ch00-06b-anscombe-correlation.mp4` | 181.5s | `contents/vi/chapter00/_posts/2025-01-02-00_03_descriptive_statistics.md` |
+| `ch00_07a_numpy_vectorization.py` | `NumpyVectorization` | `public/videos/reels/ch00-07a-numpy-vectorization.mp4` | 187.7s | `contents/vi/chapter00/_posts/2025-01-02-00_04_python_basics.md` |
+| `ch00_07b_python_monte_carlo.py` | `PythonMonteCarlo` | `public/videos/reels/ch00-07b-python-monte-carlo.mp4` | 183.2s | `contents/vi/chapter00/_posts/2025-01-02-00_04_python_basics.md` |
