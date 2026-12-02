@@ -1,6 +1,6 @@
 # Manim Course Reels — Bayesian Statistics
 
-Tất cả 120 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
+Tất cả 128 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
 
 | File | Scene | Video | Thời lượng | Bài học (VI) |
 |---|---|---|---|---|
@@ -124,3 +124,11 @@ Tất cả 120 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080�
 | `ch08_03a_stacking_vs_selection.py` | `StackingVsSelection` | `public/videos/reels/ch08-03a-stacking-vs-selection.mp4` | 16.5s | `contents/vi/chapter08/_posts/2025-01-04-08_03_model_comparison.md` |
 | `ch08_04a_decision_asymmetric_loss.py` | `DecisionAsymmetricLoss` | `public/videos/reels/ch08-04a-decision-asymmetric-loss.mp4` | 15.8s | `contents/vi/chapter08/_posts/2025-01-05-08_04_decision_analysis.md` |
 | `ch08_05a_bayesian_ab_expected_loss.py` | `BayesianAbExpectedLoss` | `public/videos/reels/ch08-05a-bayesian-ab-expected-loss.mp4` | 15.9s | `contents/vi/chapter08/_posts/2026-09-16-08_05_modern_applications.md` |
+| `ch12_01a_lab1_two_boxes_bayes.py` | `Lab1TwoBoxesBayes` | `public/videos/reels/ch12-01a-lab1-two-boxes-bayes.mp4` | 13.8s | `contents/vi/chapter12/_posts/2026-03-14-12_01_lab_01.md` |
+| `ch12_02a_lab2_monty_hall_sim.py` | `Lab2MontyHallSim` | `public/videos/reels/ch12-02a-lab2-monty-hall-sim.mp4` | 14.5s | `contents/vi/chapter12/_posts/2026-03-14-12_02_lab_02.md` |
+| `ch12_03a_lab3_pdf_cdf_ppf.py` | `Lab3PdfCdfPpf` | `public/videos/reels/ch12-03a-lab3-pdf-cdf-ppf.mp4` | 14.9s | `contents/vi/chapter12/_posts/2026-03-14-12_03_lab_03.md` |
+| `ch12_04a_lab4_beta_binomial_workflow.py` | `Lab4BetaBinomialWorkflow` | `public/videos/reels/ch12-04a-lab4-beta-binomial-workflow.mp4` | 15.6s | `contents/vi/chapter12/_posts/2026-03-14-12_04_lab_04.md` |
+| `ch12_05a_lab5_normal_precision_loss.py` | `Lab5NormalPrecisionLoss` | `public/videos/reels/ch12-05a-lab5-normal-precision-loss.mp4` | 15.1s | `contents/vi/chapter12/_posts/2026-03-14-12_05_lab_05.md` |
+| `ch12_06a_lab6_mixture_prior_bimodal.py` | `Lab6MixturePriorBimodal` | `public/videos/reels/ch12-06a-lab6-mixture-prior-bimodal.mp4` | 15.8s | `contents/vi/chapter12/_posts/2026-03-14-12_06_lab_06.md` |
+| `ch12_07a_lab7_regression_band_vs_pred.py` | `Lab7RegressionBandVsPred` | `public/videos/reels/ch12-07a-lab7-regression-band-vs-pred.mp4` | 14.2s | `contents/vi/chapter12/_posts/2026-03-14-12_07_lab_07.md` |
+| `ch12_08a_review_lab1_4_roadmap.py` | `ReviewLab14Roadmap` | `public/videos/reels/ch12-08a-review-lab1-4-roadmap.mp4` | 15.4s | `contents/vi/chapter12/_posts/2026-03-25-12_08_on_tap_lab_01_04.md` |
