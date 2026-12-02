@@ -24,7 +24,6 @@ Sau bài này, bạn cần hiểu xấp xỉ lưới (grid approximation) như c
 >
 > **Câu hỏi tự kiểm tra.** Khi tăng số điểm lưới từ 5 lên 100 hoặc 1000, posterior xấp xỉ sẽ thay đổi như thế nào?
 
-
 ## Kiến thức cần nhớ: Rời rạc hóa tích phân, Tính bất biến của Bayes và Lời nguyền số chiều
 
 Xấp xỉ lưới nối trực tiếp lý thuyết giải tích với tư duy tính toán số qua ba trụ cột:
@@ -38,8 +37,6 @@ Xấp xỉ lưới nối trực tiếp lý thuyết giải tích với tư duy t
 ## Mở đầu: khi posterior không có công thức dạng đóng
 
 Ở Bài 2.5, các cặp liên hợp cho phép tính posterior rất gọn. Tuy nhiên, trong thực tế không phải lúc nào mô hình cũng có dạng giải tích thuận tiện như vậy: prior có thể là hỗn hợp của hai niềm tin cạnh tranh, likelihood có thể không liên hợp với prior, hoặc đôi khi ta đơn giản cần một cách tính trực quan để nhìn rõ từng bước cập nhật Bayes. Trong những tình huống đó, xấp xỉ lưới là phương pháp đơn giản nhất để bắt đầu.
-
-![Giới thiệu trực quan về grid approximation]({{ site.baseurl }}/img/chapter_img/chapter02/grid_approximation_intro.png)
 
 ## 1. Ý tưởng cốt lõi: thay miền liên tục bằng một tập điểm hữu hạn
 
@@ -101,8 +98,6 @@ $$
 
 ## 3. Thuật toán xấp xỉ lưới
 
-![Các bước của thuật toán grid approximation]({{ site.baseurl }}/img/chapter_img/chapter02/grid_algorithm_steps.png)
-
 Quy trình chuẩn gồm 5 bước:
 
 ### Bước 1. Tạo lưới tham số
@@ -152,15 +147,15 @@ Một lưới 5 điểm đủ để minh họa nguyên lý, nhưng để thu đ�
 
 ![Grid mịn với 100 điểm]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_grid_resolution_100.png)
 
-![So sánh grid 5 điểm với posterior chính xác]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_grid_vs_exact_5.png)
-
-![So sánh grid 20 điểm với posterior chính xác]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_grid_vs_exact_20.png)
-
-![So sánh grid 100 điểm với posterior chính xác]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_grid_vs_exact_100.png)
-
-![Ảnh hưởng của kích thước grid]({{ site.baseurl }}/img/chapter_img/chapter02/grid_size_comparison.png)
-
 Vì vậy, ta luôn gặp sự đánh đổi quen thuộc: lưới thô chạy nhanh nhưng sai số lớn, còn lưới mịn chính xác hơn nhưng tốn chi phí tính toán hơn.
+
+### Video ngắn: Xấp xỉ Lưới (5 → 15 → 50 điểm) & Lời nguyền Số chiều (1D → 10D)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch02-06a-grid-approx-resolution-curse.mp4"></video>
+</div>
+
+Video dài khoảng 23 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): nâng dần độ mịn lưới cho khớp khít mật độ hậu nghiệm chính xác, rồi chỉ rõ số điểm bùng nổ từ 100¹ lên 100¹⁰ — mở đường sang MCMC ở Chương 03.
 
 ## 5. Ví dụ thực tế: prior không liên hợp
 
@@ -246,8 +241,6 @@ Với bài toán một tham số, phương pháp lưới dễ cài đặt, chạ
 
 Ngay cả khi sử dụng MCMC về sau, xấp xỉ lưới vẫn là điểm đối chiếu tin cậy cho các mô hình một tham số để kiểm chứng xem thuật toán phức tạp hơn có hoạt động đúng hay không.
 
-![Khi nào nên dùng grid approximation]({{ site.baseurl }}/img/chapter_img/chapter02/when_to_use_grid.png)
-
 ## 9. Hạn chế lớn nhất: lời nguyền số chiều (Curse of dimensionality)
 
 Hạn chế nghiêm trọng của xấp xỉ lưới xuất hiện ngay khi số tham số tăng lên. Nếu mỗi chiều tham số dùng 100 điểm lưới, thì:
@@ -261,13 +254,9 @@ Tốc độ tăng theo cấp số mũ này gọi là **lời nguyền số chi�
 
 ![Số điểm grid tăng bùng nổ theo số chiều tham số]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_grid_dimensionality_growth.png)
 
-![Bảng tóm tắt vì sao grid approximation nhanh chóng mất khả thi ở nhiều chiều]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_grid_dimensionality_table.png)
-
 ## 10. Vị trí của xấp xỉ lưới trong bức tranh tổng thể
 
 Các phương pháp tính posterior nằm trên một trục phát triển tự nhiên: **prior liên hợp** cho lời giải giải tích chính xác và nhanh khi mô hình đủ đơn giản; **xấp xỉ lưới** cung cấp phương pháp số trực quan và linh hoạt cho các mô hình ít tham số; còn **MCMC** là công cụ tổng quát dành cho các mô hình phức tạp nhiều chiều. Xấp xỉ lưới đóng vai trò cây cầu giúp ta hiểu rõ lý do cần đến các phương pháp lấy mẫu ở các chương sau.
-
-![Từ grid đến MCMC]({{ site.baseurl }}/img/chapter_img/chapter02/grid_to_mcmc_bridge.png)
 
 ## 11. Những nhầm lẫn phổ biến
 
@@ -286,7 +275,6 @@ Ngược lại. Xấp xỉ lưới là công cụ rất hiệu quả để xây 
 ## Tóm tắt
 
 **Xấp xỉ lưới (grid approximation) ước lượng posterior bằng cách rời rạc hóa không gian tham số thành một lưới điểm hữu hạn.** Phương pháp này trực quan, dễ cài đặt, không yêu cầu prior liên hợp và đặc biệt phù hợp cho các mô hình ít tham số. Hạn chế cốt lõi của nó là không mở rộng được lên không gian nhiều chiều do lời nguyền số chiều. Nếu prior liên hợp giúp ta hiểu suy luận Bayes bằng giải tích, thì xấp xỉ lưới mở ra cánh cửa sang suy luận Bayes bằng tính toán số.
-
 
 ## Giải thích: Năm bước thực hiện xấp xỉ lưới không bao giờ sai
 

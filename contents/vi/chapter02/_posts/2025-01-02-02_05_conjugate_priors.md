@@ -24,7 +24,6 @@ Sau bài này, bạn cần hiểu prior liên hợp (conjugate prior) không ph�
 >
 > **Câu hỏi tự kiểm tra.** Điều gì làm cho một prior được gọi là “liên hợp” với một likelihood?
 
-
 ## Kiến thức cần nhớ: Họ mũ, Thống kê đủ và Bốn cặp liên hợp kinh điển
 
 Tính liên hợp không phải sự trùng hợp ngẫu nhiên mà xuất phát trực tiếp từ cấu trúc toán học của **họ phân phối mũ (Exponential Family)**:
@@ -46,8 +45,6 @@ $$
 Về mặt nguyên lý, biểu thức này rất rõ ràng. Tuy nhiên, khi tính toán thực tế, ta phải chuẩn hóa posterior — và tích phân chuẩn hóa thường rất khó giải bằng tay.
 
 Dù vậy, có một số trường hợp đặc biệt mà khi nhân prior với likelihood, posterior vẫn rơi vào **cùng một họ phân phối** với prior. Những trường hợp đó gọi là **prior liên hợp (conjugate prior)**.
-
-![Giới thiệu về các cặp liên hợp]({{ site.baseurl }}/img/chapter_img/chapter02/conjugate_pairs_intro.png)
 
 Nếu cảm thấy phần này có nhiều công thức, thay vì cố ghi nhớ máy móc, bạn nên đi theo bốn câu hỏi cơ bản:
 
@@ -152,8 +149,6 @@ Tính liên hợp cũng cho thấy sự nhất quán của cập nhật từng �
 - Sau đợt 2 (thêm 28 sinh viên qua môn trên 36 em), posterior mới là Beta$$(33,11)$$.
 
 Kết quả cuối cùng trùng khớp hoàn toàn với việc cập nhật một lần bằng toàn bộ dữ liệu 31/40.
-
-![Minh họa Beta-Binomial conjugacy]({{ site.baseurl }}/img/chapter_img/chapter02/beta_binomial_conjugacy_visual.png)
 
 ### 3.3. Các bối cảnh ứng dụng phổ biến
 
@@ -337,8 +332,6 @@ Trong cặp Gamma–Poisson, tổng số sự kiện quan sát được cộng v
 
 ![Prior Gamma và posterior sau khi thấy dữ liệu đếm]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_gamma_poisson_prior_posterior.png)
 
-![Tóm tắt công thức cập nhật Gamma-Poisson]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_gamma_poisson_formula_summary.png)
-
 ![Posterior predictive trong mô hình Gamma-Poisson]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_gamma_poisson_posterior_predictive.png)
 
 ![Cập nhật tuần tự trong Gamma-Poisson]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_gamma_poisson_sequential_updates.png)
@@ -460,8 +453,6 @@ Trung bình hậu nghiệm trong mô hình Normal–Normal là **trung bình có
 
 ![Prior Normal và posterior sau khi kết hợp với dữ liệu]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_normal_normal_prior_posterior.png)
 
-![Tóm tắt công thức cập nhật Normal-Normal]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_normal_normal_formula_summary.png)
-
 ![Ảnh hưởng của kích thước mẫu trong Normal-Normal]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_normal_normal_sample_size_effect.png)
 
 ![Trọng số tương đối của prior và dữ liệu trong Normal-Normal]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_normal_normal_prior_data_weights.png)
@@ -532,11 +523,17 @@ Kéo μ₀, τ₀, σ để thấy posterior là trung bình có trọng số gi
 <div data-demo="conjugate-explainer" data-lang="vi" data-tab="normalnormal"></div>
 </div>
 
+### Video ngắn: Phép màu 3 Cặp Liên hợp Kinh điển: Cập nhật Hậu nghiệm chỉ bằng Phép CỘNG!
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch02-05a-conjugate-trio-live.mp4"></video>
+</div>
+
+Video dài khoảng 23 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): biến đổi trực tiếp cả 3 cặp Beta–Binomial (cộng số đếm), Gamma–Poisson (cộng tổng sự cố & thời gian) và Normal–Normal (cộng độ chính xác τ = 1/σ²).
+
 ## 7. Cập nhật tuần tự trong mô hình liên hợp
 
 Một lợi ích thiết thực của tính liên hợp là khả năng cập nhật tuần tự rất gọn. Chẳng hạn, khi theo dõi tỷ lệ nhấp quảng cáo hằng ngày bằng Beta–Binomial, bạn chỉ cần lấy posterior ngày hôm qua làm prior cho hôm nay rồi cộng thêm số lượt thành công và thất bại mới. Tương tự với Gamma–Poisson, thông tin mới được hấp thụ ngay qua phép cộng tham số — rất phù hợp với các hệ thống giám sát vận hành và bảng điều khiển thời gian thực.
-
-![Cập nhật tuần tự với prior liên hợp]({{ site.baseurl }}/img/chapter_img/chapter02/sequential_updating_story.png)
 
 ## 8. Giới hạn của prior liên hợp
 
@@ -552,17 +549,11 @@ Biểu thức này vẫn hoàn toàn hợp lệ cho suy luận Bayes, nhưng kh�
 
 ![Prior liên hợp có thể biểu diễn kém khi prior lý tưởng bị chặn miền]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_conjugate_limit_truncated_prior.png)
 
-![Tổng quan các tình huống conjugacy không còn phù hợp]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_conjugate_limit_overview.png)
-
 ![Mixture prior là ví dụ điển hình khiến conjugate prior trở nên gượng ép]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_conjugate_limit_mixture_prior.png)
-
-![Cây quyết định nhanh để chọn ở lại với conjugacy hay chuyển sang MCMC]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_conjugate_limit_decision_tree.png)
 
 Khi bài toán không còn liên hợp, ta chuyển sang xấp xỉ lưới (grid approximation) cho mô hình rất nhỏ hoặc MCMC cho các mô hình tổng quát hơn.
 
 ## 9. Chọn cặp liên hợp theo bối cảnh dữ liệu
-
-![Bảng các cặp liên hợp phổ biến]({{ site.baseurl }}/img/chapter_img/chapter02/conjugate_pairs_table.png)
 
 Thay vì học thuộc bảng công thức, bạn nên gắn mỗi cặp với câu chuyện dữ liệu tương ứng: xác suất thành công trong $$n$$ phép thử cố định dẫn tới Beta–Binomial; số lần thử cho đến thành công đầu tiên dẫn tới Beta–Geometric; cường độ sự kiện đếm theo thời gian dẫn tới Gamma–Poisson; và trung bình của dữ liệu liên tục dẫn tới Normal–Normal.
 
@@ -583,7 +574,6 @@ Không đúng. Prior liên hợp vẫn là nền tảng xây dựng trực giác
 ## Tóm tắt
 
 **Prior liên hợp là prior đảm bảo posterior thuộc cùng một họ phân phối sau khi cập nhật.** Nhờ tính chất này, các bài toán cơ bản có thể giải tay gọn gàng, dễ diễn giải và cập nhật tuần tự nhanh chóng. Bốn cặp nền tảng cần nắm gồm Beta–Binomial, Beta–Geometric, Gamma–Poisson và Normal–Normal. Tuy nhiên, cần luôn ghi nhớ rằng sự tiện lợi về đại số không đồng nghĩa với mô hình tốt nhất: khi prior liên hợp không còn phản ánh đúng thực tế, ta nên chuyển sang các phương pháp tính toán linh hoạt hơn.
-
 
 ## Giải thích: Công thức cập nhật 3 cặp liên hợp cốt lõi và ví dụ Gamma–Poisson
 

@@ -1,6 +1,6 @@
 # Manim Course Reels — Bayesian Statistics
 
-Tất cả 84 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
+Tất cả 94 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
 
 | File | Scene | Video | Thời lượng | Bài học (VI) |
 |---|---|---|---|---|
@@ -88,3 +88,13 @@ Tất cả 84 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×
 | `ch01_03c_evidence_area_normalizer.py` | `EvidenceAreaNormalizer` | `public/videos/reels/ch01-03c-evidence-area-normalizer.mp4` | 17.0s | `contents/vi/chapter01/_posts/2025-01-02-01_03_bayes_theorem_posterior.md` |
 | `ch01_03d_prior_strength_tug_of_war.py` | `PriorStrengthTugOfWar` | `public/videos/reels/ch01-03d-prior-strength-tug-of-war.mp4` | 20.0s | `contents/vi/chapter01/_posts/2025-01-02-01_03_bayes_theorem_posterior.md` |
 | `ch01_05b_fraud_detection_base_rate.py` | `FraudDetectionBaseRate` | `public/videos/reels/ch01-05b-fraud-detection-base-rate.mp4` | 17.7s | `contents/vi/chapter01/_posts/2026-09-16-01_05_modern_applications.md` |
+| `ch02_01a_narrow_vs_wide_belief.py` | `NarrowVsWideBelief` | `public/videos/reels/ch02-01a-narrow-vs-wide-belief.mp4` | 19.3s | `contents/vi/chapter02/_posts/2025-01-02-02_01_probability_distributions.md` |
+| `ch02_02a_likelihood_vs_probability.py` | `LikelihoodVsProbability` | `public/videos/reels/ch02-02a-likelihood-vs-probability.mp4` | 22.6s | `contents/vi/chapter02/_posts/2025-01-02-02_02_likelihood.md` |
+| `ch02_02b_log_likelihood_stability.py` | `LogLikelihoodStability` | `public/videos/reels/ch02-02b-log-likelihood-stability.mp4` | 16.2s | `contents/vi/chapter02/_posts/2025-01-02-02_02_likelihood.md` |
+| `ch02_03a_prior_regularization_3of3.py` | `PriorRegularization3Of3` | `public/videos/reels/ch02-03a-prior-regularization-3of3.mp4` | 17.2s | `contents/vi/chapter02/_posts/2025-01-02-02_03_prior.md` |
+| `ch02_03b_prior_predictive_sim.py` | `PriorPredictiveSim` | `public/videos/reels/ch02-03b-prior-predictive-sim.mp4` | 16.3s | `contents/vi/chapter02/_posts/2025-01-02-02_03_prior.md` |
+| `ch02_04a_mean_median_mode_skew.py` | `MeanMedianModeSkew` | `public/videos/reels/ch02-04a-mean-median-mode-skew.mp4` | 20.4s | `contents/vi/chapter02/_posts/2025-01-02-02_04_posterior.md` |
+| `ch02_04b_posterior_predictive_spread.py` | `PosteriorPredictiveSpread` | `public/videos/reels/ch02-04b-posterior-predictive-spread.mp4` | 15.5s | `contents/vi/chapter02/_posts/2025-01-02-02_04_posterior.md` |
+| `ch02_05a_conjugate_trio_live.py` | `ConjugateTrioLive` | `public/videos/reels/ch02-05a-conjugate-trio-live.mp4` | 22.8s | `contents/vi/chapter02/_posts/2025-01-02-02_05_conjugate_priors.md` |
+| `ch02_06a_grid_approx_resolution_curse.py` | `GridApproxResolutionCurse` | `public/videos/reels/ch02-06a-grid-approx-resolution-curse.mp4` | 23.0s | `contents/vi/chapter02/_posts/2025-01-02-02_06_grid_approximation.md` |
+| `ch02_07a_five_star_shrinkage_thompson.py` | `FiveStarShrinkageThompson` | `public/videos/reels/ch02-07a-five-star-shrinkage-thompson.mp4` | 16.0s | `contents/vi/chapter02/_posts/2026-09-16-02_07_modern_applications.md` |

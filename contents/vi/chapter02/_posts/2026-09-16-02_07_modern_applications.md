@@ -20,7 +20,6 @@ Bài tổng kết Chương 2 này kết nối các khái niệm cốt lõi — p
 
 Sau bài học tùy chọn này, bạn sẽ nhìn nhận prior liên hợp (conjugate prior) và xấp xỉ lưới (grid approximation) như những lựa chọn thiết kế hệ thống thực tế chứ không chỉ là kỹ thuật làm bài tập. Bạn có thể quan sát một hệ thống đang vận hành — như quảng cáo, xếp hạng hay giám sát sự cố — và chỉ ra likelihood đang giả định điều gì, họ prior nào giữ chi phí cập nhật ở mức thấp, và khi nào phép tính giải tích phải nhường chỗ cho mô phỏng.
 
-
 ## Kiến thức cần nhớ: Cập nhật liên hợp trong hệ thống trực tuyến và Thử nghiệm thích nghi
 
 Ba trụ cột ứng dụng dưới đây giải thích vì sao kiến thức Chương 2 có sức sống bền bỉ trong kỹ thuật hiện đại:
@@ -61,6 +60,14 @@ $$
 
 đóng vai trò điểm xếp hạng có thể cập nhật liên tục chỉ bằng phép cộng số nguyên. Chẳng hạn, PinnerFormer của Pinterest (Pancha et al., 2022) là mô hình tuần tự biểu diễn hành vi người dùng, nhưng tầng phục vụ (serving layer) vẫn cần các ước lượng tỷ lệ ổn định cho từng mục; làm mượt liên hợp vì thế vẫn là lớp suy luận Bayes chi phí thấp đứng nền cho các bộ xếp hạng phức tạp hơn.
 
+#### Video ngắn: 5 Sao (1 lượt) vs 4.8 Sao (50 lượt): Co cụm Bayes lật ngược Thứ hạng!
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch02-07a-five-star-shrinkage-thompson.mp4"></video>
+</div>
+
+Video dài khoảng 16 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): dùng Prior Beta(8,2) so sánh trực tiếp hai đường hậu nghiệm: sản phẩm 1/1 bị kéo về 81.8% (rộng) trong khi sản phẩm 48/50 đạt 93.3% (hẹp, thắng áp đảo).
+
 ### 2. Thompson sampling: lấy mẫu từ posterior để ra quyết định
 
 Russo et al. (2018) hệ thống hóa một nguyên lý đang được triển khai hằng ngày trên nhiều nền tảng: nếu có thể lấy mẫu từ $$p(\theta\mid y)$$, bạn có thể chọn hành động tối ưu bằng cách hành động như thể giá trị vừa lấy mẫu là tham số thực. Với bài toán bandit Beta–Binomial, thao tác lấy mẫu này chỉ tốn một dòng mã. Cơ chế sinh dữ liệu diễn ra tuần tự: posterior hôm nay trở thành prior ngày mai, còn hoạt động thăm dò (exploration) không phải quy tắc cảm tính mà là hệ quả tự nhiên của độ rộng posterior còn lại. Các hệ thống contextual bandit hiện đại thay phân phối Beta bằng posterior của mô hình hồi quy, nhưng nguyên tắc quyết định — lấy mẫu rồi hành động — vẫn xuất phát từ chính cơ chế cập nhật ở Chương 2.
@@ -84,7 +91,6 @@ Quảng cáo, hệ xếp hạng, giám sát độ tin cậy hệ thống và th�
 ## Giới hạn và hướng mở rộng
 
 Empirical Bayes chỉ ước lượng điểm các siêu tham số nên thường đánh giá thấp độ bất định của chính prior. Cách tiếp cận Bayes phân cấp đầy đủ — được mở ra qua tư duy đa mức ở Chương 5 — đặt phân phối hậu nghiệm lên chính $$(\alpha,\beta)$$. Trong khi đó, xấp xỉ lưới nhanh chóng mất khả thi khi số chiều vượt quá vài tham số. Bước tiến trung thực tiếp theo không phải là mở rộng bảng công thức liên hợp mà là sử dụng bộ lấy mẫu — trọng tâm của Chương 4.
-
 
 ## Giải thích: Giải bài toán "5 sao nhưng chỉ có 1 lượt đánh giá" bằng co cụm Bayes
 

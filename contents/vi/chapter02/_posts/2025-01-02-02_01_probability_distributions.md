@@ -24,7 +24,6 @@ Sau bài này, bạn cần nắm được ba nội dung chính. Thứ nhất, đ
 >
 > **Câu hỏi tự kiểm tra.** Nếu chỉ báo cáo một con số $$75\%$$, bạn đã bỏ sót thông tin quan trọng nào?
 
-
 ## Kiến thức cần nhớ: PMF/PDF, Họ phân phối và Ba vai trò trong Suy diễn Bayes
 
 Để đọc và chọn phân phối thành thạo trong mô hình hóa Bayes, hãy gắn kết ba trụ cột sau:
@@ -40,8 +39,6 @@ Sau bài này, bạn cần nắm được ba nội dung chính. Thứ nhất, đ
 Giả sử bạn phụ trách theo dõi hiệu quả của một nút mua hàng mới trên website. Ở tuần 1, bạn ghi nhận 25 đơn hàng trên 100 lượt truy cập; ở tuần 2, bạn ghi nhận 250 đơn hàng trên 1000 lượt truy cập.
 
 Cả hai tuần đều cho tỷ lệ chuyển đổi là $$25\%$$. Nếu chỉ nhìn vào **ước lượng điểm**, ta sẽ xem hai tuần là như nhau. Tuy nhiên, trực giác cho thấy điều đó không chính xác: ở tuần 2, ta chắc chắn hơn nhiều rằng tỷ lệ thực sự nằm gần $$25\%$$; còn ở tuần 1, cỡ mẫu nhỏ nên các giá trị lân cận như $$18\%$$ hay $$32\%$$ vẫn hoàn toàn khả dĩ. Chính vì vậy, thống kê Bayes không dừng lại ở câu “ước lượng là $$0.25$$”, mà làm việc với một đối tượng giàu thông tin hơn: **phân phối xác suất**.
-
-![Bản đồ niềm tin của phân phối]({{ site.baseurl }}/img/chapter_img/chapter02/distribution_belief_map.png)
 
 ## 1. Phân phối xác suất là gì?
 
@@ -87,9 +84,13 @@ $$
 
 Tuy nhiên, ý nghĩa của chúng rất khác nhau. Beta$$(3,9)$$ trải khá rộng, tương ứng với phát biểu “tôi nghĩ trung tâm nằm quanh $$0.25$$, nhưng vẫn để ngỏ nhiều khả năng lân cận”; ngược lại, Beta$$(30,90)$$ tập trung hẹp hơn nhiều, thể hiện rằng “tôi khá chắc chắn giá trị thực không lệch xa $$0.25$$”. Một con số trung bình đơn lẻ không phản ánh được sự khác biệt này, còn phân phối xác suất thì thể hiện rất rõ.
 
-![Phân phối hẹp thể hiện mức chắc chắn cao]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_narrow_distribution.png)
+### Video ngắn: Cùng Trung bình 25% nhưng Mức độ Chắc chắn Khác hẳn!
 
-![Phân phối rộng thể hiện mức chưa chắc chắn cao hơn]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_wide_distribution.png)
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch02-01a-narrow-vs-wide-belief.mp4"></video>
+</div>
+
+Video dài khoảng 19 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): trượt cỡ mẫu n từ 20 → 400 giữ nguyên trung bình 25%: phân phối co hẹp dần từ khoảng mơ hồ [6%, 44%] xuống sắc nét [21%, 29%].
 
 ## 4. Ba vai trò của phân phối trong thống kê Bayes
 
@@ -251,7 +252,6 @@ Ngay cả khi dữ liệu rất lớn, phân phối vẫn cần thiết để di
 **Phân phối xác suất là ngôn ngữ cốt lõi của thống kê Bayes.** Nó cho phép ta biểu diễn đồng thời giá trị hợp lý nhất, mức độ chắc chắn và khả năng xảy ra của các kịch bản cực đoan. Trong Chương 2, bạn cần ghi nhớ ba vai trò: prior là phân phối của niềm tin ban đầu, likelihood mô tả mức độ phù hợp của dữ liệu với từng giả thuyết, còn posterior là phân phối niềm tin sau khi đã cập nhật bằng dữ liệu. Nắm vững vai trò của phân phối sẽ giúp các bài học tiếp theo về likelihood, prior và posterior trở nên dễ tiếp thu hơn nhiều.
 
 > **3 ý cần nhớ.** Phân phối luôn giàu thông tin hơn ước lượng điểm vì nó giữ lại toàn bộ độ bất định; hai phân phối có cùng trung tâm vẫn mang ý nghĩa rất khác nếu độ rộng khác nhau; và trong thống kê Bayes, prior, likelihood và posterior đều là những phân phối đảm nhận các vai trò riêng biệt trong suy luận.
-
 
 ## Giải thích: Đọc một phân phối qua 4 câu hỏi thay vì chỉ nhìn trung bình
 
