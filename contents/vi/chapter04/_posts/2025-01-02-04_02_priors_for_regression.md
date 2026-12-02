@@ -159,6 +159,14 @@ Trước khi cần đến máy tính mô phỏng hàng nghìn đường thẳng,
    - **Lựa chọn B (weakly informative $$\sigma_\beta = 0.5$$):** $$\operatorname{Var}(\mu) = 1 + 4(0.25) = 2 \implies \mathrm{SD}(\mu) = \sqrt{2} \approx 1.414$$. Khoảng 95% tiên nghiệm của $$\mu$$ tại $$x_z = 2$$ là $$[-2.77,\ +2.77]$$ độ lệch chuẩn — tức quanh $$37$$–$$93$$ kg, vừa đủ rộng để dữ liệu quyết định xu hướng, vừa loại trừ các kịch bản vô lý.
 4. **Bài học cốt lõi:** Một phân phối tiên nghiệm "phẳng" trên không gian tham số thường biến thành một phân phối cực kỳ **điên rồ** trên không gian dự đoán. Luôn kiểm tra bằng phép tính nhẩm phương sai hoặc mô phỏng prior predictive trước khi bấm chạy MCMC.
 
+### Video ngắn: Chọn Prior cho Hồi quy: Prior Quá rộng vs Chuẩn hóa Dữ liệu
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch04-02a-priors-ppc-lines.mp4"></video>
+</div>
+
+Video dài khoảng 19 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): mô phỏng 24 đường Prior Predictive cho thấy Prior phẳng Normal(0, 100) vẽ đường dốc đứng phi lý, còn chuẩn hóa Z-score + Prior yếu nằm gọn trong vùng dữ liệu.
+
 ## 8. Ví dụ trực quan: chi phí quảng cáo và doanh thu
 
 Giả sử $$x$$ là chi phí quảng cáo và $$y$$ là doanh thu. Nếu phân phối tiên nghiệm của hệ số dốc quá rộng, mô hình sẽ ngầm cho phép kịch bản tăng rất ít ngân sách nhưng doanh thu tăng đột biến phi thực tế, hoặc ngược lại, tăng nhẹ ngân sách nhưng doanh thu sụt giảm nghiêm trọng. Trước khi nhìn vào dữ liệu, kiến thức thực tế đã cho thấy những kịch bản đó không hợp lý, và phân phối tiên nghiệm cần phản ánh điều này.

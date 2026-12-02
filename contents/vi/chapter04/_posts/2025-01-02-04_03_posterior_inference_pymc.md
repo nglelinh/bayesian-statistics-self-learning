@@ -219,6 +219,14 @@ Giữ được sự tương ứng một-một giữa công thức trên giấy v
 
 Chuẩn hóa biến trước khi chạy hồi quy Bayes mang lại bốn lợi ích đồng thời: phân phối tiên nghiệm dễ chọn hơn, hệ số chặn dễ diễn giải hơn, bộ lấy mẫu hội tụ ổn định hơn và phân phối hậu nghiệm ít bị méo do sự chênh lệch đơn vị đo giữa các biến. Vì vậy, chuẩn hóa thường là bước tiền xử lý nên thực hiện trong thực hành.
 
+### Video ngắn: Vì sao PyMC cần Chuẩn hóa Dữ liệu? Thung lũng Dẹt vs Hình tròn Mượt
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch04-03a-pymc-standardize-geometry.mp4"></video>
+</div>
+
+Video dài khoảng 16 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): so sánh hình học hậu nghiệm bị kéo dẹt trước khi chuẩn hóa (làm bộ lấy mẫu zig-zag chậm) với hình tròn trực giao giúp NUTS chạy nhanh với ESS cao.
+
 ## 5. Sau khi lấy mẫu, cần đọc gì đầu tiên?
 
 Người mới thường xem ngay trung bình hậu nghiệm và khoảng tin cậy, nhưng thứ cần kiểm tra đầu tiên phải là các **chỉ số chẩn đoán (diagnostics)**: đồ thị vệt mẫu (trace plot) có trộn đều không, $$\hat{R}$$ có gần 1 không, số mẫu hiệu dụng (ESS) có đủ lớn không, và bộ lấy mẫu có phát sinh cảnh báo (như divergence) hay không. Nếu các chỉ số này chưa đạt, mọi diễn giải thống kê phía sau chỉ nên xem là tạm thời.

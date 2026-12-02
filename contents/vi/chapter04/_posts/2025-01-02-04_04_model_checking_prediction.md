@@ -153,6 +153,14 @@ Biểu đồ Q–Q cho phép đối chiếu phân phối phần dư với giả 
 
 Khi phần dư xuất hiện mẫu hình có hệ thống, mô hình nhiều khả năng đang bỏ sót yếu tố phi tuyến, hiệu ứng tương tác (interaction), phương sai thay đổi hoặc một biến giải thích quan trọng.
 
+### Video ngắn: Chẩn đoán Phần dư & PPC: Phát hiện Phi tuyến (Chữ U) và Hình Phễu
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch04-04a-residual-ppc-diagnostics.mp4"></video>
+</div>
+
+Video dài khoảng 18 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): dù đường thẳng khớp R² = 0.85, đồ thị phần dư vẫn vạch trần rõ xu hướng cong chữ U (thiếu bậc x²) và hình phễu loe rộng (nhiễu thay đổi theo X).
+
 ## 6. Dự đoán Bayes khác gì dự đoán điểm?
 
 Thay vì chỉ trả về một giá trị trung bình duy nhất như hồi quy cổ điển, dự đoán Bayes giữ lại đầy đủ cả bất định của tham số lẫn độ nhiễu của quan sát mới. Nhờ đó, ta không chỉ nêu con số dự đoán (chẳng hạn 72) mà còn chỉ rõ khoảng giá trị hợp lý và mức độ tin cậy đi kèm — thông tin thiết thực hơn nhiều cho việc ra quyết định.

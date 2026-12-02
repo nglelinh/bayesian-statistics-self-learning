@@ -255,6 +255,14 @@ Bảng sau tóm tắt một vòng thử nghiệm định hướng trên tập d�
 
 Kết quả cho thấy hiệu ứng của từng can thiệp không mang tính đơn điệu kiểu "càng phức tạp càng tốt". Một can thiệp tốt phải giải quyết đúng triệu chứng mục tiêu mà không tạo ra biến dạng mới ở tầng kiểm tra khác; vì vậy đánh giá hậu kiểm luôn là bước bắt buộc.
 
+### Video ngắn: Case Study Giá Kim cương: Log–Log & Partial Pooling theo Cấp cắt
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch04-06a-diamonds-log-partial-pooling.mp4"></video>
+</div>
+
+Video dài khoảng 17 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): biến đổi log(Price) theo log(Carat) giúp đường cong mũ thành đường thẳng sắc nét, kết hợp Partial Pooling co cụm nhẹ các nhóm ít mẫu.
+
 ## 8. Kết luận phương pháp luận
 
 Tập dữ liệu `diamonds` cho thấy một bài học quan trọng của mô hình hóa Bayes: chỉ số đẹp ở cấp toàn cục có thể che giấu sai lệch nghiêm trọng ở cấp có điều kiện. Thiếu kiểm tra mô hình theo nhiều tầng, ta rất dễ nhầm lẫn giữa "mô hình bắt được tín hiệu" và "mô hình đủ tin cậy để ra quyết định". Chu trình đúng luôn là: khớp mô hình, kiểm tra đa tầng, giải thích sai lệch theo cơ chế, điều chỉnh có mục tiêu rồi kiểm định lại.

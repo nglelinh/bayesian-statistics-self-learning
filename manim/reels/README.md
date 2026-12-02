@@ -1,6 +1,6 @@
 # Manim Course Reels — Bayesian Statistics
 
-Tất cả 94 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
+Tất cả 102 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
 
 | File | Scene | Video | Thời lượng | Bài học (VI) |
 |---|---|---|---|---|
@@ -98,3 +98,11 @@ Tất cả 94 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×
 | `ch02_05a_conjugate_trio_live.py` | `ConjugateTrioLive` | `public/videos/reels/ch02-05a-conjugate-trio-live.mp4` | 22.8s | `contents/vi/chapter02/_posts/2025-01-02-02_05_conjugate_priors.md` |
 | `ch02_06a_grid_approx_resolution_curse.py` | `GridApproxResolutionCurse` | `public/videos/reels/ch02-06a-grid-approx-resolution-curse.mp4` | 23.0s | `contents/vi/chapter02/_posts/2025-01-02-02_06_grid_approximation.md` |
 | `ch02_07a_five_star_shrinkage_thompson.py` | `FiveStarShrinkageThompson` | `public/videos/reels/ch02-07a-five-star-shrinkage-thompson.mp4` | 16.0s | `contents/vi/chapter02/_posts/2026-09-16-02_07_modern_applications.md` |
+| `ch04_01a_regression_posterior_lines.py` | `RegressionPosteriorLines` | `public/videos/reels/ch04-01a-regression-posterior-lines.mp4` | 21.8s | `contents/vi/chapter04/_posts/2025-01-02-04_01_linear_regression_generative.md` |
+| `ch04_02a_priors_ppc_lines.py` | `PriorsPpcLines` | `public/videos/reels/ch04-02a-priors-ppc-lines.mp4` | 18.7s | `contents/vi/chapter04/_posts/2025-01-02-04_02_priors_for_regression.md` |
+| `ch04_02b_mcmc_acceptance_walk.py` | `McmcAcceptanceWalk` | `public/videos/reels/ch04-02b-mcmc-acceptance-walk.mp4` | 22.6s | `contents/vi/chapter04/_posts/2025-01-02-04_02b_mcmc_theory.md` |
+| `ch04_03a_pymc_standardize_geometry.py` | `PymcStandardizeGeometry` | `public/videos/reels/ch04-03a-pymc-standardize-geometry.mp4` | 15.8s | `contents/vi/chapter04/_posts/2025-01-02-04_03_posterior_inference_pymc.md` |
+| `ch04_04a_residual_ppc_diagnostics.py` | `ResidualPpcDiagnostics` | `public/videos/reels/ch04-04a-residual-ppc-diagnostics.mp4` | 18.5s | `contents/vi/chapter04/_posts/2025-01-02-04_04_model_checking_prediction.md` |
+| `ch04_05a_tips_additive_vs_log.py` | `TipsAdditiveVsLog` | `public/videos/reels/ch04-05a-tips-additive-vs-log.mp4` | 16.8s | `contents/vi/chapter04/_posts/2025-01-02-04_05_case_study_model_checking_prediction.md` |
+| `ch04_06a_diamonds_log_partial_pooling.py` | `DiamondsLogPartialPooling` | `public/videos/reels/ch04-06a-diamonds-log-partial-pooling.mp4` | 16.9s | `contents/vi/chapter04/_posts/2025-01-02-04_06_case_study_complex_dataset.md` |
+| `ch04_07a_hmc_leapfrog_typical_set.py` | `HmcLeapfrogTypicalSet` | `public/videos/reels/ch04-07a-hmc-leapfrog-typical-set.mp4` | 19.3s | `contents/vi/chapter04/_posts/2026-09-16-04_07_modern_applications.md` |

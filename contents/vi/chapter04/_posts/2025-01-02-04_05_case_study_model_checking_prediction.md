@@ -155,6 +155,14 @@ Ta kiểm tra ba biểu đồ cơ bản: phần dư theo giá trị ước lư�
 
 ![Hình 7 - Residuals vs fitted để nhận diện pattern hệ thống]({{ site.baseurl }}/img/chapter_img/chapter04/chapter04_bad_heteroskedasticity_residuals.png)
 
+### Video ngắn: Case Study Tiền Tip: Vì sao Nhiễu Cộng sụp đổ ở Hai đầu Hóa đơn?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch04-05a-tips-additive-vs-log.mp4"></video>
+</div>
+
+Video dài khoảng 17 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): mô hình Normal cộng dự báo tiền tip âm ở hóa đơn $5, trong khi chuyển sang log(tip) giữ tiền tip luôn dương và mở rộng dải dự báo theo tỷ lệ hóa đơn.
+
 ## 6. Bước 5 – Dự đoán cho trường hợp cụ thể
 
 Giả sử cần dự đoán tiền boa cho một bàn ăn mới có `total_bill = 40`. Cần tách bạch và báo cáo rõ hai loại khoảng bất định:

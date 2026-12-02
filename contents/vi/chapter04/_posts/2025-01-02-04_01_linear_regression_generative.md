@@ -125,6 +125,14 @@ Thêm từng điểm dữ liệu để quan sát bó đường thẳng khả dĩ
 </div>
 <script src="{{ '/public/js/explainers/bayes-explainer.js' | relative_url }}"></script>
 
+### Video ngắn: Hồi quy Bayes: Cả Bó Đường thẳng & Hai tầng Bất định
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch04-01a-regression-posterior-lines.mp4"></video>
+</div>
+
+Video dài khoảng 22 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): so sánh đường OLS đơn lẻ với bó 25 đường thẳng hậu nghiệm, đồng thời tách rõ bất định của đường trung bình và khoảng dự đoán cá nhân tại 175 cm.
+
 ## 5. Vì sao góc nhìn sinh dữ liệu lại quan trọng?
 
 Khi xem hồi quy là một mô hình sinh dữ liệu, ta sẽ chủ động đặt ra những câu hỏi sát thực tế hơn: dữ liệu được tạo ra theo cơ chế nào, giả định phân phối Chuẩn cho phần dư (residual) có phù hợp không, độ nhiễu có đồng nhất trên toàn miền giá trị của $$x$$ không, và dữ liệu mô phỏng từ mô hình có giống dữ liệu quan sát hay không. Đây chính là ranh giới giữa việc "chạy hồi quy xong là dừng" và việc "xây dựng mô hình rồi kiểm tra lại".

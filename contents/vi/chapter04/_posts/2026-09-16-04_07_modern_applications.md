@@ -77,6 +77,14 @@ Vì sao HMC có thể đi một quãng đường dài mà xác suất chấp nh�
 
 Ngay cả với bước $$\epsilon = 0.5$$ rất thô, tích phân leapfrog vẫn giữ năng lượng gần như bất biến — đó chính là bí mật toán học đằng sau hiệu năng vượt trội của NUTS trong Stan, PyMC và BlackJAX.
 
+### Video ngắn: HMC & NUTS: Lướt trên Tập Điển hình nhờ Động lượng
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch04-07a-hmc-leapfrog-typical-set.mp4"></video>
+</div>
+
+Video dài khoảng 19 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): đối chiếu bước đi dò dẫm của Random Walk với quỹ đạo Leapfrog có động lượng trong HMC/NUTS lướt mượt dọc vành đai Tập Điển hình.
+
 ## Diễn giải và nhận định
 
 Một khoảng hậu nghiệm từ NUTS chỉ đáng tin khi các chuỗi đã trộn đều và bản thân mô hình không sai lệch thô bạo. Chỉ số $$\hat R$$ gần 1 không chứng minh được mối quan hệ là nhân quả. Pathfinder có thể dừng ở một cực đại cục bộ (mode phụ) khiến NUTS khởi động lệch vùng, còn tốc độ của BlackJAX không làm một phân phối tiên nghiệm bất hợp lý trở nên vô hại. Hãy xem bộ lấy mẫu như một kính lúp: nó phóng đại trung thực đúng mô hình bạn đã khai báo, bao gồm cả những giả định chưa chuẩn xác về phần dư.
