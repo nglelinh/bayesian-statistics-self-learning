@@ -72,6 +72,14 @@ $$
 
 Hình minh họa cho thấy vai trò của từng tham số trong hàm mũ. Ở hình bên trái, hàm cơ bản $$\lambda=e^\eta$$ luôn dương và đi qua điểm $$\lambda=1$$ khi $$\eta=0$$, thể hiện mức tốc độ nền. Ở hình giữa, thay đổi **hệ số chặn (intercept)** $$\alpha$$ làm dịch chuyển toàn bộ đường cong lên hoặc xuống, qua đó thay đổi mức nền của tốc độ. Ở hình bên phải, thay đổi **độ dốc (slope)** $$\beta$$ làm tốc độ tăng nhanh hơn hoặc chậm hơn theo $$x$$, phản ánh mức độ liên hệ giữa biến dự báo và cường độ xảy ra sự kiện.
 
+### Video ngắn: Hồi quy Poisson: Hàm Mũ e^(α+βx) & Cảnh báo Quá phân tán
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch06-02a-poisson-exp-link-overdispersion.mp4"></video>
+</div>
+
+Video dài khoảng 17 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): minh họa hàm liên kết log giữ tốc độ λ > 0 và phát hiện dữ liệu thực bị quá phân tán văng rộng hơn Poisson để chuyển sang Negative Binomial.
+
 ## 3. Hồi quy Poisson Bayes trong PyMC
 
 ```python

@@ -273,6 +273,14 @@ plt.tight_layout()
 plt.show()
 ```
 
+### Video ngắn: Đánh giá GLM: Hiệu chỉnh Xác suất (Calibration) & Ngưỡng Quyết định
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch06-03a-roc-vs-calibration-threshold.mp4"></video>
+</div>
+
+Video dài khoảng 17 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): phân biệt đường cong tự tin thái quá (AUC cao nhưng lệch xác suất) với đường hiệu chỉnh chuẩn và cách chọn ngưỡng tối ưu theo chi phí sai lầm.
+
 ## 2. Đánh giá hồi quy Poisson
 
 ### 2.1. Độ lệch mô hình (Deviance)

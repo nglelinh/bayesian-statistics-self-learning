@@ -65,6 +65,14 @@ Nhìn trực quan trên đồ thị giúp nhận diện ngay sự khác biệt g
 - **Mô hình cộng (additive):** các đường hồi quy giữa các nhóm song song với nhau. Mức nền (hệ số chặn) có thể khác nhau giữa các nhóm, nhưng độ dốc của $$x_1$$ là như nhau.
 - **Mô hình có tương tác:** các đường hồi quy có độ dốc khác nhau rõ rệt. Cùng tăng thêm một đơn vị $$x_1$$, mức thay đổi của $$y$$ mạnh hay yếu còn tùy thuộc vào mức của $$x_2$$.
 
+### Video ngắn: Hiệu ứng Tương tác: Từ Hai đường Song song đến Tách dốc
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch05-04a-interaction-slopes-cross.mp4"></video>
+</div>
+
+Video dài khoảng 16 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): kéo hệ số tương tác β₃ từ 0.0 → +1.3 để thấy tác động của nước tưới thay đổi hoàn toàn giữa bóng râm và đủ nắng.
+
 ## 4. Ba ví dụ thực tế về hiệu ứng tương tác
 
 - **Thời gian học và trình độ đầu vào:** học sinh đã có kiến thức nền tốt có thể tăng điểm rõ rệt khi học thêm 1 giờ mỗi tuần, trong khi học sinh mất gốc có thể cần lấp lỗ hổng cơ bản trước khi giờ học thêm phát huy tác dụng tương đương.

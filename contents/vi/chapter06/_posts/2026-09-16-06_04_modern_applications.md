@@ -67,6 +67,14 @@ Google Meridian (2024) là một khung mô hình hóa hỗn hợp tiếp thị (
 
 Bài 6.3 đã lưu ý rằng ma trận nhầm lẫn không trung tính về chi phí. Trong tín dụng, bỏ sót một khoản vay vỡ nợ thường tốn kém hơn từ chối nhầm một khách hàng tốt. Trong dịch tễ học, bỏ sót một ổ dịch nghiêm trọng hơn cảnh báo thừa. Vì vậy, phân phối hậu nghiệm của $$\theta(x)$$ cần được kiểm tra bằng biểu đồ độ tin cậy (reliability diagram), thay vì chỉ dựa vào accuracy. Một mô hình GLM có độ phân tách vừa phải nhưng hiệu chỉnh tốt vẫn có thể dẫn đến quyết định hợp lý hơn.
 
+### Video ngắn: Mô hình Hai phần (Logistic + Poisson): Dự báo Doanh thu Kỳ vọng
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch06-04a-two-part-hurdle-glm.mp4"></video>
+</div>
+
+Video dài khoảng 15 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): kết hợp xác suất mua hàng p = 25% (Logistic) với số đơn kỳ vọng λ = 3.2 (Poisson) thành doanh thu kỳ vọng 160k/khách trong bài toán TMĐT.
+
 ## Diễn giải và nhận định
 
 Hệ số trong hồi quy logistic biểu thị mức thay đổi trên thang log-odds, không phải mức thay đổi cố định trên thang xác suất. Hệ số trong hồi quy Poisson biểu thị mức thay đổi trên thang log-cường độ. Khoảng hậu nghiệm của ROI truyền thông đã gộp chung độ bất định của hiệu ứng adstock, các biến nhiễu và quá trình lấy mẫu. Tuy nhiên, không một khoảng hậu nghiệm nào tự động trở thành quyết định cho đến khi hàm mất mát được xác định rõ.

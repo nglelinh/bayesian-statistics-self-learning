@@ -222,6 +222,14 @@ Thêm từng điểm dữ liệu để quan sát hậu nghiệm được tính c
 </div>
 <script src="{{ '/public/js/explainers/bayes-explainer.js' | relative_url }}"></script>
 
+### Video ngắn: Hồi quy Logistic: Ép Đường thẳng vào Sigmoid (0, 1) & Tỷ số Odds
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch06-01a-logistic-sigmoid-odds.mp4"></video>
+</div>
+
+Video dài khoảng 22 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): đối chiếu đường thẳng OLS vượt biên [0, 1] với đường cong Sigmoid và trượt số giờ học từ 2h → 8h để theo dõi Log-Odds, Odds và xác suất qua môn.
+
 ## 4. Diễn giải hệ số: Tỷ số Odds (Odds Ratios)
 
 ### 4.1. Odds và xác suất

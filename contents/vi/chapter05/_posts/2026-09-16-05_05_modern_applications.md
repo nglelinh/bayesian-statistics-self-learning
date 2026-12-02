@@ -72,6 +72,14 @@ Hãy kiểm chứng bằng hai dòng đại số lý do Cinelli et al. (2022) c�
    Nếu hồi quy đơn $$Y \sim X$$ (không thêm $$M$$), hệ số ước lượng hội tụ về đúng **+7 đơn vị doanh thu** (gồm 1 đơn vị trực tiếp và 6 đơn vị gián tiếp qua lượt nhấp).
 3. **Sai lầm khi thêm cột `lượt nhấp` $$M$$ làm biến kiểm soát:** Chạy hồi quy $$Y \sim X + M$$ sẽ giữ cố định $$M$$, khiến hệ số của $$X$$ tụt từ **+7** xuống chỉ còn **+1**! Nếu thử nghiệm chạy trên 1 triệu người dùng, khoảng tin cậy hậu nghiệm 95% có thể hẹp tới $$[0.99,\ 1.01]$$ — cực kỳ chính xác về mặt số học, nhưng **đánh mất 85.7% giá trị thật của tính năng** chỉ vì đưa nhầm một biến trung gian vào mô hình.
 
+### Video ngắn: Good Control vs Bad Control trong A/B Test Hiện đại
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch05-05a-good-vs-bad-controls.mp4"></video>
+</div>
+
+Video dài khoảng 14 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): giải thích vì sao đưa biến trung gian sau can thiệp (lượt click) vào mô hình A/B test sẽ triệt tiêu sai tác động thật (+12% → 0%) của tính năng mới.
+
 ## Diễn giải và nhận định
 
 Một khoảng hậu nghiệm hẹp cho $$\beta_{\text{xử lý}}$$ sau khi đưa vào hàng chục biến kiểm soát không phải là bằng chứng nhân quả, vì rất có thể biến trung gian đã chặn mất một phần hiệu ứng hoặc collider đã tạo ra thiên lệch. Ngược lại, một khoảng rộng hơn thu được từ tập điều chỉnh tối thiểu hợp lệ lại có thể là ước lượng trung thực hơn. Trình tự đúng của Chương 5 luôn là: xác định cấu trúc DAG trước, đánh giá độ hẹp của khoảng ước lượng sau.

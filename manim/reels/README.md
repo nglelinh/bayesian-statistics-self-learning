@@ -1,6 +1,6 @@
 # Manim Course Reels — Bayesian Statistics
 
-Tất cả 102 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
+Tất cả 111 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
 
 | File | Scene | Video | Thời lượng | Bài học (VI) |
 |---|---|---|---|---|
@@ -106,3 +106,12 @@ Tất cả 102 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080�
 | `ch04_05a_tips_additive_vs_log.py` | `TipsAdditiveVsLog` | `public/videos/reels/ch04-05a-tips-additive-vs-log.mp4` | 16.8s | `contents/vi/chapter04/_posts/2025-01-02-04_05_case_study_model_checking_prediction.md` |
 | `ch04_06a_diamonds_log_partial_pooling.py` | `DiamondsLogPartialPooling` | `public/videos/reels/ch04-06a-diamonds-log-partial-pooling.mp4` | 16.9s | `contents/vi/chapter04/_posts/2025-01-02-04_06_case_study_complex_dataset.md` |
 | `ch04_07a_hmc_leapfrog_typical_set.py` | `HmcLeapfrogTypicalSet` | `public/videos/reels/ch04-07a-hmc-leapfrog-typical-set.mp4` | 19.3s | `contents/vi/chapter04/_posts/2026-09-16-04_07_modern_applications.md` |
+| `ch05_01a_omitted_variable_bias.py` | `OmittedVariableBias` | `public/videos/reels/ch05-01a-omitted-variable-bias.mp4` | 17.0s | `contents/vi/chapter05/_posts/2025-01-02-05_01_multiple_predictors.md` |
+| `ch05_02a_dag_fork_chain_collider.py` | `DagForkChainCollider` | `public/videos/reels/ch05-02a-dag-fork-chain-collider.mp4` | 23.8s | `contents/vi/chapter05/_posts/2025-01-02-05_02_confounding_dags.md` |
+| `ch05_03a_multicollinearity_ridge.py` | `MulticollinearityRidge` | `public/videos/reels/ch05-03a-multicollinearity-ridge.mp4` | 16.5s | `contents/vi/chapter05/_posts/2025-01-02-05_03_multicollinearity.md` |
+| `ch05_04a_interaction_slopes_cross.py` | `InteractionSlopesCross` | `public/videos/reels/ch05-04a-interaction-slopes-cross.mp4` | 16.3s | `contents/vi/chapter05/_posts/2025-01-02-05_04_interaction_effects.md` |
+| `ch05_05a_good_vs_bad_controls.py` | `GoodVsBadControls` | `public/videos/reels/ch05-05a-good-vs-bad-controls.mp4` | 13.9s | `contents/vi/chapter05/_posts/2026-09-16-05_05_modern_applications.md` |
+| `ch06_01a_logistic_sigmoid_odds.py` | `LogisticSigmoidOdds` | `public/videos/reels/ch06-01a-logistic-sigmoid-odds.mp4` | 21.8s | `contents/vi/chapter06/_posts/2025-01-02-06_01_logistic_regression.md` |
+| `ch06_02a_poisson_exp_link_overdispersion.py` | `PoissonExpLinkOverdispersion` | `public/videos/reels/ch06-02a-poisson-exp-link-overdispersion.mp4` | 16.7s | `contents/vi/chapter06/_posts/2025-01-02-06_02_poisson_regression.md` |
+| `ch06_03a_roc_vs_calibration_threshold.py` | `RocVsCalibrationThreshold` | `public/videos/reels/ch06-03a-roc-vs-calibration-threshold.mp4` | 16.7s | `contents/vi/chapter06/_posts/2025-01-02-06_03_model_evaluation_glm.md` |
+| `ch06_04a_two_part_hurdle_glm.py` | `TwoPartHurdleGlm` | `public/videos/reels/ch06-04a-two-part-hurdle-glm.mp4` | 15.0s | `contents/vi/chapter06/_posts/2026-09-16-06_04_modern_applications.md` |

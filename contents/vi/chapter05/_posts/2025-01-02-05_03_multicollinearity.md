@@ -70,6 +70,14 @@ Cả hai kết quả đều hợp lý vì mỗi biến đang đại diện cho t
 
 Mô hình không hề dự đoán kém đi; nó chỉ phản ánh trung thực rằng dữ liệu hiện có chưa đủ để tách bạch rõ giá trị riêng của số phòng ngủ sau khi đã cố định diện tích.
 
+### Video ngắn: Đa cộng tuyến: Dải Chéo Hậu nghiệm & Tổng β₁ + β₂ Siêu ổn định
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch05-03a-multicollinearity-ridge.mp4"></video>
+</div>
+
+Video dài khoảng 16 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): kéo tương quan ρ giữa hai biến dự báo từ 0.0 → 0.96: hình elip hậu nghiệm co dẹt thành dải chéo dài dọc đường β₁ + β₂ = 3.0.
+
 ## 3. Dấu hiệu nhận biết đa cộng tuyến
 
 Trong thực hành, bạn có thể nhận diện đa cộng tuyến qua bốn dấu hiệu: các biến dự báo có tương quan rất cao trên ma trận tương quan hoặc biểu đồ phân tán; hệ số của một biến thay đổi mạnh khi thêm một biến liên quan khác; khoảng tin cậy của từng hệ số rất rộng dù mô hình tổng thể khớp tốt; hoặc dấu của hệ số trái ngược với trực giác chuyên môn. Ví dụ, nếu một doanh nghiệp luôn tăng giảm đồng thời ngân sách quảng cáo Facebook và Instagram, mô hình tổng thể vẫn dự đoán tốt doanh thu từ tổng chi tiêu quảng cáo nhưng khó tách riêng hiệu quả của từng kênh.

@@ -132,6 +132,14 @@ Vì sao hệ số của một biến lại thay đổi mạnh khi ta thêm một
 
 **Kiểm tra nhanh:** Nếu $$x_1$$ và $$x_2$$ không tương quan ($$\gamma = 0$$), thì $$\beta_1^{\text{đơn}} = 2.0 + 3.0(0) = 2.0$$ — hệ số không hề đổi. Chính sự tương quan giữa các biến dự báo mới là nguồn gốc làm dịch chuyển hệ số.
 
+### Video ngắn: Hồi quy Đa biến: Tại sao Hệ số Đổi dấu khi Thêm biến thứ 2?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch05-01a-omitted-variable-bias.mp4"></video>
+</div>
+
+Video dài khoảng 17 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): minh họa giá nhà theo số phòng ngủ: đường hồi quy đơn dốc lên giả tạo do bỏ sót diện tích, còn khi giữ diện tích cố định thì độ dốc đảo chiều đúng bản chất.
+
 ## 5. Ví dụ thực tế: dự đoán giá nhà
 
 Giả sử ta mô hình hóa giá nhà theo diện tích, số phòng ngủ và khoảng cách tới trung tâm:

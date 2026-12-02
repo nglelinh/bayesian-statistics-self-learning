@@ -97,6 +97,14 @@ Mô phỏng cấu trúc fork $$Z \rightarrow X, Z \rightarrow Y$$: so sánh ư�
 </div>
 <script src="{{ '/public/js/explainers/bayes-explainer.js' | relative_url }}"></script>
 
+### Video ngắn: Ba Cấu trúc Vàng của DAG: Fork · Chain · Collider
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch05-02a-dag-fork-chain-collider.mp4"></video>
+</div>
+
+Video dài khoảng 24 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): trực quan hóa quy tắc kiểm soát Z cho Chạc (Fork), tránh chặn biến trung gian ở Chuỗi (Chain) và cấm mở Collider để không tạo tương quan giả.
+
 ## 5. Quy tắc thực hành: khi nào nên điều chỉnh một biến?
 
 Nguyên tắc rút gọn cần ghi nhớ là: **nên điều chỉnh cho biến gây nhiễu (confounder)**, **không điều chỉnh cho biến trung gian (mediator)** nếu mục tiêu là tổng hiệu ứng, và **không điều chỉnh cho collider**. Tuy ngắn gọn, quy tắc này chỉ áp dụng chính xác khi ta đã phác thảo rõ cấu trúc nhân quả bằng DAG.
