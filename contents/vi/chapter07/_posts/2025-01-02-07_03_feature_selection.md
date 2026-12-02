@@ -181,6 +181,14 @@ Với 50 hệ số nhưng chỉ 5 hệ số thật sự lớn, hãy so sánh tru
 </div>
 <script src="{{ '/public/js/explainers/bayes-explainer.js' | relative_url }}"></script>
 
+### Video ngắn: Chọn Biến bằng Horseshoe Prior & PIP: Ép Nhiễu về 0 — Giữ Tín hiệu Mạnh
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch07-03a-horseshoe-vs-ridge-pip.mp4"></video>
+</div>
+
+Video dài khoảng 19 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): so sánh trực tiếp MLE thô, Ridge (co đều làm tụt cả tín hiệu thật) và Horseshoe Prior ép sạch 4 biến nhiễu về 0.
+
 ## 3. Xác suất hậu nghiệm chọn biến (Posterior Inclusion Probabilities)
 
 Ưu điểm quan trọng của cách tiếp cận Bayes là không chỉ trả về một danh sách biến được chọn, mà còn định lượng được độ bất định của chính việc lựa chọn đó. **Xác suất hậu nghiệm chọn biến (Posterior Inclusion Probability — PIP)** đo xác suất hậu nghiệm để độ lớn của một hệ số vượt qua một ngưỡng thực dụng khác 0, cho phép ta đánh giá mức độ chắc chắn về tầm quan trọng của từng biến thay vì chỉ đưa ra quyết định nhị phân chọn hoặc bỏ.

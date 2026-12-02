@@ -92,6 +92,14 @@ Với PSIS-LOO, chỉ số Pareto $$k$$ cho biết các trọng số lấy mẫu
 
 Pareto $$k$$ không phải chi tiết phụ: nếu bước chẩn đoán này không đạt, bảng xếp hạng LOO dù trông gọn gàng vẫn không đủ cơ sở vững chắc để ra quyết định.
 
+### Video ngắn: WAIC & PSIS-LOO: So sánh ΔELPD và Chẩn đoán Điểm ảnh hưởng Pareto k
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch08-02a-waic-loo-pareto-k.mp4"></video>
+</div>
+
+Video dài khoảng 13 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): đối chiếu ΔELPD với sai số chuẩn SE để quyết định chọn mô hình, đồng thời soi điểm ngoại lai vượt ngưỡng k > 0.7.
+
 ## 6. Ví dụ phương pháp luận: Khi nào đủ bằng chứng để chọn mô hình
 
 Giả sử mô hình đứng đầu có $$\text{elpd}$$ cao hơn mô hình thứ hai 6 điểm, với sai số chuẩn của chênh lệch khoảng 2. Khi đó ta có khoảng cách đủ thuyết phục để chọn mô hình đứng đầu cho mục tiêu dự báo. Ngược lại, nếu chênh lệch chỉ là 1.5 trong khi sai số chuẩn là 2.2, kết luận hợp lý nên là "chưa đủ bằng chứng phân biệt rõ", và nên cân nhắc kết hợp dự báo hoặc giữ nhiều mô hình cho các mục tiêu khác nhau.

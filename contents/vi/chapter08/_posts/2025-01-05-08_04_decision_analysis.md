@@ -91,6 +91,14 @@ Mất mát bình phương → trung bình, trị tuyệt đối → trung vị, 
 <div data-demo="decision-explainer" data-lang="vi" data-tab="loss"></div>
 </div>
 
+### Video ngắn: Lý thuyết Quyết định Bayes: Ngưỡng Tối ưu khi Chi phí Bất đối xứng
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch08-04a-decision-asymmetric-loss.mp4"></video>
+</div>
+
+Video dài khoảng 16 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): trượt xác suất hỏng máy chủ p để thấy ngưỡng bảo trì tối ưu nằm ngay tại p* = 10% khi chi phí sập máy gấp 10 lần sửa trước.
+
 ## 4. Từ bằng chứng đến hành động: Vai trò của hệ số Bayes
 
 Với hai giả thuyết $$H_0,H_1$$, hệ số Bayes (Bayes factor) được định nghĩa:

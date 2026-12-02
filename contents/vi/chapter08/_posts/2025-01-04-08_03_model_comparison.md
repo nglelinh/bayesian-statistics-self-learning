@@ -88,6 +88,14 @@ Thay đổi tiên nghiệm $$\text{Beta}(c, c)$$ của $$M_1$$ và quan sát $$B
 <div data-demo="bf-explainer" data-lang="vi" data-tab="prior"></div>
 </div>
 
+### Video ngắn: Chọn 1 Mô hình vs Trộn Mô hình (Stacking / BMA)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch08-03a-stacking-vs-selection.mp4"></video>
+</div>
+
+Video dài khoảng 16 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): biến đổi phân phối dự báo từ chọn cứng 100% Mô hình 1 sang trộn 65% M₁ + 35% M₂ để bao trọn cả hai kịch bản hợp lý.
+
 ## 4. Chiến lược C — Mở rộng mô hình (Model Expansion)
 
 Mở rộng mô hình phù hợp khi các mô hình ứng viên phản ánh những mảnh ghép khác nhau của cùng một cơ chế sinh dữ liệu và có thể hợp nhất vào một mô hình lớn hơn — chẳng hạn bổ sung thành phần phi tuyến, hiệu ứng nhóm phân cấp hoặc các số hạng tương tác có điều chuẩn. Ưu điểm của hướng này là tạo ra một khung suy luận thống nhất thay vì duy trì nhiều mô hình rời rạc; rủi ro là tăng độ phức tạp tính toán và đòi hỏi kiểm tra chặt chẽ hơn để tránh quá khớp.

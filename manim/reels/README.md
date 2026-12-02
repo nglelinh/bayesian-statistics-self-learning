@@ -1,6 +1,6 @@
 # Manim Course Reels — Bayesian Statistics
 
-Tất cả 111 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
+Tất cả 120 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080×1920`, ≥80% chuyển động trực quan, thuyết minh tiếng Việt giọng `Algenib`, lưu mốc thời gian trong `timelines/`).
 
 | File | Scene | Video | Thời lượng | Bài học (VI) |
 |---|---|---|---|---|
@@ -115,3 +115,12 @@ Tất cả 111 video đều dựng theo chuẩn `course-manim-reel` (9:16 `1080�
 | `ch06_02a_poisson_exp_link_overdispersion.py` | `PoissonExpLinkOverdispersion` | `public/videos/reels/ch06-02a-poisson-exp-link-overdispersion.mp4` | 16.7s | `contents/vi/chapter06/_posts/2025-01-02-06_02_poisson_regression.md` |
 | `ch06_03a_roc_vs_calibration_threshold.py` | `RocVsCalibrationThreshold` | `public/videos/reels/ch06-03a-roc-vs-calibration-threshold.mp4` | 16.7s | `contents/vi/chapter06/_posts/2025-01-02-06_03_model_evaluation_glm.md` |
 | `ch06_04a_two_part_hurdle_glm.py` | `TwoPartHurdleGlm` | `public/videos/reels/ch06-04a-two-part-hurdle-glm.mp4` | 15.0s | `contents/vi/chapter06/_posts/2026-09-16-06_04_modern_applications.md` |
+| `ch07_01a_ridge_lasso_prior_geometry.py` | `RidgeLassoPriorGeometry` | `public/videos/reels/ch07-01a-ridge-lasso-prior-geometry.mp4` | 21.7s | `contents/vi/chapter07/_posts/2025-01-02-07_01_regularization_priors.md` |
+| `ch07_02a_bias_variance_u_curve.py` | `BiasVarianceUCurve` | `public/videos/reels/ch07-02a-bias-variance-u-curve.mp4` | 21.8s | `contents/vi/chapter07/_posts/2025-01-02-07_02_bias_variance_tradeoff.md` |
+| `ch07_03a_horseshoe_vs_ridge_pip.py` | `HorseshoeVsRidgePip` | `public/videos/reels/ch07-03a-horseshoe-vs-ridge-pip.mp4` | 18.6s | `contents/vi/chapter07/_posts/2025-01-02-07_03_feature_selection.md` |
+| `ch07_04a_bdl_aleatoric_epistemic.py` | `BdlAleatoricEpistemic` | `public/videos/reels/ch07-04a-bdl-aleatoric-epistemic.mp4` | 14.6s | `contents/vi/chapter07/_posts/2026-09-16-07_04_modern_applications.md` |
+| `ch08_01a_ppc_bayesian_pvalue.py` | `PpcBayesianPvalue` | `public/videos/reels/ch08-01a-ppc-bayesian-pvalue.mp4` | 13.4s | `contents/vi/chapter08/_posts/2025-01-04-08_01_ppc.md` |
+| `ch08_02a_waic_loo_pareto_k.py` | `WaicLooParetoK` | `public/videos/reels/ch08-02a-waic-loo-pareto-k.mp4` | 13.4s | `contents/vi/chapter08/_posts/2025-01-04-08_02_information_criteria.md` |
+| `ch08_03a_stacking_vs_selection.py` | `StackingVsSelection` | `public/videos/reels/ch08-03a-stacking-vs-selection.mp4` | 16.5s | `contents/vi/chapter08/_posts/2025-01-04-08_03_model_comparison.md` |
+| `ch08_04a_decision_asymmetric_loss.py` | `DecisionAsymmetricLoss` | `public/videos/reels/ch08-04a-decision-asymmetric-loss.mp4` | 15.8s | `contents/vi/chapter08/_posts/2025-01-05-08_04_decision_analysis.md` |
+| `ch08_05a_bayesian_ab_expected_loss.py` | `BayesianAbExpectedLoss` | `public/videos/reels/ch08-05a-bayesian-ab-expected-loss.mp4` | 15.9s | `contents/vi/chapter08/_posts/2026-09-16-08_05_modern_applications.md` |

@@ -67,6 +67,14 @@ Khi $$\theta$$ là một cấu hình siêu tham số hoặc một thí nghiệm 
 
 Thompson sampling — từng xuất hiện như ứng dụng của tiên nghiệm liên hợp ở Chương 2 — được đặt đúng vào vị trí của nó: một cách xấp xỉ tuần tự cho hành động Bayes khi hàm mất mát là độ hối tiếc (regret). Các nền tảng nội dung, quảng cáo và thử nghiệm lâm sàng thích nghi liên tục cập nhật $$p(\theta\mid y)$$ rồi chọn phương án (arm) tiếp theo. Quyết định ở đây không phải "bác bỏ $$H_0$$", mà là tiếp tục thử nghiệm, dừng lại hay điều chỉnh tỷ lệ phân bổ lưu lượng. PPC vẫn giữ vai trò thiết yếu: nếu mô hình tỷ lệ chuyển đổi sai ở phần đuôi, thuật toán bandit có thể dồn lưu lượng vào một phương án kém hiệu quả.
 
+### Video ngắn: Quyết định A/B Test bằng Tổn thất Kỳ vọng (Expected Loss)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch08-05a-bayesian-ab-expected-loss.mp4"></video>
+</div>
+
+Video dài khoảng 16 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): khi cỡ mẫu tăng từ 30 → 420, vùng rủi ro đỏ thu hẹp dần đưa Expected Loss xuống dưới ngưỡng 0.5% để chốt dừng thí nghiệm.
+
 ## Diễn giải và nhận định
 
 Một kết quả PPC tốt không đồng nghĩa với bằng chứng nhân quả. Một hiệu chênh LOO lớn hơn hai lần sai số chuẩn vẫn có thể chỉ là so sánh giữa hai mô hình cùng bị đặc tả sai. Giá trị expected improvement cao không bảo đảm điểm đánh giá kế tiếp chắc chắn tốt hơn, mà chỉ có nghĩa rằng *dưới phân phối hậu nghiệm hiện tại*, giá trị thông tin dự kiến vượt chi phí đánh giá. Cần giữ tách bạch ba lớp diễn giải: phê bình cơ chế sinh dữ liệu, so sánh năng lực dự báo và lựa chọn hành động.

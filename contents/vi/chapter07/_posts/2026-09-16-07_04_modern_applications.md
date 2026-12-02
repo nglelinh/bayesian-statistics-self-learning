@@ -67,6 +67,14 @@ Sharma, Farquhar, Nalisnick và Rainforth (2023) đặt ra một câu hỏi gắ
 
 Deep ensemble — huấn luyện nhiều mạng độc lập từ các điểm khởi tạo khác nhau — vẫn là chuẩn đối chiếu mạnh về ước lượng bất định trong công nghiệp. Wilson và Izmailov lập luận rằng phương pháp này có thể được hiểu như xấp xỉ một phân phối hỗn hợp quanh nhiều đỉnh (mode) của hậu nghiệm. Dù không thay thế được MCMC chuẩn như trong khảo sát của Izmailov et al. (2021), deep ensemble là cách thực dụng để nắm bắt sự đa dạng của hậu nghiệm khi HMC không khả thi về mặt tính toán. Nhìn nhận ensemble như nhiều nghiệm MAP dưới một tiên nghiệm ẩn rồi lấy trung bình dự báo vẫn giữ trọn tinh thần Chương 7: giảm phương sai bằng cách không đặt toàn bộ niềm tin vào một ước lượng điểm duy nhất.
 
+### Video ngắn: Học sâu Bayes: Bất định Aleatoric vs Epistemic trên Vùng lạ OOD
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch07-04a-bdl-aleatoric-epistemic.mp4"></video>
+</div>
+
+Video dài khoảng 15 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): minh họa 5 mô hình đồng thuận cao trong vùng đã học (ID) và tách rẽ mạnh ngoài phân phối (OOD) để cảnh báo khi AI đang đoán mò.
+
 ## Diễn giải và nhận định
 
 Một xấp xỉ Laplace hẹp quanh nghiệm MAP có thể bỏ sót các mode khác của hậu nghiệm. Một mô hình Bayes lớp cuối vẫn có thể tự tin sai lầm nếu không gian đặc trưng phía trước bị suy biến (feature collapse). Ngay cả khi các mô hình trong một ensemble đồng thuận với nhau, điều đó không chứng minh giả thuyết là đúng vì chúng có thể cùng chia sẻ một sai số hệ thống. Phân phối tiên nghiệm chỉ phát huy đúng tác dụng khi giúp mô hình *dè dặt hơn* trên những vùng dữ liệu thưa, chứ không phải khi giữ độ tự tin luôn ở mức cao.

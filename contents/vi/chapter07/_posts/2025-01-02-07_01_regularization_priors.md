@@ -86,6 +86,14 @@ Giảm $$\tau$$ từng bước để quan sát đường cong mượt dần, tro
 </div>
 <script src="{{ '/public/js/explainers/bayes-explainer.js' | relative_url }}"></script>
 
+### Video ngắn: Điều chuẩn bằng Prior: Hình tròn Ridge (Normal) vs Hình thoi Lasso (Laplace)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch07-01a-ridge-lasso-prior-geometry.mp4"></video>
+</div>
+
+Video dài khoảng 22 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): cho thấy Prior làm phẳng đường cong quá khớp và giải thích trực quan vì sao hình thoi Laplace ép hệ số nhiễu về đúng 0.
+
 ## 3. Điều chuẩn Bayes trong PyMC
 
 ```python

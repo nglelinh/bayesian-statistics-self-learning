@@ -85,6 +85,14 @@ Lặp trên 100 tập dữ liệu cho mỗi bậc đa thức để quan sát $$\
 
 Ví dụ với đa thức bậc 10 minh họa rõ điểm này. Khi $$\lambda=0.001$$, điều chuẩn quá yếu nên mô hình dao động mạnh, phương sai rất lớn và quá khớp rõ rệt. Khi tăng dần lên $$0.1$$ rồi $$1$$, phương sai giảm đáng kể và mô hình bước vào vùng cân bằng tốt hơn. Nếu tiếp tục tăng lên $$10$$ hay $$100$$, mô hình bị bó quá chặt, đường dự đoán trở nên gần như phẳng, phương sai thấp nhưng độ lệch tăng cao — tức quay trở lại vùng thiếu khớp. Như vậy, $$\lambda$$ không phải càng lớn càng tốt, mà cần được chọn sao cho độ lệch và phương sai cân bằng tốt nhất cho mục tiêu dự báo.
 
+### Video ngắn: Đánh đổi Bias – Variance: Đường cong Chữ U & Điểm Vàng Tối ưu
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch07-02a-bias-variance-u-curve.mp4"></video>
+</div>
+
+Video dài khoảng 22 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): trượt độ phức tạp mô hình từ thiếu khớp sang quá khớp để theo dõi Bias² giảm, Variance tăng vọt và điểm cân bằng tổng sai số nhỏ nhất.
+
 ## 4. Góc nhìn Bayes
 
 Trong thống kê Bayes, vai trò của điều chuẩn chuyển thành vai trò của **độ mạnh tiên nghiệm (prior strength)**. Tiên nghiệm yếu để dữ liệu quyết định nhiều hơn nên mô hình linh hoạt hơn nhưng cũng dễ dao động hơn; tiên nghiệm mạnh ràng buộc mô hình chặt hơn giúp giảm phương sai, nhưng có thể làm tăng độ lệch nếu tiên nghiệm quá cứng.
