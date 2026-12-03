@@ -1,5 +1,5 @@
 // Kiểm tra bằng Chrome headless: mount explainer, bấm thử các nút, bắt lỗi console.
-// Dùng:  node check-pages.mjs http://127.0.0.1:4011/discrete-mathematics-for-computer-science-iuh /contents/chapter12/12_04_Euler_Hamilton_and_Graph_Traversal/ ...
+// Dùng:  node check-pages.mjs http://127.0.0.1:4011/bayesian-statistics-self-learning /contents/chapter12/12_04_Euler_Hamilton_and_Graph_Traversal/ ...
 // Biến môi trường: CHROME (đường dẫn Chrome), PORT (cổng CDP, mặc định 9333)
 import { spawn } from 'node:child_process';
 import { mkdtempSync } from 'node:fs';
