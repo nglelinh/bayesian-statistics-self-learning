@@ -89,5 +89,6 @@ google_analytics_id: ""
 # This is not server-side HTTP Basic Auth.
 access_gate:
   enabled: true
-  password: "iuh"
+  password: "learn"
+  password_hash: "6a8da52e920664ef15b3c36c0edb24e27e6604bb2dc2f6c7c1f1f5076ff28ee9"
   session_key: "bayesian-statistics-self-learning-access"
