@@ -68,3 +68,5 @@ explainers/.vite/
 __pycache__/
 *.pyc
 manim/reels/media/
+.dev.vars
+.wrangler/

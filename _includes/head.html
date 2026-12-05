@@ -55,7 +55,6 @@
   <link rel="stylesheet" href="{{ site.baseurl }}/public/css/content-boxes.css">
   <link rel="stylesheet" href="{{ site.baseurl }}/public/css/lab-chapter.css">
   <link rel="stylesheet" href="{{ site.baseurl }}/public/css/sidebar-submenu.css">
-  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/access-gate.css">
   <link rel="stylesheet" href="{{ site.baseurl }}/public/css/course-theme.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -75,4 +74,5 @@
     ga('send', 'pageview');
   </script>
   {% endif %}
+  {% if site.mezon_login.enabled %}<link rel="stylesheet" href="{{ site.baseurl }}/public/css/mezon-login.css">{% endif %}
 </head>
