@@ -19,7 +19,7 @@ Dữ liệu chiều cao của một quần thể hỗn hợp hay thời gian ph�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/mixture-model-responsibilities.mp4"></video>
 </div>
 
-Video dài khoảng 29 giây (có thuyết minh tiếng Việt): trượt điểm quan sát y dọc hỗn hợp 2 phân phối chuẩn để xem 2 thanh xác suất hậu nghiệm P(Cụm 1 | y) và P(Cụm 2 | y) đổi nhịp trực tiếp.
+Video dài khoảng 29 giây (có thuyết minh tiếng Việt): trượt điểm quan sát y dọc hỗn hợp 2 phân phối chuẩn để xem 2 thanh xác suất hậu nghiệm P(Cụm 1 &#124; y) và P(Cụm 2 &#124; y) đổi nhịp trực tiếp.
 
 ---
 

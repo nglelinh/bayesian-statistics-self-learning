@@ -314,7 +314,7 @@ Bạn đo hàm lượng hoạt chất trên $$n = 4$$ mẫu thử độc lập v
 ## Video tham khảo
 
 - [Introduction to the t Distribution (non-technical)](https://www.youtube.com/watch?v=Uv6nGIgZMVw) — jbstatistics, English. **Xem trước.** Giải thích trực quan vì sao phải dùng phân phối t thay cho phân phối chuẩn khi ước lượng độ lệch chuẩn từ mẫu.
-- [Introduction to t statistics | Confidence intervals | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=a2rd4Qy8yNI) — Khan Academy, English. Trình bày thống kê t và khoảng tin cậy tương ứng qua ví dụ cụ thể.
+- [Introduction to t statistics &#124; Confidence intervals &#124; AP Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=a2rd4Qy8yNI) — Khan Academy, English. Trình bày thống kê t và khoảng tin cậy tương ứng qua ví dụ cụ thể.
 - [StatQuickie: Which t test to use](https://www.youtube.com/watch?v=nnBJeb_I-q8) — StatQuest with Josh Starmer, English. Hướng dẫn chọn đúng loại t-test theo thiết kế thu thập mẫu.
 
 ## Bài tập

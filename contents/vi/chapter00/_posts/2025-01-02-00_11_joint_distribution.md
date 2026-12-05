@@ -202,7 +202,7 @@ Xét bảng phân phối đồng thời giữa **Thời tiết** ($$W \in \{\tex
 ## Video tham khảo
 
 - [Joint Probability Distributions: Marginal and Conditional Densities](https://www.youtube.com/watch?v=pribJ8bUBzo) — Steve Brunton, English. **Xem trước.** Minh họa cách đi từ mật độ đồng thời sang phân phối biên và phân phối có điều kiện.
-- [Marginal distribution and conditional distribution | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=CAXQvTKP8sg) — Khan Academy, English. Trình bày trường hợp rời rạc từ bảng hai chiều sang phân phối biên và có điều kiện.
+- [Marginal distribution and conditional distribution &#124; AP Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=CAXQvTKP8sg) — Khan Academy, English. Trình bày trường hợp rời rạc từ bảng hai chiều sang phân phối biên và có điều kiện.
 - [Covariance, Clearly Explained!!!](https://www.youtube.com/watch?v=qtaqvPAeEJY) — StatQuest with Josh Starmer, English. Giới thiệu hiệp phương sai như một thước đo tóm tắt sự phụ thuộc trong phân phối đồng thời.
 
 ## Bài tập

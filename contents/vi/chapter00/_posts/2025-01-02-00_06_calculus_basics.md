@@ -650,9 +650,9 @@ Giả sử bạn dùng prior $$\text{Beta}(2, 2)$$ và quan sát $$k = 7$$ thàn
 
 ## Video tham khảo
 
-- [The paradox of the derivative | Chapter 2, Essence of calculus](https://www.youtube.com/watch?v=9vKqVkMQHKk) — 3Blue1Brown, English. **Xem trước.** Giải thích trực quan đạo hàm như độ nhạy của hàm số khi đầu vào thay đổi nhỏ.
-- [Integration and the fundamental theorem of calculus | Chapter 8, Essence of calculus](https://www.youtube.com/watch?v=rfG8ce4nNh0) — 3Blue1Brown, English. Trình bày tích phân như phép cộng dồn các phần tử nhỏ, hỗ trợ chuẩn hóa phân phối và tính xác suất liên tục.
-- [Gradient descent, how neural networks learn | Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) — 3Blue1Brown, English. Minh họa cơ chế đi ngược hướng dốc nhất của gradient descent, áp dụng trực tiếp cho phần tối ưu hóa trong bài.
+- [The paradox of the derivative &#124; Chapter 2, Essence of calculus](https://www.youtube.com/watch?v=9vKqVkMQHKk) — 3Blue1Brown, English. **Xem trước.** Giải thích trực quan đạo hàm như độ nhạy của hàm số khi đầu vào thay đổi nhỏ.
+- [Integration and the fundamental theorem of calculus &#124; Chapter 8, Essence of calculus](https://www.youtube.com/watch?v=rfG8ce4nNh0) — 3Blue1Brown, English. Trình bày tích phân như phép cộng dồn các phần tử nhỏ, hỗ trợ chuẩn hóa phân phối và tính xác suất liên tục.
+- [Gradient descent, how neural networks learn &#124; Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) — 3Blue1Brown, English. Minh họa cơ chế đi ngược hướng dốc nhất của gradient descent, áp dụng trực tiếp cho phần tối ưu hóa trong bài.
 
 ## Bài tập
 

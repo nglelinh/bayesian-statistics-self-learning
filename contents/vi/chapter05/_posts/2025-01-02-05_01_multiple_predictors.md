@@ -204,7 +204,7 @@ Hồi quy đa biến mở ra ba câu hỏi trọng tâm cho phần còn lại c�
 
 - [Multiple Regression, Clearly Explained!!!](https://www.youtube.com/watch?v=EkAQAi3a4js) — StatQuest with Josh Starmer, English. **xem trước**. Giải thích từng hệ số là đóng góp có điều kiện khi các biến dự báo khác đã có mặt trong mô hình, khớp với trọng tâm bài học.
 - [Statistical Rethinking 2023 - 05 - Elemental Confounds](https://www.youtube.com/watch?v=mBEA7PKDmiY) — Richard McElreath, English. Phân tích vì sao thêm một biến làm thay đổi ý nghĩa hệ số của biến kia, bổ trợ cho mục 4.
-- [Covariance and the regression line | Regression | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=ualmyZiPs9w) — Khan Academy, English. Minh họa vai trò của hiệp phương sai trong đường hồi quy, giúp hiểu mối liên hệ giữa các biến dự báo.
+- [Covariance and the regression line &#124; Regression &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=ualmyZiPs9w) — Khan Academy, English. Minh họa vai trò của hiệp phương sai trong đường hồi quy, giúp hiểu mối liên hệ giữa các biến dự báo.
 
 ## Câu hỏi tự luyện
 

@@ -218,7 +218,7 @@ Nearly **half** of all "statistically significant" findings are false—even wit
 
 - [p-values: What they are and how to interpret them](https://www.youtube.com/watch?v=vemZtEM63GY) — StatQuest with Josh Starmer, English. **watch first**. Watch which question the p-value really answers, exactly the part of the lesson that points out the common misreadings.
 - [p-hacking: What it is and how to avoid it!](https://www.youtube.com/watch?v=HDCOUXE3HMM) — StatQuest with Josh Starmer, English. Watch p-hacking arise from flexible analysis choices, supporting the argument for why many results do not replicate.
-- [The reproducibility crisis and other problems in science | John Ioannidis](https://www.youtube.com/watch?v=vY9mGJQFdyE) — The Institute of Art and Ideas, English. Watch John Ioannidis discuss the replication crisis, used for the part of the lesson linking test misuse to belief in publications.
+- [The reproducibility crisis and other problems in science &#124; John Ioannidis](https://www.youtube.com/watch?v=vY9mGJQFdyE) — The Institute of Art and Ideas, English. Watch John Ioannidis discuss the replication crisis, used for the part of the lesson linking test misuse to belief in publications.
 
 ## Practice questions
 

@@ -207,7 +207,7 @@ Consider a joint distribution over **Weather** ($$W \in \{\text{Rain}, \text{Dry
 ## Reference videos
 
 - [Joint Probability Distributions: Marginal and Conditional Densities](https://www.youtube.com/watch?v=pribJ8bUBzo) — Steve Brunton, English. **watch first**. Watch joint densities split into marginals and conditionals, the three operations this lesson uses as the base of Bayes.
-- [Marginal distribution and conditional distribution | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=CAXQvTKP8sg) — Khan Academy, English. Watch the discrete table version of marginal and conditional distributions before the lesson moves to densities.
+- [Marginal distribution and conditional distribution &#124; AP Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=CAXQvTKP8sg) — Khan Academy, English. Watch the discrete table version of marginal and conditional distributions before the lesson moves to densities.
 - [Covariance, Clearly Explained!!!](https://www.youtube.com/watch?v=qtaqvPAeEJY) — StatQuest with Josh Starmer, English. Watch covariance as a summary of a joint distribution, supporting the lesson's section on dependence.
 
 ## Exercises

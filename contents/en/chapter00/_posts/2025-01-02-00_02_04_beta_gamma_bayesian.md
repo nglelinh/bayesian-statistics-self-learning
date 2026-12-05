@@ -276,7 +276,7 @@ print(betaln(2, 3))  # log(Beta(2,3))
 
 - [The Beta distribution in 12 minutes!](https://www.youtube.com/watch?v=juF3r12nM5A) — Luis Serrano Academy, English. **watch first**. Watch to read α and β as the numbers of successes and failures known beforehand, exactly the Beta on the interval from 0 to 1 part.
 - [The Gamma Distribution](https://www.youtube.com/watch?v=9IIcHAJlcWc) — Steve Brunton, English. Watch the Gamma shape for positive quantities, supporting the half of the lesson about rate parameters and waiting times.
-- [How to Estimate Rates with a Gamma-Poisson Bayesian Model | Conjugate Priors](https://www.youtube.com/watch?v=m8roQUqmybg) — Drawing Distributions, English. Watch the Gamma–Poisson pair when estimating an event rate, linking the distributions in the lesson to Bayesian updating in the closing connection.
+- [How to Estimate Rates with a Gamma-Poisson Bayesian Model &#124; Conjugate Priors](https://www.youtube.com/watch?v=m8roQUqmybg) — Drawing Distributions, English. Watch the Gamma–Poisson pair when estimating an event rate, linking the distributions in the lesson to Bayesian updating in the closing connection.
 
 ---
 

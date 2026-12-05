@@ -219,7 +219,7 @@ Look at `138 ± 202` on the outlier sample: it gives a lower bound of $$-64$$ th
 ## Reference videos
 
 - [StatQuest: Histograms, Clearly Explained](https://www.youtube.com/watch?v=qBigTkBLU6g) — StatQuest with Josh Starmer, English. **watch first**. Watch to see that a histogram is a way of telling the shape of the data before computing a single summary number, exactly the spirit of the lesson's opening.
-- [Finding mean, median, and mode | Descriptive statistics | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=k3aKKasOmIw) — Khan Academy, English. Watch how the mean, median and mode answer different questions, supporting the part on measures of location.
+- [Finding mean, median, and mode &#124; Descriptive statistics &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=k3aKKasOmIw) — Khan Academy, English. Watch how the mean, median and mode answer different questions, supporting the part on measures of location.
 - [Pearson's Correlation, Clearly Explained!!!](https://www.youtube.com/watch?v=xZ_z8KWkhXE) — StatQuest with Josh Starmer, English. Watch the Pearson correlation coefficient and its limits, used for the part of the lesson on measuring linear relationships.
 
 ## Exercises

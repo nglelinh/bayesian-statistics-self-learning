@@ -163,6 +163,6 @@ Consider a 2-parameter Gaussian log-posterior $$g(\mu, \beta) = -\frac{1}{2}\!\l
 
 ## Reference videos
 
-- [The paradox of the derivative | Chapter 2, Essence of calculus](https://www.youtube.com/watch?v=9vKqVkMQHKk) — 3Blue1Brown, English. **watch first**. Watch the derivative as a local linear approximation, the rate-of-change idea in the first section of the lesson.
+- [The paradox of the derivative &#124; Chapter 2, Essence of calculus](https://www.youtube.com/watch?v=9vKqVkMQHKk) — 3Blue1Brown, English. **watch first**. Watch the derivative as a local linear approximation, the rate-of-change idea in the first section of the lesson.
 - [Partial derivatives, introduction](https://www.youtube.com/watch?v=AXqhWeUEtQU) — Khan Academy, English. Watch a partial derivative hold every variable but one fixed, supporting the multivariable section.
 - [Multivariable chain rule](https://www.youtube.com/watch?v=NO3AqAaAE6o) — Khan Academy, English. Watch the multivariable chain rule, the last section of the lesson on composed functions of several inputs.

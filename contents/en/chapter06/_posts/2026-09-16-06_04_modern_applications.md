@@ -98,7 +98,7 @@ Suppose the league average scoring rate is **1.40 goals/game** (prior $$\mathrm{
 
 ## Reference videos
 
-- [Explaining generalized linear models (GLMs) | VNT #15](https://www.youtube.com/watch?v=1fZeBafD1nw) — Very Normal, English. **watch first**. Watch GLMs chosen by the type of outcome variable, exactly the habit the lesson wants in place of calling every problem a linear regression.
+- [Explaining generalized linear models (GLMs) &#124; VNT #15](https://www.youtube.com/watch?v=1fZeBafD1nw) — Very Normal, English. **watch first**. Watch GLMs chosen by the type of outcome variable, exactly the habit the lesson wants in place of calling every problem a linear regression.
 - [GLM Intro - 4 - Link Function](https://www.youtube.com/watch?v=J4zNmGqttVo) — Meerkat Statistics, English. Watch the link function connect the mean of the outcome with the linear part, supporting logistic and Poisson in real systems.
 - [Statistical Rethinking 2023 - 19 - Generalized Linear Madness](https://www.youtube.com/watch?v=zffwg0xDOgE) — Richard McElreath, English. Watch GLMs pushed beyond the textbook form, used for the part of the lesson on model families close to logistic and Poisson.
 

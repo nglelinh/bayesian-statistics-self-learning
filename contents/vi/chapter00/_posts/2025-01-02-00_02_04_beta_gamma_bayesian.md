@@ -326,7 +326,7 @@ Giả sử bạn tin một loại thuốc mới có tỷ lệ hiệu quả quanh
 
 - [The Beta distribution in 12 minutes!](https://www.youtube.com/watch?v=juF3r12nM5A) — Luis Serrano Academy, English. **Xem trước.** Giải thích cách đọc $$\alpha$$ và $$\beta$$ như số lần thành công và thất bại giả định trên đoạn $$[0,1]$$.
 - [The Gamma Distribution](https://www.youtube.com/watch?v=9IIcHAJlcWc) — Steve Brunton, English. Minh họa hình dạng phân phối Gamma cho các đại lượng dương như tỷ lệ sự kiện và thời gian chờ.
-- [How to Estimate Rates with a Gamma-Poisson Bayesian Model | Conjugate Priors](https://www.youtube.com/watch?v=m8roQUqmybg) — Drawing Distributions, English. Trình bày cặp liên hợp Gamma–Poisson khi ước lượng tốc độ sự kiện trong cập nhật Bayesian.
+- [How to Estimate Rates with a Gamma-Poisson Bayesian Model &#124; Conjugate Priors](https://www.youtube.com/watch?v=m8roQUqmybg) — Drawing Distributions, English. Trình bày cặp liên hợp Gamma–Poisson khi ước lượng tốc độ sự kiện trong cập nhật Bayesian.
 
 ## Bài tập
 

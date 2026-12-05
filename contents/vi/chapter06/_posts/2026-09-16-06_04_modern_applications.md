@@ -116,7 +116,7 @@ Một sàn thương mại điện tử dùng GLM hai phần để ước lượn
 
 ## Video tham khảo
 
-- [Explaining generalized linear models (GLMs) | VNT #15](https://www.youtube.com/watch?v=1fZeBafD1nw) — Very Normal, English. **Xem trước**. Giải thích cách chọn GLM theo kiểu biến kết quả, thay cho thói quen dùng hồi quy tuyến tính cho mọi bài toán.
+- [Explaining generalized linear models (GLMs) &#124; VNT #15](https://www.youtube.com/watch?v=1fZeBafD1nw) — Very Normal, English. **Xem trước**. Giải thích cách chọn GLM theo kiểu biến kết quả, thay cho thói quen dùng hồi quy tuyến tính cho mọi bài toán.
 - [GLM Intro - 4 - Link Function](https://www.youtube.com/watch?v=J4zNmGqttVo) — Meerkat Statistics, English. Trình bày vai trò của hàm liên kết trong việc nối kỳ vọng của biến kết quả với phần dự báo tuyến tính, hỗ trợ cho logistic và Poisson trong thực tế.
 - [Statistical Rethinking 2023 - 19 - Generalized Linear Madness](https://www.youtube.com/watch?v=zffwg0xDOgE) — Richard McElreath, English. Phân tích các biến thể GLM ngoài khuôn mẫu sách giáo khoa, mở rộng góc nhìn về các họ mô hình gần logistic và Poisson.
 

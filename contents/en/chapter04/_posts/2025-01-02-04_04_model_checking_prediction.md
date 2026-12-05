@@ -289,7 +289,7 @@ Without the checking and prediction steps, Bayesian regression has only gone hal
 
 - [What is a posterior predictive check and why is it useful?](https://www.youtube.com/watch?v=yDPJnV9vcHs) — Ben Lambert, English. **watch first**. Watch the posterior predictive check ask whether the model reproduces the features of the data, exactly the second half of regression that the lesson emphasizes.
 - [Quantile-Quantile Plots (QQ plots), Clearly Explained!!!](https://www.youtube.com/watch?v=okjYjClSjOg) — StatQuest with Josh Starmer, English. Watch the Q–Q plot, supporting the part that compares the residual distribution with the Normal assumption.
-- [Residual plots | Exploring bivariate numerical data | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=VamMrPZ-8fc) — Khan Academy, English. Watch a residual plot detect leftover structure, used for the part of the lesson that does not stop at the sampler having converged.
+- [Residual plots &#124; Exploring bivariate numerical data &#124; AP Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=VamMrPZ-8fc) — Khan Academy, English. Watch a residual plot detect leftover structure, used for the part of the lesson that does not stop at the sampler having converged.
 
 ## Practice questions
 

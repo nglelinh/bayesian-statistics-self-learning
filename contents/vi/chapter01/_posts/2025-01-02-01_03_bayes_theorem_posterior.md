@@ -157,7 +157,7 @@ Nhiều người dễ nhầm rằng kết quả dương tính gần như đồng
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch01-03b-medical-screening-1000.mp4"></video>
 </div>
 
-Video dài khoảng 17 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): lưới 100 chấm trực quan (1% mắc bệnh) chỉ rõ vì sao 50 ca dương tính giả áp đảo 9 ca thật, khiến P(Bệnh | Dương tính) chỉ còn 15.3%.
+Video dài khoảng 17 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): lưới 100 chấm trực quan (1% mắc bệnh) chỉ rõ vì sao 50 ca dương tính giả áp đảo 9 ca thật, khiến P(Bệnh &#124; Dương tính) chỉ còn 15.3%.
 
 ### 7.1. Tính số cụ thể cho bài toán xét nghiệm bệnh hiếm (VD1)
 

@@ -207,4 +207,4 @@ Video dài khoảng 3 phút 2 giây: so sánh cùng kỳ vọng 2 với cỡ m�
 
 - [Bernoulli and Binomial Random Variables](https://www.youtube.com/watch?v=Tc6g-Y-l0Rg) — Steve Brunton, English. **Xem trước.** Giúp tách bạch một phép thử nhị phân với tổng số lần thành công trên nhiều phép thử.
 - [The Binomial Distribution and Test, Clearly Explained!!!](https://www.youtube.com/watch?v=J8jNoF-K8E8) — StatQuest with Josh Starmer, English. Minh họa ví dụ đếm số lần thành công và công thức tổ hợp, hỗ trợ cách diễn giải tham số theo dữ liệu thực tế.
-- [Binomial distributions | Probabilities of probabilities, part 1](https://www.youtube.com/watch?v=8idr1WZ1A7Q) — 3Blue1Brown, English. Cho thấy Binomial như một mô hình sinh dữ liệu nhị phân lặp lại, làm cầu nối sang các bài suy diễn Bayesian phía sau.
+- [Binomial distributions &#124; Probabilities of probabilities, part 1](https://www.youtube.com/watch?v=8idr1WZ1A7Q) — 3Blue1Brown, English. Cho thấy Binomial như một mô hình sinh dữ liệu nhị phân lặp lại, làm cầu nối sang các bài suy diễn Bayesian phía sau.

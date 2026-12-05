@@ -271,7 +271,7 @@ Tập dữ liệu `diamonds` cho thấy một bài học quan trọng của mô 
 
 - [Multiple Regression, Clearly Explained!!!](https://www.youtube.com/watch?v=EkAQAi3a4js) — StatQuest with Josh Starmer, English. **xem trước**. Giải thích ý nghĩa hệ số hồi quy nhiều biến khi kiểm soát các biến còn lại, phù hợp với cấu trúc đa biến của bài.
 - [What is a posterior predictive check and why is it useful?](https://www.youtube.com/watch?v=yDPJnV9vcHs) — Ben Lambert, English. Trình bày kiểm tra dự báo hậu nghiệm, bổ trợ cho luận điểm rằng khớp được mô hình chưa phải điều kiện đủ.
-- [Oriol Abril-Pla - Model criticism with ArviZ | Pydata London 26](https://www.youtube.com/watch?v=HHPAzNan7Uw) — PyData, English. Hướng dẫn quy trình phê bình mô hình bằng ArviZ, liên kết trực tiếp chẩn đoán lấy mẫu và PPC thành một quy trình thống nhất.
+- [Oriol Abril-Pla - Model criticism with ArviZ &#124; Pydata London 26](https://www.youtube.com/watch?v=HHPAzNan7Uw) — PyData, English. Hướng dẫn quy trình phê bình mô hình bằng ArviZ, liên kết trực tiếp chẩn đoán lấy mẫu và PPC thành một quy trình thống nhất.
 
 ## Câu hỏi tự luyện
 

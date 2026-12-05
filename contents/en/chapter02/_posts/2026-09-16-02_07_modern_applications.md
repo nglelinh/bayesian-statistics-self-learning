@@ -101,7 +101,7 @@ Empirical Bayes point-estimates the hyperparameters and therefore understates un
 ## Reference videos
 
 - [What is a conjugate prior?](https://www.youtube.com/watch?v=aPNrhR0dFi8) — Ben Lambert, English. **xem trước**. Watch when conjugacy is still a computational design choice, the reading this lesson gives conjugate priors.
-- [How to Estimate Rates with a Gamma-Poisson Bayesian Model | Conjugate Priors](https://www.youtube.com/watch?v=m8roQUqmybg) — Drawing Distributions, English. Watch a Gamma–Poisson model estimate an event rate, the rate-monitoring pattern in the lesson.
+- [How to Estimate Rates with a Gamma-Poisson Bayesian Model &#124; Conjugate Priors](https://www.youtube.com/watch?v=m8roQUqmybg) — Drawing Distributions, English. Watch a Gamma–Poisson model estimate an event rate, the rate-monitoring pattern in the lesson.
 - [Bayesian Updates and Conjugate Priors](https://www.youtube.com/watch?v=GqSX-8AQL90) — Steve Brunton, English. Watch conjugate updates applied as data arrive in sequence, supporting the lesson's live-system examples.
 
 ## Exercises

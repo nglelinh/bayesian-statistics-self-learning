@@ -268,7 +268,7 @@ Suppose ice-cream sales ($$X_1$$) and shark attacks ($$Y$$) both depend on summe
 
 - [Multiple Regression, Clearly Explained!!!](https://www.youtube.com/watch?v=EkAQAi3a4js) — StatQuest with Josh Starmer, English. **watch first**. Watch each coefficient as a contribution when the other predictors are already in the model, exactly how the lesson reads multiple regression.
 - [Statistical Rethinking 2023 - 05 - Elemental Confounds](https://www.youtube.com/watch?v=mBEA7PKDmiY) — Richard McElreath, English. Watch why adding one variable changes the meaning of the other variable's coefficient, supporting the part on conditional effects.
-- [Covariance and the regression line | Regression | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=ualmyZiPs9w) — Khan Academy, English. Watch how covariance enters the regression line, used where the lesson explains that a predictor does not stand alone.
+- [Covariance and the regression line &#124; Regression &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=ualmyZiPs9w) — Khan Academy, English. Watch how covariance enters the regression line, used where the lesson explains that a predictor does not stand alone.
 
 ## Practice questions
 

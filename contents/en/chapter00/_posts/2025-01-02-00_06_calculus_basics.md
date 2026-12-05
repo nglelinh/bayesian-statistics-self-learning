@@ -632,9 +632,9 @@ $$g(p) = \ln\!\bigl(p^{8-1}(1-p)^{12-1}\bigr) = 7\ln p + 11\ln(1-p).$$
 
 ## Reference videos
 
-- [The paradox of the derivative | Chapter 2, Essence of calculus](https://www.youtube.com/watch?v=9vKqVkMQHKk) — 3Blue1Brown, English. **watch first**. Watch the derivative as sensitivity when the input is nudged a little, exactly the part of the lesson that uses derivatives to read the log-posterior.
-- [Integration and the fundamental theorem of calculus | Chapter 8, Essence of calculus](https://www.youtube.com/watch?v=rfG8ce4nNh0) — 3Blue1Brown, English. Watch the integral as the accumulation of small changes, supporting the part on normalizing distributions and computing probabilities over a continuous domain.
-- [Gradient descent, how neural networks learn | Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) — 3Blue1Brown, English. Watch gradient descent as walking against the steepest slope; the context is neural networks, but the mechanism matches the optimization part of the lesson.
+- [The paradox of the derivative &#124; Chapter 2, Essence of calculus](https://www.youtube.com/watch?v=9vKqVkMQHKk) — 3Blue1Brown, English. **watch first**. Watch the derivative as sensitivity when the input is nudged a little, exactly the part of the lesson that uses derivatives to read the log-posterior.
+- [Integration and the fundamental theorem of calculus &#124; Chapter 8, Essence of calculus](https://www.youtube.com/watch?v=rfG8ce4nNh0) — 3Blue1Brown, English. Watch the integral as the accumulation of small changes, supporting the part on normalizing distributions and computing probabilities over a continuous domain.
+- [Gradient descent, how neural networks learn &#124; Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) — 3Blue1Brown, English. Watch gradient descent as walking against the steepest slope; the context is neural networks, but the mechanism matches the optimization part of the lesson.
 
 ## Exercises
 

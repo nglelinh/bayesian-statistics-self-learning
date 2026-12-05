@@ -142,8 +142,8 @@ Every 4× increase in sample size halves the SE while leaving individual human v
 ## Reference videos
 
 - [Standard Deviation vs Standard Error, Clearly Explained!!!](https://www.youtube.com/watch?v=A82brFpdr9g) — StatQuest with Josh Starmer, English. **watch first**. Watch so as not to mix the spread of the data with the uncertainty of the estimate, exactly the distinction between standard deviation and standard error.
-- [Introduction to sampling distributions | Sampling distributions | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=z0Ry_3_qhDw) — Khan Academy, English. Watch the sampling distribution of a statistic, supporting the question the lesson poses if the sampling procedure were repeated.
-- [Standard error of the mean | Inferential statistics | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=J1twbrHel3o) — Khan Academy, English. Watch the standard error of the sample mean decrease with sample size, used for the part on reading the stability of an estimator.
+- [Introduction to sampling distributions &#124; Sampling distributions &#124; AP Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=z0Ry_3_qhDw) — Khan Academy, English. Watch the sampling distribution of a statistic, supporting the question the lesson poses if the sampling procedure were repeated.
+- [Standard error of the mean &#124; Inferential statistics &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=J1twbrHel3o) — Khan Academy, English. Watch the standard error of the sample mean decrease with sample size, used for the part on reading the stability of an estimator.
 
 ## Practice questions
 

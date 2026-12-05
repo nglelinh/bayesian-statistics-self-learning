@@ -215,7 +215,7 @@ Even with a 99%-accurate test, five out of six positive results are false alarms
 
 - [The Main Ideas behind Probability Distributions](https://www.youtube.com/watch?v=oI3hZJqXJuc) — StatQuest with Josh Starmer, English. **watch first**. Watch to read a distribution as a story about degrees of certainty, exactly the opening part where the lesson treats probability as the language of uncertainty.
 - [Conditional Probabilities, Clearly Explained!!!](https://www.youtube.com/watch?v=_IgyaD7vOOA) — StatQuest with Josh Starmer, English. Watch the part on conditional probability, since that is the computation the lesson uses to go from the sample space to inference once new information is available.
-- [Random variables | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=3v9w79NhsfI) — Khan Academy, English. Watch how random variables are defined, supporting the part that distinguishes observed outcomes from still-unknown quantities.
+- [Random variables &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=3v9w79NhsfI) — Khan Academy, English. Watch how random variables are defined, supporting the part that distinguishes observed outcomes from still-unknown quantities.
 
 ## Exercises
 

@@ -240,7 +240,7 @@ $$
 
 ## Video tham khảo
 
-- [Bayesian Priors Explained | Prior Modelling & Prior Predictive Checks](https://www.youtube.com/watch?v=G3ludfAUAng) — stats 4 good, English. **xem trước**. Trình bày cách xây dựng phân phối tiên nghiệm và kiểm tra bằng dự báo tiên nghiệm, khớp với quy trình thực hành trong bài.
+- [Bayesian Priors Explained &#124; Prior Modelling & Prior Predictive Checks](https://www.youtube.com/watch?v=G3ludfAUAng) — stats 4 good, English. **xem trước**. Trình bày cách xây dựng phân phối tiên nghiệm và kiểm tra bằng dự báo tiên nghiệm, khớp với quy trình thực hành trong bài.
 - [Keynote 2: Weakly Informative Priors -- Andrew Gelman](https://www.youtube.com/watch?v=UH6-9FU6bRg) — AISTATS 2014, English. Giải thích cơ sở của phân phối tiên nghiệm thông tin yếu, bổ trợ cho phần lấy tiên nghiệm loại này làm điểm khởi đầu.
 - [Standardized variables in a simple regression](https://www.youtube.com/watch?v=RTFnrK5ZZ8E) — Jos Dornschneider-Elkink, English. Minh họa sự thay đổi ý nghĩa của các hệ số hồi quy sau khi chuẩn hóa biến, làm rõ lý do nên chuẩn hóa trước khi đặt tiên nghiệm.
 

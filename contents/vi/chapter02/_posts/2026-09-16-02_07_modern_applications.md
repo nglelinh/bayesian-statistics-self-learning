@@ -118,7 +118,7 @@ Thứ tự xếp hạng lập tức trở nên hợp lý: Sản phẩm B ($$89.1
 ## Video tham khảo
 
 - [What is a conjugate prior?](https://www.youtube.com/watch?v=aPNrhR0dFi8) — Ben Lambert, English. **xem trước**. Ôn lại điều kiện để prior liên hợp mang lại phép cập nhật gọn, phù hợp với góc nhìn thiết kế hệ thống trong bài.
-- [How to Estimate Rates with a Gamma-Poisson Bayesian Model | Conjugate Priors](https://www.youtube.com/watch?v=m8roQUqmybg) — Drawing Distributions, English. Minh họa cách mô hình Gamma–Poisson ước lượng tốc độ sự kiện, hỗ trợ ví dụ giám sát tần suất.
+- [How to Estimate Rates with a Gamma-Poisson Bayesian Model &#124; Conjugate Priors](https://www.youtube.com/watch?v=m8roQUqmybg) — Drawing Distributions, English. Minh họa cách mô hình Gamma–Poisson ước lượng tốc độ sự kiện, hỗ trợ ví dụ giám sát tần suất.
 - [Bayesian Updates and Conjugate Priors](https://www.youtube.com/watch?v=GqSX-8AQL90) — Steve Brunton, English. Trình bày quá trình cập nhật liên hợp lặp lại khi dữ liệu đến liên tục, gắn với các hệ thống vận hành thời gian thực.
 
 ## Bài tập

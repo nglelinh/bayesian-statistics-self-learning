@@ -282,7 +282,7 @@ A prior that looks reasonable should still be challenged with a few neighboring 
 
 ## Reference videos
 
-- [Bayesian Priors Explained | Prior Modelling & Prior Predictive Checks](https://www.youtube.com/watch?v=G3ludfAUAng) — stats 4 good, English. **watch first**. Watch how a prior is stated and then checked with a prior predictive, exactly the habit the lesson wants when choosing priors for regression.
+- [Bayesian Priors Explained &#124; Prior Modelling & Prior Predictive Checks](https://www.youtube.com/watch?v=G3ludfAUAng) — stats 4 good, English. **watch first**. Watch how a prior is stated and then checked with a prior predictive, exactly the habit the lesson wants when choosing priors for regression.
 - [Keynote 2: Weakly Informative Priors -- Andrew Gelman](https://www.youtube.com/watch?v=UH6-9FU6bRg) — AISTATS 2014, English. Watch the argument for weakly informative priors, supporting the part of the lesson that takes a weakly informative prior as the starting point.
 - [Standardized variables in a simple regression](https://www.youtube.com/watch?v=RTFnrK5ZZ8E) — Jos Dornschneider-Elkink, English. Watch how the coefficient changes meaning after standardizing variables, used for the part that explains why standardization comes before setting a prior.
 

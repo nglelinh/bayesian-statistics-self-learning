@@ -314,7 +314,7 @@ $$f(\theta) = c\,\theta \quad \text{với } 0 \le \theta \le 0.5, \quad \text{v�
 
 - [Probability density and mass functions](https://www.youtube.com/watch?v=hDjcxi9p0ak) — Intelligent Systems Lab, English. **Xem trước.** Phân biệt trực quan hàm khối lượng xác suất (PMF) và hàm mật độ xác suất (PDF).
 - [Probability Distribution Functions (PMF, PDF, CDF)](https://www.youtube.com/watch?v=YXLVjCKVP7U) — zedstatistics, English. Giải thích mối liên hệ giữa PMF, PDF và hàm phân phối tích lũy (CDF) khi tính xác suất trên khoảng.
-- [Why “probability of 0” does not mean “impossible” | Probabilities of probabilities, part 2](https://www.youtube.com/watch?v=ZA4JkHKZM50) — 3Blue1Brown, English. Làm rõ vì sao xác suất tại một điểm bằng 0 với biến liên tục và vai trò của hàm mật độ.
+- [Why “probability of 0” does not mean “impossible” &#124; Probabilities of probabilities, part 2](https://www.youtube.com/watch?v=ZA4JkHKZM50) — 3Blue1Brown, English. Làm rõ vì sao xác suất tại một điểm bằng 0 với biến liên tục và vai trò của hàm mật độ.
 
 ## Bài tập
 

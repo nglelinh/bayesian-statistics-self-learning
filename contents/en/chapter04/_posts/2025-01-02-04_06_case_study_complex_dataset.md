@@ -268,7 +268,7 @@ The `diamonds` case shows a truth running through Bayesian modeling: a nice metr
 
 - [Multiple Regression, Clearly Explained!!!](https://www.youtube.com/watch?v=EkAQAi3a4js) — StatQuest with Josh Starmer, English. **watch first**. Watch that a coefficient in multiple regression only has meaning when the other variables are kept in the model, exactly the kind of many-descriptor data in the case study.
 - [What is a posterior predictive check and why is it useful?](https://www.youtube.com/watch?v=yDPJnV9vcHs) — Ben Lambert, English. Watch the posterior predictive check, supporting the lesson's argument that being able to fit a model is not a sufficient condition.
-- [Oriol Abril-Pla - Model criticism with ArviZ | Pydata London 26](https://www.youtube.com/watch?v=HHPAzNan7Uw) — PyData, English. Watch model criticism with ArviZ, used for the part of the lesson that turns sampling diagnostics and PPC into a workflow.
+- [Oriol Abril-Pla - Model criticism with ArviZ &#124; Pydata London 26](https://www.youtube.com/watch?v=HHPAzNan7Uw) — PyData, English. Watch model criticism with ArviZ, used for the part of the lesson that turns sampling diagnostics and PPC into a workflow.
 
 ## Practice questions
 

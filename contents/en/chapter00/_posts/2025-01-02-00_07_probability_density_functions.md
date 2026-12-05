@@ -308,7 +308,7 @@ Consider a narrow uniform posterior $$\theta \sim \mathrm{Uniform}(0.40,\; 0.65)
 
 - [Probability density and mass functions](https://www.youtube.com/watch?v=hDjcxi9p0ak) — Intelligent Systems Lab, English. **watch first**. Watch to separate the probability mass function from the density function, exactly the PMF vs PDF distinction the lesson places at its center.
 - [Probability Distribution Functions (PMF, PDF, CDF)](https://www.youtube.com/watch?v=YXLVjCKVP7U) — zedstatistics, English. Watch the relationship among the PMF, PDF and cumulative distribution function, supporting the part on reading probability over an interval.
-- [Why “probability of 0” does not mean “impossible” | Probabilities of probabilities, part 2](https://www.youtube.com/watch?v=ZA4JkHKZM50) — 3Blue1Brown, English. Watch why the density at a point is not the probability of that point, used when the lesson interprets the PDF of a continuous variable.
+- [Why “probability of 0” does not mean “impossible” &#124; Probabilities of probabilities, part 2](https://www.youtube.com/watch?v=ZA4JkHKZM50) — 3Blue1Brown, English. Watch why the density at a point is not the probability of that point, used when the lesson interprets the PDF of a continuous variable.
 
 ## Exercises
 

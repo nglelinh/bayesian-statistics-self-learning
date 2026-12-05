@@ -197,7 +197,7 @@ Dù mỗi thí nghiệm đều tuân thủ nghiêm ngặt $$\alpha = 0.05$$ và 
 
 - [p-values: What they are and how to interpret them](https://www.youtube.com/watch?v=vemZtEM63GY) — StatQuest with Josh Starmer, English. **xem trước**. Giải thích câu hỏi thực sự mà p-value trả lời, bổ trợ cho phần chỉ ra các hiểu lầm thường gặp trong bài.
 - [p-hacking: What it is and how to avoid it!](https://www.youtube.com/watch?v=HDCOUXE3HMM) — StatQuest with Josh Starmer, English. Phân tích cách p-hacking nảy sinh từ những lựa chọn phân tích linh hoạt quá mức, làm rõ vì sao nhiều kết quả không thể tái lập.
-- [The reproducibility crisis and other problems in science | John Ioannidis](https://www.youtube.com/watch?v=vY9mGJQFdyE) — The Institute of Art and Ideas, English. Bài nói chuyện của John Ioannidis về khủng hoảng tái lập, kết nối việc lạm dụng kiểm định với độ tin cậy của các công bố khoa học.
+- [The reproducibility crisis and other problems in science &#124; John Ioannidis](https://www.youtube.com/watch?v=vY9mGJQFdyE) — The Institute of Art and Ideas, English. Bài nói chuyện của John Ioannidis về khủng hoảng tái lập, kết nối việc lạm dụng kiểm định với độ tin cậy của các công bố khoa học.
 
 ## Câu hỏi tự luyện
 

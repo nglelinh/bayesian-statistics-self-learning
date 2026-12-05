@@ -239,7 +239,7 @@ Check the Log-Normal latency numbers: if $$\log(\text{latency}) \sim \mathcal{N}
 
 - [The Main Ideas behind Probability Distributions](https://www.youtube.com/watch?v=oI3hZJqXJuc) — StatQuest with Josh Starmer, English. **xem trước**. Watch the main ideas of a probability distribution so a distribution reads as a story about uncertainty, as this lesson asks.
 - [Random variables and probability distributions.](https://www.youtube.com/watch?v=pvkhK03aFDM) — Ben Lambert, English. Watch discrete and continuous random variables separated cleanly, supporting the lesson's choice of distribution family.
-- [Why “probability of 0” does not mean “impossible” | Probabilities of probabilities, part 2](https://www.youtube.com/watch?v=ZA4JkHKZM50) — 3Blue1Brown, English. Watch why a single point is not a substitute for the whole distribution, the reason the lesson keeps the full posterior later.
+- [Why “probability of 0” does not mean “impossible” &#124; Probabilities of probabilities, part 2](https://www.youtube.com/watch?v=ZA4JkHKZM50) — 3Blue1Brown, English. Watch why a single point is not a substitute for the whole distribution, the reason the lesson keeps the full posterior later.
 
 ## Practice questions
 

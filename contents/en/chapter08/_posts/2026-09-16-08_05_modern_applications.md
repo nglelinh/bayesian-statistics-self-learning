@@ -101,7 +101,7 @@ A bakery earns **$$c_{\text{under}} = \$6$$** profit per croissant sold (lost pr
 ## Reference videos
 
 - [#164 Bayesian Workflow, with Andrew Gelman, Aki Vehtari & Richard McElreath](https://www.youtube.com/watch?v=ysITaNRUQUU) — Learning Bayesian Statistics, English. **watch first**. Watch Andrew Gelman, Aki Vehtari and Richard McElreath discuss the Bayesian workflow, exactly how the lesson joins model checking with comparison and decision.
-- [BITESIZE | Understanding Simulation-Based Calibration, with Teemu Säilynoja](https://www.youtube.com/watch?v=EC1bvP65rjs) — Learning Bayesian Statistics, English. Watch simulation-based calibration, supporting the part of the lesson that connects posterior predictive checks with checking the inference algorithm itself.
+- [BITESIZE &#124; Understanding Simulation-Based Calibration, with Teemu Säilynoja](https://www.youtube.com/watch?v=EC1bvP65rjs) — Learning Bayesian Statistics, English. Watch simulation-based calibration, supporting the part of the lesson that connects posterior predictive checks with checking the inference algorithm itself.
 - [Uncertainty in Bayesian leave-one-out cross-validation based model comparison](https://www.youtube.com/watch?v=vLx6lUlZ0fc) — Aki Vehtari, English. Watch the uncertainty of LOO model comparison, used for the part of the lesson that does not read an ELPD difference as a hard ranking.
 
 ## Exercises

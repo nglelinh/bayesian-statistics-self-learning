@@ -217,7 +217,7 @@ Video dài khoảng 3 phút 3 giây: phân tách 10.000 người thành cây t�
 
 - [The Main Ideas behind Probability Distributions](https://www.youtube.com/watch?v=oI3hZJqXJuc) — StatQuest with Josh Starmer, English. **Xem trước.** Giúp hình dung phân phối xác suất như cách biểu diễn mức độ chắc chắn, khớp với phần mở đầu của bài.
 - [Conditional Probabilities, Clearly Explained!!!](https://www.youtube.com/watch?v=_IgyaD7vOOA) — StatQuest with Josh Starmer, English. Trình bày trực quan về xác suất có điều kiện, phép tính nền tảng để cập nhật suy luận khi có thông tin mới.
-- [Random variables | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=3v9w79NhsfI) — Khan Academy, English. Giới thiệu cách định nghĩa biến ngẫu nhiên, hỗ trợ phân biệt kết quả quan sát với đại lượng chưa biết.
+- [Random variables &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=3v9w79NhsfI) — Khan Academy, English. Giới thiệu cách định nghĩa biến ngẫu nhiên, hỗ trợ phân biệt kết quả quan sát với đại lượng chưa biết.
 
 ## Bài tập
 

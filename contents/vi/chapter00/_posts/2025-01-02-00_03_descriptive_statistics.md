@@ -229,7 +229,7 @@ Giả sử bạn thu thập 5 quan sát về thời gian phản hồi API (tính
 ## Video tham khảo
 
 - [StatQuest: Histograms, Clearly Explained](https://www.youtube.com/watch?v=qBigTkBLU6g) — StatQuest with Josh Starmer, English. **Xem trước.** Giải thích cách dùng histogram để quan sát hình dạng phân phối trước khi tóm tắt bằng số liệu.
-- [Finding mean, median, and mode | Descriptive statistics | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=k3aKKasOmIw) — Khan Academy, English. Phân biệt vai trò của trung bình, trung vị và yếu vị (mode) trong thống kê vị trí.
+- [Finding mean, median, and mode &#124; Descriptive statistics &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=k3aKKasOmIw) — Khan Academy, English. Phân biệt vai trò của trung bình, trung vị và yếu vị (mode) trong thống kê vị trí.
 - [Pearson's Correlation, Clearly Explained!!!](https://www.youtube.com/watch?v=xZ_z8KWkhXE) — StatQuest with Josh Starmer, English. Trình bày ý nghĩa và giới hạn của hệ số tương quan Pearson.
 
 ## Bài tập

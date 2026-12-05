@@ -150,8 +150,8 @@ Giả sử đo chiều cao của $$n = 36$$ sinh viên, ta thu được trung b�
 ## Video tham khảo
 
 - [Standard Deviation vs Standard Error, Clearly Explained!!!](https://www.youtube.com/watch?v=A82brFpdr9g) — StatQuest with Josh Starmer, English. **Xem trước.** Phân biệt rõ độ phân tán của dữ liệu (SD) với độ bất định của ước lượng (SE).
-- [Introduction to sampling distributions | Sampling distributions | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=z0Ry_3_qhDw) — Khan Academy, English. Giới thiệu khái niệm phân phối lấy mẫu của một thống kê khi lặp lại quy trình lấy mẫu.
-- [Standard error of the mean | Inferential statistics | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=J1twbrHel3o) — Khan Academy, English. Giải thích cách sai số chuẩn của trung bình mẫu thu nhỏ khi cỡ mẫu tăng.
+- [Introduction to sampling distributions &#124; Sampling distributions &#124; AP Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=z0Ry_3_qhDw) — Khan Academy, English. Giới thiệu khái niệm phân phối lấy mẫu của một thống kê khi lặp lại quy trình lấy mẫu.
+- [Standard error of the mean &#124; Inferential statistics &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=J1twbrHel3o) — Khan Academy, English. Giải thích cách sai số chuẩn của trung bình mẫu thu nhỏ khi cỡ mẫu tăng.
 
 ## Câu hỏi tự luyện
 

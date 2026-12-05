@@ -236,7 +236,7 @@ Hồi quy Bayes không dừng lại ở việc lấy được phân phối hậu
 
 - [What is a posterior predictive check and why is it useful?](https://www.youtube.com/watch?v=yDPJnV9vcHs) — Ben Lambert, English. **xem trước**. Giải thích bản chất của kiểm tra dự báo hậu nghiệm và lý do cần kiểm tra khả năng tái tạo dữ liệu, khớp với trọng tâm của bài.
 - [Quantile-Quantile Plots (QQ plots), Clearly Explained!!!](https://www.youtube.com/watch?v=okjYjClSjOg) — StatQuest with Josh Starmer, English. Hướng dẫn đọc biểu đồ Q–Q, hỗ trợ phần đối chiếu phân phối phần dư với giả định Chuẩn.
-- [Residual plots | Exploring bivariate numerical data | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=VamMrPZ-8fc) — Khan Academy, English. Minh họa cách dùng biểu đồ phần dư phát hiện cấu trúc còn sót, bổ trợ cho mục phân tích phần dư.
+- [Residual plots &#124; Exploring bivariate numerical data &#124; AP Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=VamMrPZ-8fc) — Khan Academy, English. Minh họa cách dùng biểu đồ phần dư phát hiện cấu trúc còn sót, bổ trợ cho mục phân tích phần dư.
 
 ## Câu hỏi tự luyện
 

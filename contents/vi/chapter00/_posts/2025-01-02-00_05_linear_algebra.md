@@ -611,9 +611,9 @@ $$\boldsymbol{\Sigma} = \begin{pmatrix} 5 & 3 \ 3 & 5 \end{pmatrix}.$$
 
 ## Video tham khảo
 
-- [Vectors | Chapter 1, Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs) — 3Blue1Brown, English. **Xem trước.** Giúp hình dung vector như đối tượng hình học trước khi dùng để biểu diễn dữ liệu và tham số.
-- [Matrix multiplication as composition | Chapter 4, Essence of linear algebra](https://www.youtube.com/watch?v=XkY2DOUCWMU) — 3Blue1Brown, English. Giải thích phép nhân ma trận như phép hợp các biến đổi tuyến tính, gắn với cách viết mô hình hồi quy.
-- [Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, English. Trình bày trực quan về trị riêng và vector riêng để hiểu cấu trúc hình học của ma trận.
+- [Vectors &#124; Chapter 1, Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs) — 3Blue1Brown, English. **Xem trước.** Giúp hình dung vector như đối tượng hình học trước khi dùng để biểu diễn dữ liệu và tham số.
+- [Matrix multiplication as composition &#124; Chapter 4, Essence of linear algebra](https://www.youtube.com/watch?v=XkY2DOUCWMU) — 3Blue1Brown, English. Giải thích phép nhân ma trận như phép hợp các biến đổi tuyến tính, gắn với cách viết mô hình hồi quy.
+- [Eigenvectors and eigenvalues &#124; Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, English. Trình bày trực quan về trị riêng và vector riêng để hiểu cấu trúc hình học của ma trận.
 
 ## Bài tập
 

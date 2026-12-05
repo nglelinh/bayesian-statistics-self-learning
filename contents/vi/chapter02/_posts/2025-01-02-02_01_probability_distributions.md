@@ -283,7 +283,7 @@ Cả hai đều có đúng trung bình $$0.500$$, nhưng độ lệch chuẩn c�
 
 - [The Main Ideas behind Probability Distributions](https://www.youtube.com/watch?v=oI3hZJqXJuc) — StatQuest with Josh Starmer, English. **xem trước**. Trình bày các ý tưởng cốt lõi của phân phối xác suất, phù hợp với mục tiêu đọc phân phối như một mô tả về độ bất định.
 - [Random variables and probability distributions.](https://www.youtube.com/watch?v=pvkhK03aFDM) — Ben Lambert, English. Phân biệt rõ biến ngẫu nhiên rời rạc và liên tục, hỗ trợ phần lựa chọn họ phân phối.
-- [Why “probability of 0” does not mean “impossible” | Probabilities of probabilities, part 2](https://www.youtube.com/watch?v=ZA4JkHKZM50) — 3Blue1Brown, English. Giải thích vì sao cần giữ toàn bộ hình dạng phân phối thay vì chỉ một điểm, gắn liền với tinh thần của thống kê Bayes.
+- [Why “probability of 0” does not mean “impossible” &#124; Probabilities of probabilities, part 2](https://www.youtube.com/watch?v=ZA4JkHKZM50) — 3Blue1Brown, English. Giải thích vì sao cần giữ toàn bộ hình dạng phân phối thay vì chỉ một điểm, gắn liền với tinh thần của thống kê Bayes.
 
 ## Câu hỏi tự luyện
 

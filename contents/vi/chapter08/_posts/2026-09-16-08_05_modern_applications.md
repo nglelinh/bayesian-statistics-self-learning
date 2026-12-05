@@ -119,7 +119,7 @@ Dù xác suất B thắng A mới là $$75\%$$, tổn thất kỳ vọng nếu c
 ## Video tham khảo
 
 - [#164 Bayesian Workflow, with Andrew Gelman, Aki Vehtari & Richard McElreath](https://www.youtube.com/watch?v=ysITaNRUQUU) — Learning Bayesian Statistics, English. **Xem trước**. Cuộc thảo luận của Andrew Gelman, Aki Vehtari và Richard McElreath về quy trình Bayes, kết nối kiểm tra mô hình với so sánh và ra quyết định.
-- [BITESIZE | Understanding Simulation-Based Calibration, with Teemu Säilynoja](https://www.youtube.com/watch?v=EC1bvP65rjs) — Learning Bayesian Statistics, English. Giải thích hiệu chuẩn dựa trên mô phỏng (SBC), bổ trợ cho phần kiểm thử thuật toán suy luận.
+- [BITESIZE &#124; Understanding Simulation-Based Calibration, with Teemu Säilynoja](https://www.youtube.com/watch?v=EC1bvP65rjs) — Learning Bayesian Statistics, English. Giải thích hiệu chuẩn dựa trên mô phỏng (SBC), bổ trợ cho phần kiểm thử thuật toán suy luận.
 - [Uncertainty in Bayesian leave-one-out cross-validation based model comparison](https://www.youtube.com/watch?v=vLx6lUlZ0fc) — Aki Vehtari, English. Phân tích độ bất định khi so sánh mô hình bằng LOO, làm rõ vì sao không nên đọc hiệu chênh ELPD như một bảng xếp hạng cứng.
 
 ## Bài tập

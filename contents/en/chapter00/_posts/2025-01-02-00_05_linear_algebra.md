@@ -602,9 +602,9 @@ $$\Sigma = \begin{pmatrix} 4 & 2 \ 2 & 5 \end{pmatrix}.$$
 
 ## Reference videos
 
-- [Vectors | Chapter 1, Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs) — 3Blue1Brown, English. **watch first**. Watch to see a vector as a geometric object, exactly the part of the lesson that gathers data and parameters into vectors.
-- [Matrix multiplication as composition | Chapter 4, Essence of linear algebra](https://www.youtube.com/watch?v=XkY2DOUCWMU) — 3Blue1Brown, English. Watch matrix multiplication as a transformation, supporting the part that writes regression as a linear operator.
-- [Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, English. Watch eigenvalues and eigenvectors, used for the eigenvalues section of the lesson when talking about the structure of a matrix.
+- [Vectors &#124; Chapter 1, Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs) — 3Blue1Brown, English. **watch first**. Watch to see a vector as a geometric object, exactly the part of the lesson that gathers data and parameters into vectors.
+- [Matrix multiplication as composition &#124; Chapter 4, Essence of linear algebra](https://www.youtube.com/watch?v=XkY2DOUCWMU) — 3Blue1Brown, English. Watch matrix multiplication as a transformation, supporting the part that writes regression as a linear operator.
+- [Eigenvectors and eigenvalues &#124; Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, English. Watch eigenvalues and eigenvectors, used for the eigenvalues section of the lesson when talking about the structure of a matrix.
 
 ## Exercises
 
