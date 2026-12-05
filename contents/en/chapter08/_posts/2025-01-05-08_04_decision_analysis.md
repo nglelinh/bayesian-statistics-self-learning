@@ -76,7 +76,7 @@ Add batches of 150 users one at a time, track π = P(p > p₀) and compare it wi
 In point estimation, the choice of mean, median, or mode is not a presentation preference but is determined by the loss:
 
 - squared loss $$L(\hat\theta,\theta)=(\hat\theta-\theta)^2$$ -> the optimum is the posterior mean,
-- absolute loss $$L(\hat\theta,\theta)=|\hat\theta-\theta|$$ -> the optimum is the posterior median,
+- absolute loss $$L(\hat\theta,\theta)=\vert \hat\theta-\theta\vert $$ -> the optimum is the posterior median,
 - 0-1 loss (discrete) -> the optimum is the posterior mode.
 
 The methodological conclusion here is: any report of a "representative point estimate" implicitly contains a view about the cost of error, whether or not we are aware of it.
@@ -154,8 +154,8 @@ Bayesian decision analysis completes the cycle of Chapter 08: PPC helps detect w
 ### Worked Numerical Example: Optimal Medical / Umbrella Decision Under Asymmetric Loss
 
 Suppose your posterior probability of a severe defect ($$D=1$$) is only **$$p = 0.20$$** (and $$P(D=0) = 0.80$$). Compare two actions with asymmetric costs:
-- **Action `Inspect`:** Fixed cost = **$\$100$** whether defective or not.
-- **Action `Ship Without Inspecting`:** Cost = **$\$0$** if clean, but **$\$1{,}000$** recall disaster if defective!
+- **Action `Inspect`:** Fixed cost = **$$\$100$$** whether defective or not.
+- **Action `Ship Without Inspecting`:** Cost = **$$\$0$$** if clean, but **$$\$1{,}000$$** recall disaster if defective!
 
 Compute exact expected posterior loss for both actions:
 - $$\mathbb{E}[L(\text{Inspect})] = 0.20(100) + 0.80(100) = \mathbf{\$100}.$$

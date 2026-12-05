@@ -291,21 +291,18 @@ Xét một hàm mật độ đơn giản trên đoạn $$[0, 0.5]$$ (ví dụ m�
 $$f(\theta) = c\,\theta \quad \text{với } 0 \le \theta \le 0.5, \quad \text{và } f(\theta) = 0 \text{ ở ngoài.}$$
 
 - **Bước 1 — Tìm hằng số chuẩn hóa $$c$$ sao cho tổng diện tích bằng 1:**
-  $$\int_0^{0.5} c\,\theta\,d\theta = c \left[\frac{\theta^2}{2}
-ight]_0^{0.5} = c \cdot \frac{0.25}{2} = \frac{c}{8} = 1 \implies c = 8.$$
+  $$\int_0^{0.5} c\,\theta\,d\theta = c \left[\frac{\theta^2}{2}\right]_0^{0.5} = c \cdot \frac{0.25}{2} = \frac{c}{8} = 1 \implies c = 8.$$
 - **Bước 2 — Kiểm tra giá trị PDF tại đỉnh $$\theta = 0.5$$:**
   $$f(0.5) = 8 \times 0.5 = 4 > 1!$$
   Điều này hoàn toàn hợp lệ: hình tam giác có đáy $$0.5$$ và chiều cao $$4$$ nên diện tích đúng bằng $$\frac{1}{2} \times 0.5 \times 4 = 1$$.
 - **Bước 3 — Tính xác suất $$\theta$$ rơi vào khoảng $$[0.25, 0.50]$$:**
-  $$P(0.25 \le \theta \le 0.50) = \int_{0.25}^{0.50} 8\theta\,d\theta = \left[4\theta^2
-ight]_{0.25}^{0.50} = 4(0.25) - 4(0.0625) = 1 - 0.25 = 0.75.$$
+  $$P(0.25 \le \theta \le 0.50) = \int_{0.25}^{0.50} 8\theta\,d\theta = \left[4\theta^2\right]_{0.25}^{0.50} = 4(0.25) - 4(0.0625) = 1 - 0.25 = 0.75.$$
 - **Bước 4 — Xấp xỉ xác suất trên khoảng hẹp $$[0.40, 0.41]$$ bằng công thức $$f(x)\Delta x$$:**
   $$f(0.405) \times 0.01 = (8 \times 0.405) \times 0.01 = 3.24 \times 0.01 = 0.0324$$ (đúng tuyệt đối vì $$f$$ tuyến tính!).
 
 **Hiểu lầm cần tránh:** Thấy $$f(\theta) = 4$$ rồi kết luận "mô hình bị lỗi vì xác suất vượt quá 1" hoặc dùng trực tiếp $$f(\theta)$$ để cộng dồn mà quên nhân với bề rộng $$\Delta \theta$$.
 
-**Kiểm tra nhanh:** Kỳ vọng của phân phối tam giác trên là $$\mathbb{E}[\theta] = \int_0^{0.5} \theta \cdot 8\theta\,d\theta = \left[\frac{8\theta^3}{3}
-ight]_0^{0.5} = \frac{8 \times 0.125}{3} = \frac{1}{3} \approx 0.333$$.
+**Kiểm tra nhanh:** Kỳ vọng của phân phối tam giác trên là $$\mathbb{E}[\theta] = \int_0^{0.5} \theta \cdot 8\theta\,d\theta = \left[\frac{8\theta^3}{3}\right]_0^{0.5} = \frac{8 \times 0.125}{3} = \frac{1}{3} \approx 0.333$$.
 
 ---
 

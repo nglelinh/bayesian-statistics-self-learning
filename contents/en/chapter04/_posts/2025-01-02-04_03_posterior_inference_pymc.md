@@ -92,7 +92,7 @@ y_i &\sim \mathcal{N}(\beta_0 + \beta_1 x_i, \sigma^2)
 $$
 
 **Problems:**
-- Three parameters ($\beta_0, \beta_1, \sigma$) must be updated **simultaneously**
+- Three parameters ($$\beta_0, \beta_1, \sigma$$) must be updated **simultaneously**
 - The priors are Normal + HalfNormal (not conjugate with the likelihood)
 - The posterior is a 3-dimensional **joint** distribution, with no simple formula
 
@@ -100,7 +100,7 @@ $$
 p(\beta_0, \beta_1, \sigma \mid D) = \frac{p(D \mid \beta_0, \beta_1, \sigma) \cdot p(\beta_0) \cdot p(\beta_1) \cdot p(\sigma)}{p(D)}
 $$
 
-With $p(D) = \int\int\int p(D \mid \beta_0, \beta_1, \sigma) \cdot p(\beta_0) \cdot p(\beta_1) \cdot p(\sigma) \, d\beta_0 \, d\beta_1 \, d\sigma$
+With $$p(D) = \int\int\int p(D \mid \beta_0, \beta_1, \sigma) \cdot p(\beta_0) \cdot p(\beta_1) \cdot p(\sigma) \, d\beta_0 \, d\beta_1 \, d\sigma$$
 
 **This integral cannot be computed by hand!**
 

@@ -22,8 +22,7 @@ Four identities do 90% of the algebraic heavy lifting in probability and Bayesia
 
 1. **Linearity of Expectation (Always True!):** $$\mathbb{E}[aX + bY + c] = a\mathbb{E}[X] + b\mathbb{E}[Y] + c$$ holds **even when $$X$$ and $$Y$$ are strongly dependent**!
 2. **Variance Scaling & Sum Law:** $$\mathrm{Var}(aX + b) = a^2\mathrm{Var}(X)$$ (constants vanish, scales square!), and for two variables: $$\mathrm{Var}(X + Y) = \mathrm{Var}(X) + \mathrm{Var}(Y) + 2\mathrm{Cov}(X, Y)$$.
-3. **Covariance & Dimensionless Correlation:** $$\mathrm{Cov}(X, Y) = \mathbb{E}[XY] - \mathbb{E}[X]\mathbb{E}[Y]$$ depends on units; dividing by $$\sigma_X\sigma_Y$$ gives correlation $$
-ho \in [-1, 1]$$.
+3. **Covariance & Dimensionless Correlation:** $$\mathrm{Cov}(X, Y) = \mathbb{E}[XY] - \mathbb{E}[X]\mathbb{E}[Y]$$ depends on units; dividing by $$\sigma_X\sigma_Y$$ gives correlation $$\rho \in [-1, 1]$$.
 4. **Law of Total Expectation & Variance (Hierarchical Bayes Engine):** $$\mathrm{Var}(Y) = \mathbb{E}[\mathrm{Var}(Y\mid\theta)] + \mathrm{Var}(\mathbb{E}[Y\mid\theta])$$ decomposes total predictive uncertainty into *within-model noise* plus *parameter uncertainty*!
 
 ---
@@ -159,8 +158,7 @@ Suppose two investments $$(X, Y)$$ have 3 equally likely market scenarios (each 
 3. **In Bayesian regression, slope $$\beta_1$$ and intercept $$\beta_0$$ are almost always negatively correlated:** Shifting the regression line up forces it to tilt flatter unless you **center** predictors ($$x_i - \bar{x}$$), which drives $$\mathrm{Cov}(\beta_0, \beta_1) \to 0$$!
 4. **Monte Carlo turns any expectation into a simple average:** Once you have $$S$$ posterior draws $$\theta^{(1)},\dots,\theta^{(S)}$$, $$\mathbb{E}[g(\theta)\mid y] \approx \frac{1}{S}\sum g(\theta^{(s)})$$ works for *any* nonlinear function $$g$$!
 
-**Quick check.** In the 3-scenario example above, what is the exact correlation $$
-ho(X, Y) = \frac{\mathrm{Cov}(X,Y)}{\sqrt{\mathrm{Var}(X)\mathrm{Var}(Y)}}$$?
+**Quick check.** In the 3-scenario example above, what is the exact correlation $$\rho(X, Y) = \frac{\mathrm{Cov}(X,Y)}{\sqrt{\mathrm{Var}(X)\mathrm{Var}(Y)}}$$?
 
 ---
 

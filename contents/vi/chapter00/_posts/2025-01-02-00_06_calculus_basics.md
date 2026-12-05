@@ -24,12 +24,9 @@ Sau bài này, bạn sẽ hiểu vai trò của đạo hàm, tích phân và t�
 
 Ba trụ cột giải tích mà mọi nhà thực hành Bayes cần nắm chắc:
 
-- **Vi phân, Gradient & Ma trận Hessian:** Gradient $$
-abla_\theta \log p(\theta \mid y)$$ chỉ hướng tăng nhanh nhất của log-posterior, giúp tìm điểm MAP. Ma trận Hessian $$\mathbf{H} = \nabla^2_\theta \log p(\theta \mid y)$$ đo độ cong tại đỉnh: đỉnh càng nhọn (độ cong âm lớn), phương sai hậu nghiệm càng nhỏ. Trong **Hamiltonian Monte Carlo (HMC / NUTS)** — động cơ mặc định của Stan và PyMC — gradient của log-posterior đóng vai trò "lực hấp dẫn" dẫn đường cho hạt chuyển động mượt mà qua không gian hàng nghìn chiều.
+- **Vi phân, Gradient & Ma trận Hessian:** Gradient $$\nabla_\theta \log p(\theta \mid y)$$ chỉ hướng tăng nhanh nhất của log-posterior, giúp tìm điểm MAP. Ma trận Hessian $$\mathbf{H} = \nabla^2_\theta \log p(\theta \mid y)$$ đo độ cong tại đỉnh: đỉnh càng nhọn (độ cong âm lớn), phương sai hậu nghiệm càng nhỏ. Trong **Hamiltonian Monte Carlo (HMC / NUTS)** — động cơ mặc định của Stan và PyMC — gradient của log-posterior đóng vai trò "lực hấp dẫn" dẫn đường cho hạt chuyển động mượt mà qua không gian hàng nghìn chiều.
 - **Tích phân & Chuẩn hóa (Marginal Likelihood / Evidence):** Mẫu số $$Z = p(y) = \int p(y \mid \theta)p(\theta)\,d\theta$$ là diện tích dưới đường cong chưa chuẩn hóa. Nếu không chuẩn hóa được bằng giải tích (như prior liên hợp), ta cần tích phân số (Grid), lấy mẫu (MCMC) hoặc cận dưới biến phân (ELBO trong Variational Inference).
-- **Biến đổi biến số & Định thức Jacobian:** Khi đổi tham số (ví dụ từ độ lệch chuẩn $$\sigma > 0$$ sang $$\phi = \log \sigma \in \mathbb{R}$$ để tối ưu không ràng buộc), mật độ xác suất phải nhân thêm $$\left\lvert \frac{d\sigma}{d\phi} 
-ight
-vert = e^\phi$$ để bảo toàn tổng xác suất bằng 1.
+- **Biến đổi biến số & Định thức Jacobian:** Khi đổi tham số (ví dụ từ độ lệch chuẩn $$\sigma > 0$$ sang $$\phi = \log \sigma \in \mathbb{R}$$ để tối ưu không ràng buộc), mật độ xác suất phải nhân thêm $$\left\lvert \frac{d\sigma}{d\phi} \right\rvert = e^\phi$$ để bảo toàn tổng xác suất bằng 1.
 
 ---
 
@@ -625,8 +622,7 @@ Hãy đọc chậm chuỗi 4 bước nối liền giải tích 1 với một cô
 2. **Giải $$g'(\theta) = 0$$ để tìm đỉnh $$\hat{\theta}_{\text{MAP}}$$:** Đây là điểm có mật độ hậu nghiệm cao nhất.
 3. **Tính đạo hàm bậc hai $$g''(\hat{\theta}_{\text{MAP}})$$ để đo độ cong:** Vì là cực đại nên $$g''(\hat{\theta}_{\text{MAP}}) < 0$$.
 4. **Khai triển Taylor bậc 2 quanh đỉnh:** $$g(\theta) \approx g(\hat{\theta}) + \frac{1}{2} g''(\hat{\theta})(\theta - \hat{\theta})^2$$. So sánh với log mật độ Chuẩn $$-\frac{(\theta - \mu)^2}{2\sigma^2}$$, ta lập tức thu được xấp xỉ hậu nghiệm:
-   $$\theta \mid y \approx \mathcal{N}\!\left(\hat{\theta}_{\text{MAP}},\; \frac{-1}{g''(\hat{\theta}_{\text{MAP}})}
-ight).$$
+   $$\theta \mid y \approx \mathcal{N}\!\left(\hat{\theta}_{\text{MAP}},\; \frac{-1}{g''(\hat{\theta}_{\text{MAP}})}\right).$$
 
 ### Ví dụ tính toán làm từng bước: Tìm MAP và phương sai xấp xỉ Laplace cho mô hình Beta–Binomial
 

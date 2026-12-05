@@ -23,7 +23,7 @@ Four insights connect Gosset’s 1908 brewery discovery directly to modern Bayes
 1. **The Price of Unknown $$\sigma$$:** Replacing known $$\sigma$$ with noisy sample $$S$$ in $$T = \frac{\bar{X}-\mu}{S/\sqrt{n}}$$ injects extra variability into the denominator, producing heavier tails governed by **degrees of freedom $$\nu = n - 1$$**.
 2. **Convergence to Normal as $$\nu \to \infty$$:** At $$\nu = 3$$, the 95% critical value is $$3.182$$ (far wider than $$1.960$$); by $$\nu = 30$$ it shrinks to $$2.042$$; as $$\nu\to\infty$$, $$t_\nu \to \mathcal{N}(0,1)$$.
 3. **Exact Bayesian Appearance (Marginalizing $$\sigma^2$$):** In a Bayesian Normal model with unknown mean $$\mu$$ *and* unknown variance $$\sigma^2$$, integrating out $$\sigma^2$$ yields an exact **Student-$$t$$ posterior** for $$\mu$$!
-4. **Heavy-Tailed Robustness:** Because Student-$$t$$ (with small $$\nu$, say $$\nu = 3\text{–}5$$) assigns much higher probability to extreme values than a Gaussian, using a Student-$$t$$ likelihood in Bayesian regression makes your posterior nearly immune to wild outliers!
+4. **Heavy-Tailed Robustness:** Because Student-$$t$$ (with small $$\nu$$, say $$\nu = 3\text{–}5$$) assigns much higher probability to extreme values than a Gaussian, using a Student-$$t$$ likelihood in Bayesian regression makes your posterior nearly immune to wild outliers!
 
 ---
 
@@ -59,7 +59,7 @@ Here, $$\bar{x}$$ is the sample mean, $$\mu_0$$ is the hypothesized value, usual
 
 The t-value measures the **number of standard errors** by which the sample mean is away from the hypothesized value:
 
-If **$$|t|$$ is large**, the sample mean is a considerable number of standard errors away from $$\mu_0$$, and that creates evidence against $$H_0$$; conversely, if **$$|t|$$ is small**, the sample mean lies close to $$\mu_0$$ so the data has not created much weight against the null hypothesis.
+If **$$\vert t\vert $$ is large**, the sample mean is a considerable number of standard errors away from $$\mu_0$$, and that creates evidence against $$H_0$$; conversely, if **$$\vert t\vert $$ is small**, the sample mean lies close to $$\mu_0$$ so the data has not created much weight against the null hypothesis.
 
 *How to read the figure: The four figures below separate each level of extremeness of the t-value so you can clearly see how the p-value changes.*
 

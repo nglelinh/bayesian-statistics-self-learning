@@ -570,7 +570,7 @@ print(f"\nR² = {r_squared:.4f}")
 | Phép toán | Ký hiệu | Công thức |
 |-----------|---------|-----------|
 | Tích vô hướng (Dot product) | $$\mathbf{x} \cdot \mathbf{y}$$ | $$\sum_{i=1}^{n} x_i y_i$$ |
-| Chuẩn (Norm) | $$\|\mathbf{x}\|$$ | $$\sqrt{\sum_{i=1}^{n} x_i^2}$$ |
+| Chuẩn (Norm) | $$\vert \mathbf{x}\vert $$ | $$\sqrt{\sum_{i=1}^{n} x_i^2}$$ |
 | Nhân ma trận | $$\mathbf{AB}$$ | $$c_{ij} = \sum_{k} a_{ik}b_{kj}$$ |
 | Chuyển vị (Transpose) | $$\mathbf{A}^T$$ | $$(\mathbf{A}^T)_{ij} = a_{ji}$$ |
 | Nghịch đảo (Inverse) | $$\mathbf{A}^{-1}$$ | $$\mathbf{AA}^{-1} = \mathbf{I}$$ |
@@ -598,8 +598,7 @@ $$\boldsymbol{\Sigma} = \begin{pmatrix} 5 & 3 \ 3 & 5 \end{pmatrix}.$$
   - Với $$\lambda_1 = 8$$: $$(-3)v_1 + 3v_2 = 0 \implies \mathbf{u}_1 = \frac{1}{\sqrt{2}}\begin{pmatrix}1 \ 1\end{pmatrix}$$. Độ lệch chuẩn dọc trục chéo này là $$\sqrt{8} \approx 2.83$$.
   - Với $$\lambda_2 = 2$$: $$3v_1 + 3v_2 = 0 \implies \mathbf{u}_2 = \frac{1}{\sqrt{2}}\begin{pmatrix}1 \ -1\end{pmatrix}$$. Độ lệch chuẩn dọc trục vuông góc chỉ là $$\sqrt{2} \approx 1.41$$.
 - **Bước 3 — Tính hệ số tương quan để đối chiếu:**
-  $$
-ho = \frac{\Sigma_{12}}{\sqrt{\Sigma_{11}\Sigma_{22}}} = \frac{3}{\sqrt{5 \times 5}} = \frac{3}{5} = 0.60.$$
+  $$\rho = \frac{\Sigma_{12}}{\sqrt{\Sigma_{11}\Sigma_{22}}} = \frac{3}{\sqrt{5 \times 5}} = \frac{3}{5} = 0.60.$$
   Đám mây hậu nghiệm nghiêng $$45^\circ$$, dài gấp $$\sqrt{8/2} = 2$$ lần bề ngang.
 
 **Hiểu lầm cần tránh:** Tính nghịch đảo tường minh `np.linalg.inv(A) @ b` trong mã thực tế; cách chuẩn về mặt số học là giải hệ tuyến tính `np.linalg.solve(A, b)` hoặc phân rã Cholesky để tránh khuếch đại sai số làm tròn.

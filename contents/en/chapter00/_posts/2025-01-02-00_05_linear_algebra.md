@@ -563,7 +563,7 @@ print(f"\nR² = {r_squared:.4f}")
 | Operation | Notation | Formula |
 |-----------|---------|-----------|
 | Dot product | $$\mathbf{x} \cdot \mathbf{y}$$ | $$\sum_{i=1}^{n} x_i y_i$$ |
-| Norm | $$\|\mathbf{x}\|$$ | $$\sqrt{\sum_{i=1}^{n} x_i^2}$$ |
+| Norm | $$\vert \mathbf{x}\vert $$ | $$\sqrt{\sum_{i=1}^{n} x_i^2}$$ |
 | Matrix multiplication | $$\mathbf{AB}$$ | $$c_{ij} = \sum_{k} a_{ik}b_{kj}$$ |
 | Transpose | $$\mathbf{A}^T$$ | $$(\mathbf{A}^T)_{ij} = a_{ji}$$ |
 | Inverse | $$\mathbf{A}^{-1}$$ | $$\mathbf{AA}^{-1} = \mathbf{I}$$ |
@@ -579,8 +579,7 @@ Suppose a 2-parameter posterior has covariance matrix:
 $$\Sigma = \begin{pmatrix} 4 & 2 \ 2 & 5 \end{pmatrix}.$$
 
 1. **Check correlation & positive definiteness:**
-   - Standard deviations: $$\sigma_1 = \sqrt{4} = 2$$, $$\sigma_2 = \sqrt{5} \approx 2.236$$; correlation $$
-ho = \frac{2}{2\sqrt{5}} \approx 0.447$$.
+   - Standard deviations: $$\sigma_1 = \sqrt{4} = 2$$, $$\sigma_2 = \sqrt{5} \approx 2.236$$; correlation $$\rho = \frac{2}{2\sqrt{5}} \approx 0.447$$.
    - Determinant: $$\det(\Sigma) = 4(5) - 2^2 = 16 > 0$$ and trace $$4+5=9 > 0$$ $$\implies$$ strictly positive definite!
 2. **Compute its lower-triangular Cholesky factor $$L$$ ($$\Sigma = L L^T$$) by hand:**
    - $$L_{11} = \sqrt{4} = 2$$.

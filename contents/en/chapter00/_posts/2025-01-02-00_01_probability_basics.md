@@ -186,14 +186,12 @@ As you progress through this course, you will see that every Bayesian tool, from
 
 ### Worked Numerical Example: Solving the Rare-Disease Screening Paradox by Hand
 
-Consider a population of $$10{,}000$$ people with disease prevalence $$P(D) = 0.01$$ ($$100$$ sick, $$9{,}900$$ healthy), test sensitivity $$P(+\mid D) = 0.99$$, and false-positive rate $$P(+\mid 
-eg D) = 0.05$$:
+Consider a population of $$10{,}000$$ people with disease prevalence $$P(D) = 0.01$$ ($$100$$ sick, $$9{,}900$$ healthy), test sensitivity $$P(+\mid D) = 0.99$$, and false-positive rate $$P(+\mid \neg D) = 0.05$$:
 
 | Group | Population Count | Positive Test (`+`) | Negative Test (`-`) |
 | :--- | :--- | :--- | :--- |
 | **Has Disease ($$D$$)** | $$100$$ | $$100 \times 0.99 = \mathbf{99}$$ | $$1$$ |
-| **Healthy ($$
-eg D$$)** | $$9{,}900$$ | $$9{,}900 \times 0.05 = \mathbf{495}$$ | $$9{,}405$$ |
+| **Healthy ($$\neg D$$)** | $$9{,}900$$ | $$9{,}900 \times 0.05 = \mathbf{495}$$ | $$9{,}405$$ |
 | **Total** | $$10{,}000$$ | **$$594$$** | $$9{,}406$$ |
 
 Read the exact conditional probability straight off the `+` column:

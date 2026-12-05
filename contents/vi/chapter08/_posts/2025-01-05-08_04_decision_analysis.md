@@ -78,7 +78,7 @@ Thêm từng lô 150 người dùng, theo dõi $$\pi = P(p > p_0)$$ và so sánh
 Trong bài toán ước lượng điểm, việc chọn trung bình (mean), trung vị (median) hay mốt (mode) không phải là sở thích trình bày, mà xuất phát trực tiếp từ hàm mất mát được giả định:
 
 - Mất mát bình phương $$L(\hat\theta,\theta)=(\hat\theta-\theta)^2$$ → tối ưu là trung bình hậu nghiệm (posterior mean),
-- Mất mát trị tuyệt đối $$L(\hat\theta,\theta)=|\hat\theta-\theta|$$ → tối ưu là trung vị hậu nghiệm (posterior median),
+- Mất mát trị tuyệt đối $$L(\hat\theta,\theta)=\vert \hat\theta-\theta\vert $$ → tối ưu là trung vị hậu nghiệm (posterior median),
 - Mất mát 0–1 (rời rạc) → tối ưu là mốt hậu nghiệm (posterior mode).
 
 Như vậy, mọi báo cáo dưới dạng một "ước lượng điểm đại diện" đều ngầm mang theo một giả định về chi phí sai số, dù người phân tích có nêu rõ hay không.

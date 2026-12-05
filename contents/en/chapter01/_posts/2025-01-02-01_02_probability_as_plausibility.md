@@ -181,8 +181,8 @@ Neither side is completely wrong and the other completely right in every situati
 
 Suppose a forecaster violates the sum rule by assigning $$P(\text{Rain}) = 0.60$$ and $$P(\text{No Rain}) = 0.60$$ (summing to $$1.20 > 1$$). That means they think $0.60 is a fair price to buy a ticket paying $1.00 if Rain occurs, *and* $0.60 is a fair price for a ticket paying $1.00 if No Rain occurs!
 - **Bookmaker sells both tickets** to the forecaster for $$0.60 + 0.60 = \mathbf{\$1.20}$$.
-- **If it rains:** Forecaster collects $\$1.00$ $$\implies$$ **net loss of $-\$0.20$**.
-- **If it stays dry:** Forecaster collects $\$1.00$ $$\implies$$ **net loss of $-\$0.20$**.
+- **If it rains:** Forecaster collects $$\$1.00$$ $$\implies$$ **net loss of $$-\$0.20$$**.
+- **If it stays dry:** Forecaster collects $$\$1.00$$ $$\implies$$ **net loss of $$-\$0.20$$**.
 
 The forecaster loses money with **100% certainty**! Coherence forces probabilities of mutually exclusive exhaustive events to sum to exactly $$1.00$$—and forces belief updates to obey Bayes’ theorem!
 

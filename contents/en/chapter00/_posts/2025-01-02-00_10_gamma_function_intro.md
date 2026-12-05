@@ -139,16 +139,12 @@ print(gammaln(100))  # log(Gamma(100))
 
 **Part A — Stepping down a half-integer:**
 Using $$\Gamma(z+1) = z\Gamma(z)$$ and $$\Gamma(1/2) = \sqrt{\pi} \approx 1.7725$$:
-$$\Gamma\!\left(\frac{5}{2}
-ight) = \frac{3}{2}\,\Gamma\!\left(\frac{3}{2}
-ight) = \frac{3}{2}\cdot\frac{1}{2}\,\Gamma\!\left(\frac{1}{2}
-ight) = \frac{3}{4}\sqrt{\pi} \approx \mathbf{1.3293}.$$
+$$\Gamma\!\left(\frac{5}{2}\right) = \frac{3}{2}\,\Gamma\!\left(\frac{3}{2}\right) = \frac{3}{2}\cdot\frac{1}{2}\,\Gamma\!\left(\frac{1}{2}\right) = \frac{3}{4}\sqrt{\pi} \approx \mathbf{1.3293}.$$
 
 **Part B — Exact normalizing constant of $$\mathrm{Beta}(\alpha=2,\; \beta=3)$$:**
 $$B(2, 3) = \frac{\Gamma(2)\,\Gamma(3)}{\Gamma(2+3)} = \frac{1!\cdot 2!}{4!} = \frac{1 \times 2}{24} = \frac{1}{12}.$$
 Therefore the exact PDF of $$\mathrm{Beta}(2, 3)$$ is $$f(p) = 12\,p(1-p)^2$$ on $$[0,1]$$! Verify by direct integration:
-$$\int_0^1 12(p - 2p^2 + p^3)\,dp = 12\!\left(\frac{1}{2} - \frac{2}{3} + \frac{1}{4}
-ight) = 12\cdot\frac{1}{12} = \mathbf{1}$$ — exact!
+$$\int_0^1 12(p - 2p^2 + p^3)\,dp = 12\!\left(\frac{1}{2} - \frac{2}{3} + \frac{1}{4}\right) = 12\cdot\frac{1}{12} = \mathbf{1}$$ — exact!
 
 ### Explanation: Four Practical Takeaways on the Gamma Function
 

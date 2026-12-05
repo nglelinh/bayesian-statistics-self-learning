@@ -21,8 +21,7 @@ This lesson builds crystal-clear intuition for LLN and CLT—not just for real-w
 Four concepts connect classical limit theorems directly to modern Bayesian computation:
 
 1. **Law of Large Numbers (LLN):** As independent draws $$S \to \infty$$, the sample mean $$\bar{X}_S = \frac{1}{S}\sum_{s=1}^S X^{(s)}$$ converges to $$\mu = \mathbb{E}[X]$$—guaranteeing that Monte Carlo expectations are consistent.
-2. **Central Limit Theorem (CLT) & Monte Carlo Standard Error (MCSE):** For large $$S$$, $$\bar{X}_S \approx \mathcal{N}\!\left(\mu,\; \frac{\sigma^2}{S}
-ight)$$, so the Monte Carlo standard error is $$\mathrm{MCSE} = \frac{\sigma}{\sqrt{S}}$$!
+2. **Central Limit Theorem (CLT) & Monte Carlo Standard Error (MCSE):** For large $$S$$, $$\bar{X}_S \approx \mathcal{N}\!\left(\mu,\; \frac{\sigma^2}{S}\right)$$, so the Monte Carlo standard error is $$\mathrm{MCSE} = \frac{\sigma}{\sqrt{S}}$$!
 3. **The 100× Cost of One Extra Decimal Digit:** Because error shrinks like $$1/\sqrt{S}$$, cutting MCSE by $$10\times$$ requires **$$100\times$$ as many samples**—explaining why efficient HMC/NUTS samplers beat crude random-walk samplers by orders of magnitude.
 4. **Effective Sample Size (ESS) for Correlated MCMC Draws:** When draws are positively autocorrelated (as in MCMC), replace raw $$S$$ with the **Effective Sample Size $$S_{\text{eff}}$$** in $$\mathrm{MCSE} = \sigma / \sqrt{S_{\text{eff}}}$$!
 
