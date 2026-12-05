@@ -38,7 +38,7 @@ For the discrete case, we wrote $$p(x)=P(X=x)$$; for the continuous case, we wro
 
 That is a one-dimensional view. Now we extend to two dimensions (and in general, many dimensions): from $$p(x)$$ or $$f(x)$$ to $$p(x,y)$$ or $$f(x,y)$$. So joint distributions are not a separate idea; they are a **direct multivariable extension of distribution functions**.
 
-![Extension from one variable to multiple variables](/bayesian-statistics-self-learning/img/chapter_img/chapter00/joint_distribution_marginalization.png)
+![Extension from one variable to multiple variables]({{ site.baseurl }}/img/chapter_img/chapter00/joint_distribution_marginalization.png)
 *Figure 1: Extension from a one-variable distribution to a two-variable joint distribution. Center: joint density $$f(x,y)$$. Top/right: marginals obtained by integrating along the other axis. The dashed horizontal slice illustrates a conditional distribution.*
 
 In practice, we usually care about several variables at once. For example:
