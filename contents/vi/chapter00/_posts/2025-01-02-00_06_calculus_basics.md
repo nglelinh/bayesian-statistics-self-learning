@@ -119,6 +119,7 @@ print(f"  Số: {numerical:.10f}")
 | $$\sin(x)$$ | $$\cos(x)$$ |
 | $$\cos(x)$$ | $$-\sin(x)$$ |
 
+<div class="textbook-statement" markdown="1">
 **Quy tắc tổng**: $$(f + g)' = f' + g'$$
 
 **Quy tắc tích**: $$(fg)' = f'g + fg'$$
@@ -126,6 +127,7 @@ print(f"  Số: {numerical:.10f}")
 **Quy tắc thương**: $$\left(\frac{f}{g}\right)' = \frac{f'g - fg'}{g^2}$$
 
 **Quy tắc hàm hợp (Chain rule)**: $$(f(g(x)))' = f'(g(x)) \cdot g'(x)$$
+</div>
 
 ```python
 # Ví dụ: f(x) = (x² + 1)³

@@ -93,13 +93,17 @@ When $$f(x)$$ is high at a point $$x$$, it means probability is "concentrated" a
 
 ### 2.3. Properties of the PDF
 
+<div class="textbook-statement" markdown="1">
 **Property 1: Non-negativity**: $$f(x) \geq 0$$ for all $$x$$
+</div>
 
 A probability density is never negative. This makes sense because a negative density would lead to negative probability (when integrated), which is meaningless.
 
+<div class="textbook-statement" markdown="1">
 **Property 2: The integral equals 1**: 
 
 $$\int_{-\infty}^{\infty} f(x) \, dx = 1$$
+</div>
 
 The total area under the whole PDF curve must equal 1, because the total probability of all possible outcomes must equal 1.
 

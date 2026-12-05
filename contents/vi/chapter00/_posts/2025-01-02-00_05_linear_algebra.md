@@ -219,10 +219,12 @@ print(f"||w|| = {norm_w:.2f}")
 print(f"Góc giữa v và w: {theta_deg:.2f}°")
 ```
 
+<div class="textbook-statement" markdown="1">
 **Tính chất quan trọng**:
 - Nếu $$\mathbf{x} \cdot \mathbf{y} = 0$$: hai vector vuông góc (orthogonal).
 - Nếu $$\mathbf{x} \cdot \mathbf{y} > 0$$: góc giữa hai vector là góc nhọn.
 - Nếu $$\mathbf{x} \cdot \mathbf{y} < 0$$: góc giữa hai vector là góc tù.
+</div>
 
 #### Độ dài (Norm)
 

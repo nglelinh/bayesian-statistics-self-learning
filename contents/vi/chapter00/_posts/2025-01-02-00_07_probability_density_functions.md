@@ -96,17 +96,21 @@ Tương tự, mật độ xác suất $$f(x)$$ cho biết xác suất tập trun
 
 ### 2.3. Tính chất của PDF
 
+<div class="textbook-statement" markdown="1">
 **Tính chất 1: Không âm.** $$f(x) \geq 0$$ với mọi $$x$$, vì mật độ âm sẽ dẫn đến xác suất âm khi lấy tích phân.
 
 **Tính chất 2: Tích phân toàn phần bằng 1.**
 
 $$\int_{-\infty}^{\infty} f(x) \, dx = 1$$
+</div>
 
 Tổng diện tích dưới toàn bộ đường cong mật độ bằng 1, tương ứng tổng xác suất của không gian mẫu.
 
+<div class="textbook-statement" markdown="1">
 **Tính chất 3: $$f(x)$$ có thể lớn hơn 1.**
 
 Vì $$f(x)$$ là mật độ chứ không phải xác suất, nó hoàn toàn có thể vượt quá 1 miễn là tổng diện tích dưới đường cong vẫn bằng 1.
+</div>
 
 Ví dụ đầu tiên là một phân phối chuẩn rất hẹp: khi độ lệch chuẩn đủ nhỏ, đỉnh đường cong vượt trên 1 nhưng diện tích toàn phần vẫn bằng 1.
 
