@@ -132,6 +132,6 @@ Một sàn thương mại điện tử dùng GLM hai phần để ước lượn
 - Gelman et al. *Bayesian Data Analysis* (3rd ed.), Ch. 16.
 - Kruschke, J. K. *Doing Bayesian Data Analysis* (2nd ed.), Ch. 21–22.
 - Grinsztajn, L., Oyallon, E., & Varoquaux, G. (2022). Why do tree-based models still outperform deep learning on typical tabular data? *NeurIPS*.
-- Google. (2024). *Meridian*: Bayesian marketing mix modeling. [Bayesian inference](https://developers.google.com/meridian/docs/causal-inference/bayesian-inference); [GitHub](https://github.com/google/meridian).
+- Google. (2024). *Meridian*: Bayesian marketing mix modeling. [Bayesian inference](https://developers.google.com/meridian/docs/causal-inference/bayesian-inference); GitHub.
 - [Stan User’s Guide, GLM chapters](https://mc-stan.org/docs/stan-users-guide/index.html).
 - [PyMC GLM examples](https://www.pymc.io/projects/docs/en/stable/learn/core_notebooks/GLM_linear.html).
