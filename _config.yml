@@ -35,8 +35,7 @@ t:
     optional: "Tùy chọn"
 # About/contact
 author:
-  name:              Your Name
-  email:             your.email@example.com
+  name:              Nguyễn Lê Linh
 
 # Gems
 plugins:
