@@ -32,7 +32,7 @@ Khóa tự học thống kê Bayes bằng tiếng Việt, dựa trên giáo trì
 - **Chương 9.** [Mô hình phân cấp]({{ site.baseurl }}/contents/vi/chapter09/): gộp một phần và hiệu ứng co, hệ số chặn và hệ số góc biến thiên, prior LKJ.
 - **Chương 10.** [Mô hình Bayes nâng cao]({{ site.baseurl }}/contents/vi/chapter10/): quá trình Gauss, mô hình hỗn hợp, chuỗi thời gian và bộ lọc Kalman.
 - **Chương 11.** [Ứng dụng Bayes hiện đại]({{ site.baseurl }}/contents/vi/chapter11/): A/B test Bayes và Thompson sampling, tối ưu hóa Bayes, mạng Bayes.
-- **Chương 12.** [Labs thực hành]({{ site.baseurl }}/contents/vi/chapter12/): các bài lab làm trên máy, từ quy tắc Bayes đến mô hình đầy đủ.
+- **Chương 12.** [Labs thực hành]({{ site.baseurl }}/vi/chapter12/): các bài lab làm trên máy, từ quy tắc Bayes đến mô hình đầy đủ.
 
 ## Tài liệu
 
