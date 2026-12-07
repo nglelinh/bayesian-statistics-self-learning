@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 9.2: Varying Intercepts Models"
 chapter: '09'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

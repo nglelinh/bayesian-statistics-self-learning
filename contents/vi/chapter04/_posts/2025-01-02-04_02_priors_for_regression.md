@@ -3,7 +3,6 @@ layout: post
 title: "Bài 4.2: Priors for Regression - Chọn Prior có Nguyên tắc"
 chapter: '04'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter04

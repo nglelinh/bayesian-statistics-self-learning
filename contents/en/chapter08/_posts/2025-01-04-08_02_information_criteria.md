@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 8.2: Information Criteria - WAIC and LOO"
 chapter: '08'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

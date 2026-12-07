@@ -3,7 +3,6 @@ layout: post
 title: introduction
 chapter: home
 order: 3
-owner: Nguyen Le Linh
 ---
 
 ## Cách học

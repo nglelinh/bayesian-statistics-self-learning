@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 4.5: Case Study Model Checking & Prediction - A Full Workflow on One Dataset"
 chapter: '04'
 order: 6
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

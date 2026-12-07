@@ -3,7 +3,6 @@ layout: post
 title: "Bài 4.1: Bayesian Linear Regression - Mô hình Sinh dữ liệu"
 chapter: '04'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter04

@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 10.1: Gaussian Processes & Covariance Kernels"
 chapter: '10'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter10

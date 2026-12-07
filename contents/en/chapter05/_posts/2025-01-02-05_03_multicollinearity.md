@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 5.3: Multicollinearity - When Predictors Are Correlated"
 chapter: '05'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter05

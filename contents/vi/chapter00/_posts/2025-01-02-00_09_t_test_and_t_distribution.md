@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.12: T-test và Phân phối T"
 chapter: '00'
 order: 12
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

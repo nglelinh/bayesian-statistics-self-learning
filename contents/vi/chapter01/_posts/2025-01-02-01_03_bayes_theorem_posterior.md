@@ -3,7 +3,6 @@ layout: post
 title: "Bài 1.3: Định lý Bayes - Công cụ Cập nhật Niềm tin"
 chapter: '01'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

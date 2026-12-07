@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 6.4: Modern Applications of Bayesian GLMs"
 chapter: '06'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

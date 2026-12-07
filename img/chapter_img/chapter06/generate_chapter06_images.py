@@ -13,7 +13,6 @@ Hình ảnh:
 3. link_functions_comparison.png - Identity, Logit, Log links
 4. model_evaluation_glm.png - ROC, Confusion matrix, Residuals
 
-Tác giả: Nguyen Le Linh
 Ngày: 11/01/2026
 """
 

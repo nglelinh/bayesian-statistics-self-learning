@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 7.2: Bias-Variance Tradeoff - The Core of Model Selection"
 chapter: '07'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

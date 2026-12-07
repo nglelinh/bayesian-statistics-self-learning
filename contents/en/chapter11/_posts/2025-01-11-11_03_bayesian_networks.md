@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 11.3: Bayesian Networks & Belief Propagation"
 chapter: '11'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter11

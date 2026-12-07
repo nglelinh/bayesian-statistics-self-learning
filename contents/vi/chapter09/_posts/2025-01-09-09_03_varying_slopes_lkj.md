@@ -3,7 +3,6 @@ layout: post
 title: "Bài 9.3: Hệ số góc Biến thiên & Prior LKJ cho Tương quan"
 chapter: '09'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

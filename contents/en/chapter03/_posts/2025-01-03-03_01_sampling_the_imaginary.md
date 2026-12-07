@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 3.1: Sampling the Imaginary & Credible Intervals (HDI vs. ETI)"
 chapter: '03'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter03

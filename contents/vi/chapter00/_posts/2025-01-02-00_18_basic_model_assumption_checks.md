@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.20: Kiểm tra giả định mô hình cơ bản"
 chapter: '00'
 order: 20
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

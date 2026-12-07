@@ -3,7 +3,6 @@ layout: post
 title: "Bài 1.2: Xác suất như Độ hợp lý - Nền tảng Triết học của Bayesian"
 chapter: '01'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

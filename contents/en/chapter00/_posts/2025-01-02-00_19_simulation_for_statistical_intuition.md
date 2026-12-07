@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.21: Simulation to Test Statistical Intuition"
 chapter: '00'
 order: 21
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

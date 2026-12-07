@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.12: The T-test and the T Distribution"
 chapter: '00'
 order: 12
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

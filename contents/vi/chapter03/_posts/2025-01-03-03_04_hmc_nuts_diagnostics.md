@@ -3,7 +3,6 @@ layout: post
 title: "Bài 3.4: Hamiltonian Monte Carlo (HMC/NUTS) & Chẩn đoán Hội tụ"
 chapter: '03'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

@@ -3,7 +3,6 @@ layout: post
 title: "Bài 7.3: Feature Selection - Chọn Predictors Quan trọng"
 chapter: '07'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

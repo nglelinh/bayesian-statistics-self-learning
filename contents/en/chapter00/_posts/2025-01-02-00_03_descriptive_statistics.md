@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.6: Descriptive Statistics - The First Language of Data"
 chapter: '00'
 order: 6
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 8.5: Modern Applications of Model Checking and Bayesian Decision-Making"
 chapter: '08'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

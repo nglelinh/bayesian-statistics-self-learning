@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 2.5: Conjugate Priors and the Algebra of Bayesian Updating"
 chapter: '02'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

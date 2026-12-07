@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 4.7: Modern MCMC — NUTS, HMC and Bayesian Regression in Practice"
 chapter: '04'
 order: 8
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

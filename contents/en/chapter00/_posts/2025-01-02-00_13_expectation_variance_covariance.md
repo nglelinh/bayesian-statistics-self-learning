@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.15: Expectation, Variance, and Covariance"
 chapter: '00'
 order: 15
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

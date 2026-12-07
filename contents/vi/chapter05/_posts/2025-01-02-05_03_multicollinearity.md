@@ -3,7 +3,6 @@ layout: post
 title: "Bài 5.3: Multicollinearity - Khi Predictors Tương quan"
 chapter: '05'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

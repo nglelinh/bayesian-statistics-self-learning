@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 6.3: Model Evaluation for GLMs"
 chapter: '06'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

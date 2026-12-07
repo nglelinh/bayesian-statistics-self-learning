@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 1.5: Modern Applications of Bayes' Theorem in Computer Science"
 chapter: '01'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

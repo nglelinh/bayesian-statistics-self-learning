@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 2.7: Modern Applications of Conjugate Updating and Empirical Bayes"
 chapter: '02'
 order: 7
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

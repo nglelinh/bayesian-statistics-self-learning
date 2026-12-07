@@ -14,7 +14,6 @@ Hình ảnh:
 5. prior_selection.png - Weakly informative priors
 6. prior_predictive_check.png - Prior predictive distributions
 
-Tác giả: Nguyen Le Linh
 Ngày: 11/01/2026
 """
 

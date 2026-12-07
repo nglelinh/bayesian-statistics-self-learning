@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.11: P-values and Hypothesis Testing"
 chapter: '00'
 order: 11
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

@@ -3,7 +3,6 @@ layout: post
 title: "Bài 11.4: Học sâu Bayes & Lượng hóa Bất định (BNN, MC Dropout, Deep Ensembles)"
 chapter: '11'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter11

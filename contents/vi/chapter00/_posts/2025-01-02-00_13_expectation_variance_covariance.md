@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.15: Kỳ vọng, Phương sai, và Hiệp phương sai"
 chapter: '00'
 order: 15
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

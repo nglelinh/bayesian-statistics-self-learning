@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 4.3: Posterior Inference with PyMC - From Theory to Practice"
 chapter: '04'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

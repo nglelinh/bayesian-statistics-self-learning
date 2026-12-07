@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 10.3: Bayesian Time Series, State-Space Models & Kalman Filter"
 chapter: '10'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter10

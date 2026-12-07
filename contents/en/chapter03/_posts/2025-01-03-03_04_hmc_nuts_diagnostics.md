@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 3.4: Hamiltonian Monte Carlo (HMC/NUTS) & Convergence Diagnostics"
 chapter: '03'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter03

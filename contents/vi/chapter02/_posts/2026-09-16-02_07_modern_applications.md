@@ -3,7 +3,6 @@ layout: post
 title: "Bài 2.7: Ứng dụng hiện đại của prior liên hợp và cập nhật Bayes"
 chapter: '02'
 order: 7
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

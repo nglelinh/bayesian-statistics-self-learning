@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.8: Đại số Tuyến tính Cơ bản"
 chapter: '00'
 order: 8
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

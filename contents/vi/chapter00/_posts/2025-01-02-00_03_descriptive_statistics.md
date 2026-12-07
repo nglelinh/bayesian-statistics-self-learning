@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.6: Thống kê Mô tả - Ngôn ngữ Đầu tiên của Dữ liệu"
 chapter: '00'
 order: 6
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

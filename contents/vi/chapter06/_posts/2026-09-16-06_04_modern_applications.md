@@ -3,7 +3,6 @@ layout: post
 title: "Bài 6.4: Ứng dụng hiện đại của GLM Bayes"
 chapter: '06'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.20: Modern Applications of Foundational Probability in Data Science"
 chapter: '00'
 order: 22
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

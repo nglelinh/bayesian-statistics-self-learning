@@ -175,7 +175,6 @@ jupyter notebook Chapter01_Bayesian_Inference_Exercises.ipynb
 
 ## 📧 Support
 
-- **Giảng viên**: [Your email]
 - **Discussion forum**: [Link]
 - **Office hours**: [Schedule]
 

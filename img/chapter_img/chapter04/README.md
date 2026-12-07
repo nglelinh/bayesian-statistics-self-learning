@@ -108,6 +108,5 @@ python3 generate_chapter04_images.py
 
 ---
 
-**Tác giả**: Nguyen Le Linh  
 **Ngày tạo**: 11/01/2026  
 **Chapter**: 04 - Linear Regression

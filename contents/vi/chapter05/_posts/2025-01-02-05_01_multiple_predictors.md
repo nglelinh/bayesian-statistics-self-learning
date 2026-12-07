@@ -3,7 +3,6 @@ layout: post
 title: "Bài 5.1: Multiple Regression - Từ Một đến Nhiều Predictors"
 chapter: '05'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

@@ -3,7 +3,6 @@ layout: post
 title: "Bài 1.5: Ứng dụng hiện đại của định lý Bayes trong khoa học máy tính"
 chapter: '01'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

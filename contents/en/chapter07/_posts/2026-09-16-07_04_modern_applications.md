@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 7.4: Modern Applications of Priors, Regularization, and Bayesian Deep Learning"
 chapter: '07'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

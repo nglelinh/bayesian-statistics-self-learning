@@ -3,7 +3,6 @@ layout: post
 title: "Bài 9.2: Mô hình Hệ số chặn Biến thiên (Varying Intercepts)"
 chapter: '09'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

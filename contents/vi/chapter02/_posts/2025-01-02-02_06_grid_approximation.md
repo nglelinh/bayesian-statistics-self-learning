@@ -3,7 +3,6 @@ layout: post
 title: "Bài 2.6: Grid Approximation - Xấp xỉ Lưới"
 chapter: '02'
 order: 6
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

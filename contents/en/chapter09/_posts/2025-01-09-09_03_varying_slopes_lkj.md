@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 9.3: Varying Slopes & LKJ Correlation Priors"
 chapter: '09'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.1: Nền tảng Xác suất - Ngôn ngữ của Sự Không chắc chắn"
 chapter: '00'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

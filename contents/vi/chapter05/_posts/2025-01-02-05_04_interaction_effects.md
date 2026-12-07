@@ -3,7 +3,6 @@ layout: post
 title: "Bài 5.4: Interaction Effects - Khi Effects Phụ thuộc Nhau"
 chapter: '05'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

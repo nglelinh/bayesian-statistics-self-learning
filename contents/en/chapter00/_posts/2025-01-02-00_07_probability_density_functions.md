@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.10: Probability Density Function (PDF) - In Detail"
 chapter: '00'
 order: 10
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

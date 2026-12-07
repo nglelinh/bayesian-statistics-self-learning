@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.20: Basic Model Assumption Checks"
 chapter: '00'
 order: 20
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

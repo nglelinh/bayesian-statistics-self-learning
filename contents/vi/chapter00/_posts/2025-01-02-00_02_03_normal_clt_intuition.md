@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.4: Normal và Trực giác CLT - Khi nào Dữ liệu có dạng Chuông?"
 chapter: '00'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

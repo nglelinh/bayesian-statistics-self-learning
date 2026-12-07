@@ -3,7 +3,6 @@ layout: post
 title: "Bài 11.1: Thử nghiệm A/B Bayes & Thompson Sampling (Multi-Armed Bandits)"
 chapter: '11'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter11

@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 4.6: Advanced Case Study - Model Checking & Prediction on a Complex Dataset"
 chapter: '04'
 order: 7
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

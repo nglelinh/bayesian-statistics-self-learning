@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.5: Beta và Gamma - Phân phối cho Xác suất và Tham số Dương"
 chapter: '00'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

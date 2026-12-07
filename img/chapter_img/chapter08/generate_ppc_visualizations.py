@@ -11,7 +11,6 @@ This script creates 6 publication-quality visualizations covering:
 5. Graphical PPC (density overlay, ecdf, scatter)
 6. Model Inadequacy Detection (systematic errors)
 
-Author: Nguyen Le Linh
 Date: March 10, 2026
 Course: Bayesian Statistics Self-Learning
 """

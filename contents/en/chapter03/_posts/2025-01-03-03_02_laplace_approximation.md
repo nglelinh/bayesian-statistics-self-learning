@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 3.2: Laplace (Quadratic) Approximation"
 chapter: '03'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter03

@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 3.3: Monte Carlo, Metropolis–Hastings & Gibbs Sampling"
 chapter: '03'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter03

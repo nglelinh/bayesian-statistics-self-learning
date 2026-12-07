@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.3: Poisson và Exponential - Đếm Sự kiện và Thời gian Chờ"
 chapter: '00'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

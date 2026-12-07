@@ -3,7 +3,6 @@ layout: post
 title: "Bài 5.2: Confounding và DAGs - Causal Inference Basics"
 chapter: '05'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

@@ -3,7 +3,6 @@ layout: post
 title: "Bài 8.3: Model Comparison Strategies"
 chapter: '08'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

@@ -94,6 +94,5 @@ python3 generate_chapter05_images.py
 
 ---
 
-**Tác giả**: Nguyen Le Linh  
 **Ngày tạo**: 11/01/2026  
 **Chapter**: 05 - Multivariate Regression

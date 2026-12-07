@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 5.4: Interaction Effects - When Effects Depend on Each Other"
 chapter: '05'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter05

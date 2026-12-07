@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.14: Mô hình Thống kê là gì?"
 chapter: '00'
 order: 14
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.17: Sampling Distribution và Standard Error"
 chapter: '00'
 order: 17
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

@@ -3,7 +3,6 @@ layout: post
 title: "Bài 5.5: Ứng dụng hiện đại của hồi quy đa biến và tư duy nhân quả"
 chapter: '05'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

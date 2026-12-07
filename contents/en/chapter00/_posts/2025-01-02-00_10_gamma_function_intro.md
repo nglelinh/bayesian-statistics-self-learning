@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.10b: Introduction to the Gamma Function"
 chapter: '00'
 order: 23
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

@@ -3,7 +3,6 @@ layout: post
 title: "Bài 2.1: Phân phối Xác suất - Ngôn ngữ của Sự Không chắc chắn"
 chapter: '02'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

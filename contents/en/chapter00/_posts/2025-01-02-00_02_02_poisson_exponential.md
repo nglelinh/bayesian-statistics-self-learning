@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.3: Poisson and Exponential - Counting Events and Waiting Times"
 chapter: '00'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

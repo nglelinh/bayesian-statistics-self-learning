@@ -3,7 +3,6 @@ layout: post
 title: "Bài 9.1: Pooling, No-Pooling & Hiệu ứng Co cụm (Partial Pooling & Shrinkage)"
 chapter: '09'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

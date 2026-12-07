@@ -3,7 +3,6 @@ layout: post
 title: "Bài 7.4: Ứng dụng hiện đại của prior, regularization và học sâu Bayes"
 chapter: '07'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

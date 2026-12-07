@@ -3,7 +3,6 @@ layout: post
 title: "Bài 8.4: Bayesian Decision Analysis - From Inference to Action"
 chapter: '08'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

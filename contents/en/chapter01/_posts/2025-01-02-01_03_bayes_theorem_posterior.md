@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 1.3: Bayes' Theorem - A Tool for Updating Beliefs"
 chapter: '01'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

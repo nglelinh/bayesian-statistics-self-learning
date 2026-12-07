@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 1.1: The Scientific Crisis and the Limits of P-values"
 chapter: '01'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

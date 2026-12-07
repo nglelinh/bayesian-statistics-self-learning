@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.8: Basic Linear Algebra"
 chapter: '00'
 order: 8
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

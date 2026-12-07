@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.16: Luật số lớn và Định lý giới hạn trung tâm"
 chapter: '00'
 order: 16
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

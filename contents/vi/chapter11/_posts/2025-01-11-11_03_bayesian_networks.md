@@ -3,7 +3,6 @@ layout: post
 title: "Bài 11.3: Mạng Bayes (Bayesian Networks) & Lan truyền Niềm tin"
 chapter: '11'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter11

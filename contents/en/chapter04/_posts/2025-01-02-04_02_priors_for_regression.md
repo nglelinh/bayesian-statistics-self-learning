@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 4.2: Priors for Regression - Choosing Priors in a Principled Way"
 chapter: '04'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

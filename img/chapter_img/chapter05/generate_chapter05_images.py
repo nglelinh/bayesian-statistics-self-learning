@@ -14,7 +14,6 @@ Hình ảnh:
 3. multicollinearity_effects.png - Correlation và VIF
 4. interaction_effects.png - Interaction visualization
 
-Tác giả: Nguyen Le Linh
 Ngày: 11/01/2026
 """
 

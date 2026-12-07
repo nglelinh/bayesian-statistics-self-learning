@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.19: Log-probability và Ổn định số"
 chapter: '00'
 order: 19
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 10.4: Variational Inference, ELBO & ADVI"
 chapter: '10'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter10

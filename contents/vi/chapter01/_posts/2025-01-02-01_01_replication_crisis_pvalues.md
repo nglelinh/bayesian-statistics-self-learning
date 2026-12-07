@@ -3,7 +3,6 @@ layout: post
 title: "Bài 1.1: Khủng hoảng Khoa học và Giới hạn của P-values"
 chapter: '01'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

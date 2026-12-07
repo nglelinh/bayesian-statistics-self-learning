@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 7.1: Regularization with Priors - Preventing Overfitting"
 chapter: '07'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

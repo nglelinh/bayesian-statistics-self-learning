@@ -3,7 +3,6 @@ layout: post
 title: "Bài 6.1: Logistic Regression - Binary Outcomes"
 chapter: '06'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

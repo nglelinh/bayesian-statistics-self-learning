@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 5.1: Multiple Regression - From One to Many Predictors"
 chapter: '05'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter05

@@ -18,7 +18,6 @@ Yêu cầu:
     - scipy
     - seaborn
 
-Tác giả: Nguyen Le Linh
 Ngày: 09/03/2026
 """
 

@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 5.5: Modern Applications of Multiple Regression and Causal Thinking"
 chapter: '05'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter05

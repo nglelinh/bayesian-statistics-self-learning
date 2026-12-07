@@ -3,7 +3,6 @@ layout: post
 title: "Bài 10.4: Suy luận Biến phân (Variational Inference), ELBO & ADVI"
 chapter: '10'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter10

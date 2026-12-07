@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.9: Basic Calculus"
 chapter: '00'
 order: 9
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

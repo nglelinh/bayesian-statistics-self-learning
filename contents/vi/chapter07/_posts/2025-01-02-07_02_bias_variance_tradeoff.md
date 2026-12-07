@@ -3,7 +3,6 @@ layout: post
 title: "Bài 7.2: Bias-Variance Tradeoff - Cốt lõi của Model Selection"
 chapter: '07'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

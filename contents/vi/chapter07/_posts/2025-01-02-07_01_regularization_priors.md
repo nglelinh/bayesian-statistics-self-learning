@@ -3,7 +3,6 @@ layout: post
 title: "Bài 7.1: Regularization với Priors - Ngăn Overfitting"
 chapter: '07'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.11: P-values và Kiểm định Giả thuyết"
 chapter: '00'
 order: 11
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

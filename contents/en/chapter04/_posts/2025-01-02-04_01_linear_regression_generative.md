@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 4.1: Bayesian Linear Regression - A Generative Model"
 chapter: '04'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

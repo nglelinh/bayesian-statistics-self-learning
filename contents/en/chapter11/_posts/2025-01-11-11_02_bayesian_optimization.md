@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 11.2: Bayesian Optimization & Acquisition Functions"
 chapter: '11'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter11

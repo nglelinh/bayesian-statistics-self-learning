@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 4.4: Model Checking and Prediction - Making Sure the Model Is Good"
 chapter: '04'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

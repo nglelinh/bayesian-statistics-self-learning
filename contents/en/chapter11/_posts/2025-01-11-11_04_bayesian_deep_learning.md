@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 11.4: Bayesian Deep Learning & Uncertainty Quantification"
 chapter: '11'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter11

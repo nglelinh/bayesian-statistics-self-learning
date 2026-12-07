@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 1.4: Bayesian vs Frequentist - Comparison and Choice"
 chapter: '01'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

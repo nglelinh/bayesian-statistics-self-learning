@@ -3,7 +3,6 @@ layout: post
 title: "Giới thiệu Khóa học: Phân tích Dữ liệu Bayes"
 chapter: '01'
 order: 0
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.13: Joint Distributions"
 chapter: '00'
 order: 13
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

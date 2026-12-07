@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 11.1: Bayesian A/B Testing & Thompson Sampling"
 chapter: '11'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter11

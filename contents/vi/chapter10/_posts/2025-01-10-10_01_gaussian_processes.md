@@ -3,7 +3,6 @@ layout: post
 title: "Bài 10.1: Quá trình Gaussian (Gaussian Processes) & Hàm Nhân (Kernels)"
 chapter: '10'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter10

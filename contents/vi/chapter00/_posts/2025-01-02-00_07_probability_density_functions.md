@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.10: Hàm Mật độ Xác suất (Probability Density Function - PDF) - Chi tiết"
 chapter: '00'
 order: 10
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

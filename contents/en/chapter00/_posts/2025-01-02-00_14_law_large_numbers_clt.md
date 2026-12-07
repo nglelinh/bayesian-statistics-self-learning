@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.16: The Law of Large Numbers and the Central Limit Theorem"
 chapter: '00'
 order: 16
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

@@ -3,7 +3,6 @@ layout: post
 title: "Bài 6.3: Model Evaluation for GLMs"
 chapter: '06'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

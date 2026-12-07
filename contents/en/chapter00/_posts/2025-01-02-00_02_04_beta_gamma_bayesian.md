@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.5: Beta and Gamma - Distributions for Probabilities and Positive Parameters"
 chapter: '00'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

@@ -3,7 +3,6 @@ layout: post
 title: contents
 chapter: home
 order: 1
-owner: Nguyen Le Linh
 ---
 
 # Thống kê Bayes tự học

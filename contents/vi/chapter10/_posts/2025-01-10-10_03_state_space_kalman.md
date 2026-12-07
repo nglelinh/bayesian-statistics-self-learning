@@ -3,7 +3,6 @@ layout: post
 title: "Bài 10.3: Chuỗi thời gian Bayes, Không gian trạng thái & Bộ lọc Kalman"
 chapter: '10'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter10

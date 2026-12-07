@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 9.4: Neal's Funnel & Centered vs. Non-Centered Reparameterization"
 chapter: '09'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

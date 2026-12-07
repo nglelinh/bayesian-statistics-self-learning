@@ -3,7 +3,6 @@ layout: post
 title: "Bài 3.2: Xấp xỉ Laplace (Quadratic Approximation)"
 chapter: '03'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

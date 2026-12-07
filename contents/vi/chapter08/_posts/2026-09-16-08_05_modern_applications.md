@@ -3,7 +3,6 @@ layout: post
 title: "Bài 8.5: Ứng dụng hiện đại của kiểm tra mô hình và ra quyết định Bayes"
 chapter: '08'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

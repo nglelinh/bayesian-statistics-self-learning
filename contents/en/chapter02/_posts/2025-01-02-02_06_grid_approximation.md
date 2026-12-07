@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 2.6: Grid Approximation - Discrete Approximation to the Posterior"
 chapter: '02'
 order: 6
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 2.1: Probability Distributions - The Language of Uncertainty"
 chapter: '02'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

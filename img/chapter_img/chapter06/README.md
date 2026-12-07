@@ -106,6 +106,5 @@ Count           Log              Poisson Regression
 
 ---
 
-**Tác giả**: Nguyen Le Linh  
 **Ngày tạo**: 11/01/2026  
 **Chapter**: 06 - Generalized Linear Models (GLM)

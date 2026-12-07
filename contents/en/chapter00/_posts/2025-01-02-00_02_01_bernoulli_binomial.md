@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.2: Bernoulli and Binomial - From Binary Outcomes to the Number of Successes"
 chapter: '00'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

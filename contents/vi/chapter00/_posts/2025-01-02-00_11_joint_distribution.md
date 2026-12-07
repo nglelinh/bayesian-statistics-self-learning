@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.13: Phân phối đồng thời (Joint Distribution)"
 chapter: '00'
 order: 13
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

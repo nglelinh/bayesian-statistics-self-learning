@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 9.1: Pooling, No-Pooling & Shrinkage (Partial Pooling)"
 chapter: '09'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

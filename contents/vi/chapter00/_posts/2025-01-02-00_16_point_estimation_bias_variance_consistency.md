@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.18: Ước lượng điểm, Bias-Variance, Consistency"
 chapter: '00'
 order: 18
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

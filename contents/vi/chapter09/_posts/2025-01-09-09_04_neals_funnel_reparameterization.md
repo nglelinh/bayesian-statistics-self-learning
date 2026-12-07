@@ -3,7 +3,6 @@ layout: post
 title: "Bài 9.4: Phễu Neal & Tái tham số hóa Centered vs. Non-Centered"
 chapter: '09'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

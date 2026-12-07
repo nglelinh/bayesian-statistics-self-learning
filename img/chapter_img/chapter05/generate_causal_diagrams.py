@@ -11,7 +11,6 @@ Topics covered:
 6. Common causal structures (fork, chain, inverted fork)
 7. Simpson's paradox with DAGs
 
-Author: Nguyen Le Linh
 Date: March 9, 2026
 """
 

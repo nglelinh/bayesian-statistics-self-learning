@@ -3,7 +3,6 @@ layout: post
 title: "Bài 2.5: Prior liên hợp và đại số của cập nhật Bayes"
 chapter: '02'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

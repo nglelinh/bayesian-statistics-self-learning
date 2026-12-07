@@ -296,7 +296,6 @@ Theme: Lanyon by Mark Otto
 
 ## 📞 Contact
 
-**Giảng viên**: Nguyen Le Linh  
 **Email**: [Your email]  
 **Issues**: [GitHub Issues](../../issues)
 

@@ -3,7 +3,6 @@ layout: post
 title: "Bài 6.2: Poisson Regression - Count Data"
 chapter: '06'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

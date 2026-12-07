@@ -169,7 +169,6 @@ Potential improvements:
 
 ---
 
-**Author**: Nguyen Le Linh  
 **Date**: March 9, 2026  
 **Version**: 1.0  
 **Status**: Complete and integrated

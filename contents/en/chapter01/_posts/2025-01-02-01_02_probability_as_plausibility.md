@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 1.2: Probability as Plausibility - The Philosophical Foundation of Bayesian Statistics"
 chapter: '01'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

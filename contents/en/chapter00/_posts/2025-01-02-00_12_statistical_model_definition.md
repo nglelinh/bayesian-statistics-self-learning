@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.14: What is a Statistical Model?"
 chapter: '00'
 order: 14
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

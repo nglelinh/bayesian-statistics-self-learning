@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.1: Probability Foundations - The Language of Uncertainty"
 chapter: '00'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

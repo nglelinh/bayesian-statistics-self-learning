@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.20: Ứng dụng hiện đại của xác suất nền tảng trong khoa học dữ liệu"
 chapter: '00'
 order: 22
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

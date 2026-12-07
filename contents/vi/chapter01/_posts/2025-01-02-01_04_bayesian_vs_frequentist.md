@@ -3,7 +3,6 @@ layout: post
 title: "Bài 1.4: Bayesian vs Frequentist - So Sánh và Lựa Chọn"
 chapter: '01'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

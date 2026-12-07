@@ -3,7 +3,6 @@ layout: post
 title: "Bài 11.2: Tối ưu hóa Bayes (Bayesian Optimization) & Hàm Thu nhận"
 chapter: '11'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter11

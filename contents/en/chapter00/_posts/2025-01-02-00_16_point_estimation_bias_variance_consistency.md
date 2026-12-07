@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.18: Point Estimation, Bias-Variance, Consistency"
 chapter: '00'
 order: 18
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

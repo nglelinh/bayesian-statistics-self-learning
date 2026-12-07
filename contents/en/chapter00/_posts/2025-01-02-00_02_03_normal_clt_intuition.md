@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 0.4: Normal and CLT Intuition - When Does Data Look Bell-Shaped?"
 chapter: '00'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

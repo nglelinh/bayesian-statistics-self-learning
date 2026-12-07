@@ -3,7 +3,6 @@ layout: post
 title: "Bài 3.1: Lấy mẫu từ Hậu nghiệm & Khoảng đáng tin (HDI vs. ETI)"
 chapter: '03'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

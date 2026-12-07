@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.21: Mô phỏng để kiểm tra trực giác thống kê"
 chapter: '00'
 order: 21
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

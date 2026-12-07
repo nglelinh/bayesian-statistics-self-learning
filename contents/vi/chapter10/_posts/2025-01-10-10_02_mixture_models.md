@@ -3,7 +3,6 @@ layout: post
 title: "Bài 10.2: Mô hình Hỗn hợp Bayes (Bayesian Mixture Models) & Nhãn ẩn"
 chapter: '10'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter10

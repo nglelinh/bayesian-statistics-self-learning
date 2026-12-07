@@ -3,7 +3,6 @@ layout: post
 title: "Course Introduction: Bayesian Data Analysis"
 chapter: '01'
 order: 0
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

@@ -2,7 +2,6 @@
 """
 Script tạo hình ảnh minh họa cho Bài 0.9: T-test và Phân phối T
 
-Tác giả: Nguyen Le Linh
 Ngày: 24/01/2026
 """
 

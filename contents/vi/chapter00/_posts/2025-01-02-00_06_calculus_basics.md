@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.9: Giải tích Cơ bản"
 chapter: '00'
 order: 9
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

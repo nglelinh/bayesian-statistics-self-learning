@@ -3,7 +3,6 @@ layout: post
 title: "Bài 3.3: Monte Carlo, Metropolis–Hastings & Gibbs Sampling"
 chapter: '03'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

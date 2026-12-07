@@ -3,7 +3,6 @@ layout: post
 title: "Lesson 8.3: Model Comparison Strategies"
 chapter: '08'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

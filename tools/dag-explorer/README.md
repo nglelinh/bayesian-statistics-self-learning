@@ -2,7 +2,6 @@
 
 **Version**: 2.0  
 **Date**: March 10, 2026  
-**Author**: Nguyen Le Linh  
 **Language**: Vietnamese (Tiếng Việt)
 
 ## 📖 Giới thiệu
@@ -480,7 +479,6 @@ let historyIndex = -1;
 
 **Issues & Bug Reports**: Please report via GitHub Issues
 
-**Course Instructor**: Nguyen Le Linh
 
 ---
 

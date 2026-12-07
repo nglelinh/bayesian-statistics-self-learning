@@ -3,7 +3,6 @@ layout: post
 title: "Bài 0.2: Bernoulli và Binomial - Từ Kết quả Nhị phân đến Số lần Thành công"
 chapter: '00'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00
