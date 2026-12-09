@@ -9,7 +9,7 @@ categories:
 lesson_type: required
 ---
 
-Giả sử bạn đánh giá tỷ lệ hồi phục sau phẫu thuật tim của 8 bệnh viện. Bệnh viện G1 chỉ mới mổ 5 ca và thành công 4 ca (tỷ lệ thô $$80\%$$), trong khi bệnh viện G8 đã mổ 120 ca và thành công 59 ca ($$49.2\%$$). Bạn có thực sự tin G1 giỏi gần gấp đôi G8, hay con số 80% chỉ là nhiễu của cỡ mẫu quá nhỏ? **Mô hình phân cấp (Hierarchical / Multilevel Models)** giải bài toán này một cách tự nhiên bằng cơ chế **chia sẻ thông tin (partial pooling)** và **hiệu ứng co cụm (shrinkage)**.
+Giả sử bạn đánh giá tỷ lệ hồi phục sau phẫu thuật tim của 8 bệnh viện. Bệnh viện G1 chỉ mới mổ 5 ca và thành công 4 ca (tỷ lệ thô $$80\%$$), trong khi bệnh viện G8 đã mổ 120 ca và thành công 59 ca ($$49.2\%$$). Bạn có thực sự tin G1 giỏi gần gấp đôi G8, hay con số 80% chỉ là nhiễu của cỡ mẫu quá nhỏ? **Mô hình phân cấp (Hierarchical / Multilevel Models)** xử lý trực tiếp bài toán này bằng cơ chế **chia sẻ thông tin (partial pooling)** và **hiệu ứng co cụm (shrinkage)**.
 
 ---
 

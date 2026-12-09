@@ -61,7 +61,7 @@ Video dài khoảng 28 giây (mô phỏng chuyển động liên tục, sẽ b�
 
 Sau phần nền tảng, khóa học sẽ giới thiệu các phương pháp tính toán như **xấp xỉ lưới (grid approximation)**, Monte Carlo và MCMC, tiếp đó là thư viện PyMC để triển khai các mô hình thực tế cùng các kỹ thuật chẩn đoán mô hình và kiểm tra dự báo.
 
-### 5. Diễn giải kết quả một cách trung thực
+### 5. Diễn giải kết quả trung thực và đúng phạm vi
 
 Bạn sẽ học cách trả lời những câu hỏi mà người làm nghiên cứu, kinh doanh hay kỹ thuật thực sự quan tâm: xác suất một tham số lớn hơn 0 là bao nhiêu, vùng giá trị nào có khả năng cao, dự báo tương lai còn mức bất định ra sao, và mô hình có đang bỏ sót cấu trúc quan trọng nào không.
 

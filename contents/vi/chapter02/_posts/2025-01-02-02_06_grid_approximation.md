@@ -55,7 +55,7 @@ $$
 \theta \in \{0,\ 0.25,\ 0.5,\ 0.75,\ 1\}.
 $$
 
-Likelihood tỉ lệ với:
+Likelihood tỷ lệ với:
 
 $$
 \theta^6(1-\theta)^3.

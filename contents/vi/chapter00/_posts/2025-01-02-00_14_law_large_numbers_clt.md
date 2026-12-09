@@ -24,7 +24,7 @@ Sau bài này, bạn sẽ hiểu vì sao trung bình mẫu trở nên ổn đị
 Để hiểu hai định lý này ở tầm đại học – sau đại học thay vì chỉ thuộc phát biểu, hãy đặt chúng trên ba trụ cột:
 
 - **Lý thuyết hội tụ của biến ngẫu nhiên (Convergence Modes):** Luật số lớn yếu (WLLN) phát biểu sự hội tụ theo xác suất ($$\bar X_n \xrightarrow{P} \mu$$), còn Luật số lớn mạnh (SLLN) phát biểu hội tụ hầu chắc chắn ($$\bar X_n \xrightarrow{\text{a.s.}} \mu$$). Đây là cơ sở lý thuyết giải thích vì sao ước lượng trung bình không bị trôi vô định khi cỡ mẫu tăng.
-- **Tiệm cận phân phối (Asymptotic Distribution & CLT):** Định lý giới hạn trung tâm mô tả hội tụ theo phân phối của đại lượng chuẩn hóa $$\sqrt{n}(\bar X_n - \mu)/\sigma \xrightarrow{d} \mathcal{N}(0,1)$$. Điều kỳ diệu là tính chuẩn tiệm cận không đòi hỏi dữ liệu gốc phải chuẩn, miễn phương sai hữu hạn.
+- **Tiệm cận phân phối (Asymptotic Distribution & CLT):** Định lý giới hạn trung tâm mô tả hội tụ theo phân phối của đại lượng chuẩn hóa $$\sqrt{n}(\bar X_n - \mu)/\sigma \xrightarrow{d} \mathcal{N}(0,1)$$. Điểm đáng chú ý là tính chuẩn tiệm cận không đòi hỏi dữ liệu gốc phải chuẩn, miễn phương sai hữu hạn.
 - **Cầu nối sang Thống kê Bayes & MCMC:** Trong thực hành Bayes, tích phân hậu nghiệm $$\mathbb{E}[g(\theta) \mid y]$$ thường không có công thức đóng. Ta thay tích phân bằng trung bình mẫu $$\frac{1}{S}\sum_{s=1}^S g(\theta^{(s)})$$ (nhờ LLN / định lý Ergodic cho chuỗi Markov) và đánh giá sai số chuẩn Monte Carlo $$\text{MCSE} = \hat{\sigma}_g / \sqrt{S_{\text{eff}}}$$ (nhờ CLT).
 
 ---

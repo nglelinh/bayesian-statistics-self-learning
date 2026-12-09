@@ -46,7 +46,7 @@ $$
 
 Cách viết này tách rõ ba thành phần: ma trận dữ liệu $$\mathbf{X}$$, vector tham số $$\boldsymbol{\beta}$$ và cấu trúc nhiễu $$\boldsymbol{\epsilon}$$. Khi sang bước suy diễn hậu nghiệm, các đối tượng này sẽ xuất hiện xuyên suốt cả trong công thức lẫn mã tính toán.
 
-## 1. Vectors (Vectơ)
+## 1. Vectors (Vector)
 
 ### 1.1. Định nghĩa
 

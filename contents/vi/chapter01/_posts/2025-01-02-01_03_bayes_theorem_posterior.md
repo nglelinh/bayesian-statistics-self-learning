@@ -11,7 +11,7 @@ lesson_type: required
 
 Năm 1763 — hai năm sau khi mục sư Thomas Bayes qua đời — người bạn thân Richard Price tìm thấy trong di cảo của ông một bản thảo ngắn về bài toán "xác suất ngược": biết kết quả quan sát được trên bàn bi-a, làm sao suy ngược lại vị trí ban đầu của quả bóng ẩn? Bản thảo ấy, cùng công trình độc lập và tổng quát hơn của Pierre-Simon Laplace năm 1774, đã đặt nền móng cho phương trình nổi tiếng nhất của thống kê hiện đại: **Định lý Bayes**.
 
-Điều kỳ diệu của công thức Bayes nằm ở sự cân bằng hoàn hảo: nó biến trực giác học hỏi từ kinh nghiệm thành một phép nhân tường minh giữa *kiến thức ban đầu* (prior) và *bằng chứng dữ liệu* (likelihood), rồi chuẩn hóa bằng *bằng chứng toàn phần* (evidence).
+Sức mạnh của công thức Bayes nằm ở sự kết hợp rõ ràng: nó biến trực giác học hỏi từ kinh nghiệm thành một phép nhân tường minh giữa *kiến thức ban đầu* (prior) và *bằng chứng dữ liệu* (likelihood), rồi chuẩn hóa bằng *bằng chứng toàn phần* (evidence).
 
 ---
 
@@ -57,7 +57,7 @@ $$
 P(\theta \mid D) = \frac{P(D \mid \theta)\,P(\theta)}{P(D)}.
 $$
 
-Trong đó, $$P(\theta \mid D)$$ là **posterior** (hậu nghiệm), $$P(D \mid \theta)$$ là **likelihood** (hàm hợp lý), $$P(\theta)$$ là **prior** (tiền nghiệm), còn $$P(D)$$ là **evidence** (bằng chứng) hay hằng số chuẩn hóa. Khi chỉ cần tập trung vào cấu trúc tỉ lệ, ta thường viết gọn:
+Trong đó, $$P(\theta \mid D)$$ là **posterior** (hậu nghiệm), $$P(D \mid \theta)$$ là **likelihood** (hàm hợp lý), $$P(\theta)$$ là **prior** (tiền nghiệm), còn $$P(D)$$ là **evidence** (bằng chứng) hay hằng số chuẩn hóa. Khi chỉ cần tập trung vào cấu trúc tỷ lệ, ta thường viết gọn:
 
 $$
 \text{posterior} \propto \text{likelihood} \times \text{prior}.
@@ -89,7 +89,7 @@ $$
 
 Thay vì xem định lý Bayes là một biểu thức khó nhớ, bạn có thể diễn đạt nó bằng lời như sau:
 
-> Niềm tin mới về một giả thuyết tỉ lệ với mức độ dữ liệu ủng hộ giả thuyết đó nhân với mức độ tin cậy ban đầu dành cho giả thuyết đó.
+> Niềm tin mới về một giả thuyết tỷ lệ với mức độ dữ liệu ủng hộ giả thuyết đó nhân với mức độ tin cậy ban đầu dành cho giả thuyết đó.
 
 Cách đọc này rất trực quan: nếu một giả thuyết có prior cao và dữ liệu cũng phù hợp với nó thì posterior sẽ cao; ngược lại, nếu prior thấp và dữ liệu không ủng hộ thì posterior sẽ thấp.
 
@@ -137,7 +137,7 @@ Posterior là niềm tin sau khi đã cập nhật bằng dữ liệu. Đây là
 
 ### Thử nghiệm: đếm người thay vì nhân xác suất
 
-Kéo tỉ lệ nền, độ nhạy và độ đặc hiệu; bấm Bước tiếp để xem 1000 người tách thành bệnh/khỏe, dương/âm tính và vì sao kết quả dương tính chưa chắc là bệnh.
+Kéo tỷ lệ nền, độ nhạy và độ đặc hiệu; bấm Bước tiếp để xem 1000 người tách thành bệnh/khỏe, dương/âm tính và vì sao kết quả dương tính chưa chắc là bệnh.
 
 <div class="interactive-demo" markdown="1">
 <div data-demo="bayesrule-explainer" data-lang="vi" data-tab="tree"></div>
@@ -222,7 +222,7 @@ $$
 P(D)
 $$
 
-là xác suất quan sát được dữ liệu tính trên mọi giá trị có thể của tham số. Bạn có thể xem evidence như hằng số chuẩn hóa giúp đảm bảo posterior là một phân phối xác suất hợp lệ (có tổng hoặc tích phân bằng 1). Trong thực hành, ta thường làm việc trước với dạng tỉ lệ:
+là xác suất quan sát được dữ liệu tính trên mọi giá trị có thể của tham số. Bạn có thể xem evidence như hằng số chuẩn hóa giúp đảm bảo posterior là một phân phối xác suất hợp lệ (có tổng hoặc tích phân bằng 1). Trong thực hành, ta thường làm việc trước với dạng tỷ lệ:
 
 $$
 P(\theta \mid D) \propto P(D \mid \theta)P(\theta)

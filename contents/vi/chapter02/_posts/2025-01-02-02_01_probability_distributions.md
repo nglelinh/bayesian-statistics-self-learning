@@ -161,7 +161,7 @@ $$
 \Gamma(a)=\int_0^{\infty} x^{a-1}e^{-x}dx,
 $$
 
-trong đó với số nguyên dương $$n$$ thì $$\Gamma(n)=(n-1)!$$. Nhờ đó, ta viết được dạng tỉ lệ (hạt nhân):
+trong đó với số nguyên dương $$n$$ thì $$\Gamma(n)=(n-1)!$$. Nhờ đó, ta viết được dạng tỷ lệ (hạt nhân):
 
 $$
 \text{Beta}(\alpha,\beta)\propto \theta^{\alpha-1}(1-\theta)^{\beta-1},\quad 0<\theta<1,

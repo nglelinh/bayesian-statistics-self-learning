@@ -448,7 +448,7 @@ $$
 
 ### 6.2. Ý nghĩa trực giác
 
-Trung bình hậu nghiệm trong mô hình Normal–Normal là **trung bình có trọng số** giữa trung bình tiền nghiệm $$\mu_0$$ và trung bình mẫu $$\bar y$$, với trọng số tỉ lệ thuận với độ chính xác (nghịch đảo phương sai) của từng nguồn thông tin. Nguồn nào chính xác hơn (prior hẹp hơn, cỡ mẫu lớn hơn, hoặc nhiễu quan sát nhỏ hơn) sẽ chi phối mạnh hơn.
+Trung bình hậu nghiệm trong mô hình Normal–Normal là **trung bình có trọng số** giữa trung bình tiền nghiệm $$\mu_0$$ và trung bình mẫu $$\bar y$$, với trọng số tỷ lệ thuận với độ chính xác (nghịch đảo phương sai) của từng nguồn thông tin. Nguồn nào chính xác hơn (prior hẹp hơn, cỡ mẫu lớn hơn, hoặc nhiễu quan sát nhỏ hơn) sẽ chi phối mạnh hơn.
 
 ![Prior Normal và posterior sau khi kết hợp với dữ liệu]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_normal_normal_prior_posterior.png)
 

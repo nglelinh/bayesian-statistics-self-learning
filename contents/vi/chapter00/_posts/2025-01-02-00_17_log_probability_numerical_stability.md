@@ -324,7 +324,7 @@ Nguyên tắc cốt lõi cần nhớ: **trong tính toán Bayesian, hãy giữ p
 
 ## Giải thích: Ba bước chuẩn hóa hậu nghiệm an toàn bằng Log-Sum-Exp
 
-Khi bạn có vectơ log-posterior chưa chuẩn hóa $$\mathbf{a} = (a_1, \dots, a_K)$$ gồm các số âm rất lớn, hãy luôn thực hiện đúng ba bước sau thay vì gọi `exp(a)` trực tiếp:
+Khi bạn có vector log-posterior chưa chuẩn hóa $$\mathbf{a} = (a_1, \dots, a_K)$$ gồm các số âm rất lớn, hãy luôn thực hiện đúng ba bước sau thay vì gọi `exp(a)` trực tiếp:
 
 1. **Tìm điểm neo cực đại:** Đặt $$m = \max_k a_k$$.
 2. **Dịch chuyển về gần 0 trước khi lấy mũ:** Tính $$b_k = a_k - m \le 0$$. Phần tử lớn nhất có $$b_{k^*} = 0 \implies e^{b_{k^*}} = 1$$, đảm bảo không bao giờ tràn trên (overflow) và mẫu số luôn $$\ge 1$$ (không bao giờ chia cho 0).

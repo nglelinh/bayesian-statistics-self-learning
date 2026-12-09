@@ -249,7 +249,7 @@ $$
 \approx -55 + 0.75 \times 175 = 76.25.
 $$
 
-Nếu chỉ dùng một bộ tham số duy nhất, ta sẽ kết luận mức cân nặng trung bình hợp lý là khoảng 76.25 kg. Tuy nhiên, hồi quy Bayes không giả định rằng $$\alpha$$ và $$\beta$$ đã được biết chắc chắn. Hãy xem xét vài mẫu tham số rút ra từ phân phối hậu nghiệm:
+Nếu chỉ dùng một bộ tham số duy nhất, ta sẽ kết luận mức cân nặng trung bình hợp lý là khoảng 76.25 kg. Tuy nhiên, hồi quy Bayes không giả định rằng $$\alpha$$ và $$\beta$$ đã được biết chắc chắn. Ta xét vài mẫu tham số rút ra từ phân phối hậu nghiệm:
 
 | Mẫu hậu nghiệm | $$\alpha$$ | $$\beta$$ | $$\sigma$$ | $$\mu_{\text{new}} = \alpha + \beta \cdot 175$$ |
 |---|---:|---:|---:|---:|
