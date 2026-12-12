@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 366">
+<defs>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#1d4ed8"/></marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#059669"/></marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#7c3aed"/></marker>
+  <linearGradient id="spine-bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#eff6ff"/>
+    <stop offset="100%" stop-color="#dbeafe"/>
+  </linearGradient>
+</defs>
+<rect x="1.5" y="1.5" width="877" height="363" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="26" y="25" fill="#0f172a" font-size="13.2" font-weight="700" font-family="system-ui, -apple-system, sans-serif">Bản đồ Nhận thức Thống kê Bayes &amp; Giao lộ các Ngành Toán học</text>
+<rect x="522" y="13.5" width="11" height="11" rx="2.5" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.4"/>
+<text x="537" y="23" fill="#334155" font-size="10.4" font-weight="600" font-family="system-ui, -apple-system, sans-serif">Chặng trong khóa</text>
+<rect x="637" y="13.5" width="11" height="11" rx="2.5" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="652" y="23" fill="#334155" font-size="10.4" font-weight="600" font-family="system-ui, -apple-system, sans-serif">Khóa học liên thông</text>
+<rect x="762" y="13.5" width="11" height="11" rx="2.5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4" stroke-dasharray="2.5,2"/>
+<text x="777" y="23" fill="#334155" font-size="10.4" font-weight="600" font-family="system-ui, -apple-system, sans-serif">Ngành Toán khác</text>
+<rect x="26" y="42" width="195" height="66" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,2.5"/>
+<text x="123.5" y="62" fill="#5b21b6" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Lý thuyết Quyết định</text>
+<text x="123.5" y="80" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Cực tiểu rủi ro kỳ</text>
+<text x="123.5" y="94" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">vọng &amp; định lý Wald</text>
+<line x1="123.5" y1="138.0" x2="123.5" y2="113.0" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+<rect x="26" y="140" width="195" height="82" rx="9" fill="url(#spine-bg)" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="123.5" y="159" fill="#1d4ed8" font-size="10.0" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Chặng I · Ch. 00–02</text>
+<text x="123.5" y="178" fill="#0f172a" font-size="11.8" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Nền tảng &amp; Cập nhật</text>
+<text x="123.5" y="195" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Xác suất, likelihood</text>
+<text x="123.5" y="209" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">&amp; phê phán p-value</text>
+<line x1="223.0" y1="181.0" x2="233.0" y2="181.0" stroke="#1d4ed8" stroke-width="2.0" marker-end="url(#arr-blue)"/>
+<line x1="123.5" y1="252.0" x2="123.5" y2="227.0" stroke="#059669" stroke-width="1.6" marker-end="url(#arr-green)"/>
+<rect x="26" y="254" width="195" height="66" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="123.5" y="274" fill="#065f46" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Xác suất &amp; Thống kê TT</text>
+<text x="123.5" y="292" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Phân phối, hợp lý</text>
+<text x="123.5" y="306" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">cực đại &amp; Monte Carlo</text>
+<rect x="237" y="42" width="195" height="66" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,2.5"/>
+<text x="334.5" y="62" fill="#5b21b6" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Động lực Hamilton</text>
+<text x="334.5" y="80" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Hình học symplectic</text>
+<text x="334.5" y="94" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">dẫn đường cho HMC</text>
+<line x1="334.5" y1="138.0" x2="334.5" y2="113.0" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+<rect x="237" y="140" width="195" height="82" rx="9" fill="url(#spine-bg)" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="334.5" y="159" fill="#1d4ed8" font-size="10.0" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Chặng II · Ch. 03–04</text>
+<text x="334.5" y="178" fill="#0f172a" font-size="11.8" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">MCMC &amp; Hồi quy Bayes</text>
+<text x="334.5" y="195" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Xấp xỉ lưới/Laplace,</text>
+<text x="334.5" y="209" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Metropolis &amp; HMC</text>
+<line x1="434.0" y1="181.0" x2="444.0" y2="181.0" stroke="#1d4ed8" stroke-width="2.0" marker-end="url(#arr-blue)"/>
+<line x1="334.5" y1="252.0" x2="334.5" y2="227.0" stroke="#059669" stroke-width="1.6" marker-end="url(#arr-green)"/>
+<rect x="237" y="254" width="195" height="66" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="334.5" y="274" fill="#065f46" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Giải tích &amp; Đại số TT</text>
+<text x="334.5" y="292" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Tích phân bội &amp; ma</text>
+<text x="334.5" y="306" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">trận hiệp phương sai</text>
+<rect x="448" y="42" width="195" height="66" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,2.5"/>
+<text x="545.5" y="62" fill="#5b21b6" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Đồ thị &amp; Logic Nhân quả</text>
+<text x="545.5" y="80" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Tiêu chuẩn d-separation</text>
+<text x="545.5" y="94" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">&amp; do-calculus</text>
+<line x1="545.5" y1="138.0" x2="545.5" y2="113.0" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+<rect x="448" y="140" width="195" height="82" rx="9" fill="url(#spine-bg)" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="545.5" y="159" fill="#1d4ed8" font-size="10.0" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Chặng III · Ch. 05–09</text>
+<text x="545.5" y="178" fill="#0f172a" font-size="11.8" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Nhân quả &amp; Đa tầng</text>
+<text x="545.5" y="195" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Đồ thị DAG, GLM,</text>
+<text x="545.5" y="209" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">WAIC/LOO &amp; pooling</text>
+<line x1="645.0" y1="181.0" x2="655.0" y2="181.0" stroke="#1d4ed8" stroke-width="2.0" marker-end="url(#arr-blue)"/>
+<line x1="545.5" y1="224.0" x2="545.5" y2="249.0" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+<rect x="448" y="254" width="195" height="66" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,2.5"/>
+<text x="545.5" y="274" fill="#5b21b6" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Hình học Thông tin &amp; VI</text>
+<text x="545.5" y="292" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Suy luận biến phân</text>
+<text x="545.5" y="306" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">cực tiểu KL(q ∥ p)</text>
+<rect x="659" y="42" width="195" height="66" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,2.5"/>
+<text x="756.5" y="62" fill="#5b21b6" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Giải tích Hàm (RKHS)</text>
+<text x="756.5" y="80" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Tiên nghiệm trên không</text>
+<text x="756.5" y="94" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">gian hàm vô hạn chiều</text>
+<line x1="756.5" y1="138.0" x2="756.5" y2="113.0" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+<rect x="659" y="140" width="195" height="82" rx="9" fill="url(#spine-bg)" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="756.5" y="159" fill="#1d4ed8" font-size="10.0" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Chặng IV · Ch. 10–12</text>
+<text x="756.5" y="178" fill="#0f172a" font-size="11.8" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Học máy Bayes &amp; Labs</text>
+<text x="756.5" y="195" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Gaussian Process,</text>
+<text x="756.5" y="209" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Kalman, BayesOpt</text>
+<line x1="756.5" y1="224.0" x2="756.5" y2="249.0" stroke="#059669" stroke-width="1.6" marker-end="url(#arr-green)"/>
+<rect x="659" y="254" width="195" height="66" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="756.5" y="274" fill="#065f46" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Tối ưu &amp; Học sâu</text>
+<text x="756.5" y="292" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Bayesian Optimization</text>
+<text x="756.5" y="306" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">&amp; bất định AI</text>
+<line x1="26" y1="333" x2="854" y2="333" stroke="#e2e8f0" stroke-width="1"/>
+<text x="440.0" y="351" fill="#475569" font-size="10.6" font-weight="500" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Đầu vào: Giải tích, Đại số &amp; Xác suất cơ bản (ôn tại Ch. 00)  •  Trục thống nhất: p(θ | D) ∝ p(D | θ) p(θ)</text>
+</svg>
