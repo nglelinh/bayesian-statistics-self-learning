@@ -22,7 +22,7 @@ Sau bài này, bạn sẽ biết cách vận hành đầy đủ một quy trình
 
 ## Kiến thức cần nhớ: Phân phối Log-Normal, Độ bao phủ có điều kiện và Gộp một phần (Partial Pooling)
 
-Để làm chủ một bài toán quy mô lớn và phi đồng nhất như `diamonds`, ba công cụ lý thuyết sau đóng vai trò xương sống:
+Để làm chủ một bài toán quy mô lớn và phi đồng nhất như `diamonds`, ba công cụ lý thuyết sau đóng vai trò quan trọng:
 
 - **Phân phối Log-Normal và hiệu chỉnh bất đẳng thức Jensen:** Nếu $$\log Y \sim \mathcal{N}(\mu, \sigma^2)$$ thì $$Y = e^{\log Y}$$ có trung vị là $$e^\mu$$, nhưng vì hàm mũ lồi chặt (bất đẳng thức Jensen: $$\mathbb{E}[e^Z] > e^{\mathbb{E}[Z]}$$), kỳ vọng thực sự là $$\mathbb{E}[Y] = \exp(\mu + \sigma^2/2)$$. Quên số hạng $$\sigma^2/2$$ sẽ tạo ra sai lệch định giá thấp có hệ thống trên thang tiền tệ gốc.
 - **Đánh giá có điều kiện (Conditional Calibration) và độ bao phủ ngoài mẫu:** Một khoảng dự đoán 90% có thể đạt độ bao phủ tổng thể 92% nhờ thừa bao phủ ở 90% dữ liệu phổ thông (kim cương nhỏ), trong khi chỉ bao phủ 72% ở 10% phân khúc cao cấp (kim cương lớn). Chia miền theo dải `carat` biến kiểm định tổng thể thành kính hiển vi phát hiện sai lệch cục bộ.
@@ -216,7 +216,7 @@ Tăng $$\tau$$ để quan sát sự chuyển dịch từ gộp hoàn toàn sang 
 
 ### Giải thích: Tính tay hiệu chỉnh Log-Normal và công thức co cụm Partial Pooling
 
-Hai công thức cốt lõi ở mục 7.1 và 7.3 sẽ trở nên cực kỳ rõ ràng khi bạn tự thay số kiểm tra bằng tay:
+Hai công thức chính ở mục 7.1 và 7.3 sẽ trở nên cực kỳ rõ ràng khi bạn tự thay số kiểm tra bằng tay:
 
 **1. Kiểm chứng hiệu chỉnh Log-Normal (Can thiệp 1):**
 Giả sử mô hình `log(price)` dự đoán cho một viên kim cương cụ thể với phân phối dự báo trên thang log là $$\mathcal{N}(\mu_* = 8.0,\ \sigma_*^2 = 0.4^2)$$:

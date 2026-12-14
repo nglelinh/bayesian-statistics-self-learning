@@ -38,7 +38,7 @@ $$
 
 where each observation is evaluated as a never-before-seen point, with the model having learned from the remaining data.
 
-This idea is very powerful conceptually but computationally expensive if the model must be refit many times; WAIC and PSIS-LOO appear as two practical routes to approximate the same target.
+This idea is very useful conceptually but computationally expensive if the model must be refit many times; WAIC and PSIS-LOO appear as two practical routes to approximate the same target.
 
 ## 2. WAIC: a fully Bayesian approximation of predictive accuracy
 

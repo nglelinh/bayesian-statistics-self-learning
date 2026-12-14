@@ -271,7 +271,7 @@ A prior that is too wide often has bad consequences such as difficult sampling, 
 
 ### 11.3. Not doing a prior predictive check
 
-This throws away an extremely powerful check.
+This throws away an very useful check.
 
 ### 11.4. Not checking sensitivity
 

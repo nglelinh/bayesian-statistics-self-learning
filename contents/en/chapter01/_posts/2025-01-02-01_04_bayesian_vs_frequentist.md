@@ -211,7 +211,7 @@ Suppose a new factory line produces $$n = 5$$ widgets and **0 are defective** ($
 1. **Reach for Bayes when sample sizes are small, data is hierarchical, or you need direct probabilities for decisions:** E.g., *"what is the probability Variant B beats Variant A by at least +1%?"*
 2. **Reach for Frequentist tools when you need ultra-fast, standardized regulatory checks on huge flat datasets:** E.g., quick two-sample tests or massive industrial A/B platforms with $$n = 10^6$$.
 3. **Check frequentist calibration of your Bayesian models too (Box’s Loop):** Good Bayesians still run simulation checks to verify their 95% credible intervals achieve ~95% empirical coverage!
-4. **Recognize the hidden unity:** Ridge regression = Gaussian prior MAP; Lasso = Laplace prior MAP; Empirical Bayes bridges both worlds seamlessly.
+4. **Recognize the hidden unity:** Ridge regression = Gaussian prior MAP; Lasso = Laplace prior MAP; Empirical Bayes bridges both worlds smoothly.
 
 **Quick check.** In the 0-defects-in-5-units example above, if we instead used a flat $$\mathrm{Beta}(1, 1)$$ prior, what would the posterior Beta distribution and posterior mean be?
 

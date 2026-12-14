@@ -17,7 +17,7 @@ Dù chỉ hiệu quả trong không gian 1–2 chiều, xấp xỉ lưới là "
 
 ## Mục tiêu học tập
 
-Sau bài này, bạn cần hiểu xấp xỉ lưới (grid approximation) như cây cầu nối từ suy luận Bayes giải tay sang suy luận Bayes bằng tính toán số. Bạn cần nắm ý tưởng rời rạc hóa không gian tham số, tự tính được posterior trên một lưới đơn giản, biết cách khai thác kết quả từ lưới, đồng thời hiểu rõ vì sao phương pháp này gặp giới hạn khi số chiều tham số tăng lên.
+Sau bài này, bạn cần hiểu xấp xỉ lưới (grid approximation) như bước chuyển từ suy luận Bayes giải tay sang suy luận Bayes bằng tính toán số. Bạn cần nắm ý tưởng rời rạc hóa không gian tham số, tự tính được posterior trên một lưới đơn giản, biết cách khai thác kết quả từ lưới, đồng thời hiểu rõ vì sao phương pháp này gặp giới hạn khi số chiều tham số tăng lên.
 
 > **Ví dụ mini.** Bạn muốn suy luận $$\theta$$ sau khi quan sát 6 mặt ngửa trong 9 lần tung, nhưng thay vì xét liên tục trên toàn đoạn $$[0,1]$$, bạn chỉ đánh giá trên 5 giá trị ứng viên $$0, 0.25, 0.5, 0.75, 1$$. Đó chính là tinh thần của xấp xỉ lưới.
 >
@@ -25,11 +25,11 @@ Sau bài này, bạn cần hiểu xấp xỉ lưới (grid approximation) như c
 
 ## Kiến thức cần nhớ: Rời rạc hóa tích phân, Tính bất biến của Bayes và Lời nguyền số chiều
 
-Xấp xỉ lưới nối trực tiếp lý thuyết giải tích với tư duy tính toán số qua ba trụ cột:
+Xấp xỉ lưới nối trực tiếp lý thuyết giải tích với tư duy tính toán số qua ba phần chính:
 
 - **Xấp xỉ tích phân Riemann (Numerical Quadrature):** Tích phân mẫu số $$p(y) = \int p(y \mid \theta) p(\theta)\,d\theta$$ được xấp xỉ bằng tổng Riemann trên lưới đều $$\theta_1, \dots, \theta_M$$ có bước lưới $$\Delta\theta$$. Khi bỏ hằng số $$\Delta\theta$$ chung ở cả tử và mẫu, trọng số hậu nghiệm tại mỗi điểm lưới đơn giản là $$w_j \propto p(y \mid \theta_j) p(\theta_j)$$.
 - **Tự do tuyệt đối trong chọn Prior:** Xấp xỉ lưới phá bỏ hoàn toàn sự phụ thuộc vào tính liên hợp — bạn có thể dùng prior bậc thang, prior hỗn hợp hay prior cắt cụt chỉ bằng một dòng mảng NumPy.
-- **Lời nguyền số chiều (Curse of Dimensionality) & Cầu nối sang MCMC:** Với $$d$$ tham số và $$M = 100$$ điểm mỗi chiều, số điểm lưới là $$100^d$$: $$d = 1$$ chỉ cần $$100$$ điểm, $$d = 2$$ cần $$10^4$$ điểm, nhưng $$d = 10$$ đã vọt lên $$10^{20}$$ điểm (bất khả thi). Chính rào cản này là động lực trực tiếp dẫn sang MCMC ở Chương 3.
+- **Lời nguyền số chiều (Curse of Dimensionality) & Chuyển sang MCMC:** Với $$d$$ tham số và $$M = 100$$ điểm mỗi chiều, số điểm lưới là $$100^d$$: $$d = 1$$ chỉ cần $$100$$ điểm, $$d = 2$$ cần $$10^4$$ điểm, nhưng $$d = 10$$ đã vọt lên $$10^{20}$$ điểm (bất khả thi). Chính rào cản này là động lực trực tiếp dẫn sang MCMC ở Chương 3.
 
 ---
 
@@ -37,7 +37,7 @@ Xấp xỉ lưới nối trực tiếp lý thuyết giải tích với tư duy t
 
 Ở Bài 2.5, các cặp liên hợp cho phép tính posterior rất gọn. Tuy nhiên, trong thực tế không phải lúc nào mô hình cũng có dạng giải tích thuận tiện như vậy: prior có thể là hỗn hợp của hai niềm tin cạnh tranh, likelihood có thể không liên hợp với prior, hoặc đôi khi ta đơn giản cần một cách tính trực quan để nhìn rõ từng bước cập nhật Bayes. Trong những tình huống đó, xấp xỉ lưới là phương pháp đơn giản nhất để bắt đầu.
 
-## 1. Ý tưởng cốt lõi: thay miền liên tục bằng một tập điểm hữu hạn
+## 1. Ý chính: thay miền liên tục bằng một tập điểm hữu hạn
 
 Giả sử tham số $$\theta$$ nhận giá trị trên đoạn $$[0,1]$$. Thay vì xét vô hạn giá trị liên tục, ta chọn một tập hữu hạn gồm $$G$$ điểm lưới trên đoạn này:
 
@@ -253,7 +253,7 @@ Tốc độ tăng theo cấp số mũ này gọi là **lời nguyền số chi�
 
 ![Số điểm grid tăng bùng nổ theo số chiều tham số]({{ site.baseurl }}/img/chapter_img/chapter02/chapter02_grid_dimensionality_growth.png)
 
-## 10. Vị trí của xấp xỉ lưới trong bức tranh tổng thể
+## 10. Vị trí của xấp xỉ lưới trong tổng thể
 
 Các phương pháp tính posterior nằm trên một trục phát triển tự nhiên: **prior liên hợp** cho lời giải giải tích chính xác và nhanh khi mô hình đủ đơn giản; **xấp xỉ lưới** cung cấp phương pháp số trực quan và linh hoạt cho các mô hình ít tham số; còn **MCMC** là công cụ tổng quát dành cho các mô hình phức tạp nhiều chiều. Xấp xỉ lưới đóng vai trò cây cầu giúp ta hiểu rõ lý do cần đến các phương pháp lấy mẫu ở các chương sau.
 
@@ -273,7 +273,7 @@ Ngược lại. Xấp xỉ lưới là công cụ rất hiệu quả để xây 
 
 ## Tóm tắt
 
-**Xấp xỉ lưới (grid approximation) ước lượng posterior bằng cách rời rạc hóa không gian tham số thành một lưới điểm hữu hạn.** Phương pháp này trực quan, dễ cài đặt, không yêu cầu prior liên hợp và đặc biệt phù hợp cho các mô hình ít tham số. Hạn chế cốt lõi của nó là không mở rộng được lên không gian nhiều chiều do lời nguyền số chiều. Nếu prior liên hợp giúp ta hiểu suy luận Bayes bằng giải tích, thì xấp xỉ lưới mở ra cánh cửa sang suy luận Bayes bằng tính toán số.
+**Xấp xỉ lưới (grid approximation) ước lượng posterior bằng cách rời rạc hóa không gian tham số thành một lưới điểm hữu hạn.** Phương pháp này trực quan, dễ cài đặt, không yêu cầu prior liên hợp và đặc biệt phù hợp cho các mô hình ít tham số. Hạn chế phần chính của nó là không mở rộng được lên không gian nhiều chiều do lời nguyền số chiều. Nếu prior liên hợp giúp ta hiểu suy luận Bayes bằng giải tích, thì xấp xỉ lưới mở đường sang suy luận Bayes bằng tính toán số.
 
 ## Giải thích: Năm bước thực hiện xấp xỉ lưới không bao giờ sai
 

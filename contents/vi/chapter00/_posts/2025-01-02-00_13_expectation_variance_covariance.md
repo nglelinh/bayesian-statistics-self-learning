@@ -9,13 +9,13 @@ categories:
 lesson_type: required
 ---
 
-Nếu hai cổ phiếu mỗi mã đều có độ lệch chuẩn 10%, thì độ lệch chuẩn của tổng hai cổ phiếu đó bằng bao nhiêu? Nhiều người phản xạ trả lời 20% — nhưng tùy vào **hiệp phương sai (covariance)** giữa chúng, đáp án thực tế có thể nằm bất kỳ đâu từ **0%** (tương quan âm hoàn hảo — triệt tiêu rủi ro!) cho tới **20%** (tương quan dương hoàn hảo)! Làm chủ kỳ vọng, phương sai và hiệp phương sai là chìa khóa để hiểu cả rủi ro danh mục lẫn **độ bất định tương quan giữa các tham số trong hậu nghiệm Bayes**.
+Nếu hai cổ phiếu mỗi mã đều có độ lệch chuẩn 10%, thì độ lệch chuẩn của tổng hai cổ phiếu đó bằng bao nhiêu? Nhiều người phản xạ trả lời 20% — nhưng tùy vào **hiệp phương sai (covariance)** giữa chúng, đáp án thực tế có thể nằm bất kỳ đâu từ **0%** (tương quan âm hoàn hảo — triệt tiêu rủi ro!) cho tới **20%** (tương quan dương hoàn hảo)! Làm chủ kỳ vọng, phương sai và hiệp phương sai là điều quan trọng để hiểu cả rủi ro danh mục lẫn **độ bất định tương quan giữa các tham số trong hậu nghiệm Bayes**.
 
 Bài học này rèn luyện thành phản xạ các quy tắc tuyến tính của kỳ vọng, công thức phương sai của tổng và ý nghĩa hình học của hiệp phương sai / hệ số tương quan.
 
 ---
 
-## Kiến thức cần nhớ: Bốn đồng nhất thức Moment trụ cột trong Thống kê Bayes
+## Kiến thức cần nhớ: Bốn đồng nhất thức Moment phần chính trong Thống kê Bayes
 
 1. **Tính tuyến tính của Kỳ vọng (Luôn đúng mọi lúc!):** $$\mathbb{E}[aX + bY + c] = a\mathbb{E}[X] + b\mathbb{E}[Y] + c$$ đúng **kể cả khi $$X$$ và $$Y$$ phụ thuộc chặt vào nhau**!
 2. **Quy tắc biến đổi & tổng Phương sai:** $$\mathrm{Var}(aX + b) = a^2\mathrm{Var}(X)$$, và với hai biến bất kỳ: $$\mathrm{Var}(X + Y) = \mathrm{Var}(X) + \mathrm{Var}(Y) + 2\mathrm{Cov}(X, Y)$$.

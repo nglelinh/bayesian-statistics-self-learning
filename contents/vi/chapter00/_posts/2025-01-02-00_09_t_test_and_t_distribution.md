@@ -21,11 +21,11 @@ Sau khi hoàn thành bài học này, bạn sẽ hiểu rõ bản chất của *
 
 ## Kiến thức cần nhớ: Bất định của phương sai, Phân phối đuôi nặng và Hậu nghiệm biên Student-$$t$$
 
-Ba trụ cột kết nối bài T-test cổ điển với tư duy Bayes chuyên sâu:
+Ba phần chính kết nối bài T-test cổ điển với tư duy Bayes chuyên sâu:
 
 - **Hậu quả của việc ước lượng $$\sigma$$ từ mẫu nhỏ:** Khi cỡ mẫu $$n$$ nhỏ, độ lệch chuẩn mẫu $$s$$ có thể ngẫu nhiên bị ước lượng *quá nhỏ*, làm tỷ số $$t = (\bar{x} - \mu_0)/(s/\sqrt{n})$$ phình to bất thường. Bậc tự do $$\nu = n - 1$$ điều chỉnh độ dày của hai đuôi để bù đắp cho chính sự bất định này.
 - **Biểu diễn hỗn hợp tỷ lệ (Scale Mixture of Normals):** Về mặt giải tích, một phân phối Student-$$t$$ thực chất là hỗn hợp vô hạn các phân phối Chuẩn có cùng trung bình nhưng phương sai biến thiên theo phân phối Inverse-Gamma. Chính cấu trúc hỗn hợp này giúp Student-$$t$$ "chấp nhận" ngoại lai mà không bị kéo lệch tâm mạnh như phân phối Chuẩn.
-- **Cầu nối sang Thống kê Bayes (Mô hình BEST của Kruschke):** Thay vì chỉ ra một p-value nhị phân từ T-test, cách tiếp cận Bayes đặt likelihood Student-$$t$$ cho từng nhóm và tính phân phối hậu nghiệm của hiệu hai trung bình $$\mu_1 - \mu_2$$, hiệu độ lệch chuẩn $$\sigma_1 - \sigma_2$$ và độ lớn hiệu ứng (*effect size*) cùng một lúc.
+- **Chuyển sang Thống kê Bayes (Mô hình BEST của Kruschke):** Thay vì chỉ ra một p-value nhị phân từ T-test, cách tiếp cận Bayes đặt likelihood Student-$$t$$ cho từng nhóm và tính phân phối hậu nghiệm của hiệu hai trung bình $$\mu_1 - \mu_2$$, hiệu độ lệch chuẩn $$\sigma_1 - \sigma_2$$ và độ lớn hiệu ứng (*effect size*) cùng một lúc.
 
 ---
 
@@ -265,7 +265,7 @@ $$
 
 ## Hạn chế của T-test và Hướng tiếp cận Bayesian
 
-T-test kế thừa các giới hạn cốt lõi của p-value: nó chỉ trả về $$P(\text{data} \mid H_0)$$ thay vì $$P(H_0 \mid \text{data})$$, dễ dẫn tới quyết định nhị phân theo ngưỡng cố định, không tích hợp được kiến thức tiên nghiệm và có thể sai lệch khi các giả định bị vi phạm.
+T-test kế thừa các giới hạn phần chính của p-value: nó chỉ trả về $$P(\text{data} \mid H_0)$$ thay vì $$P(H_0 \mid \text{data})$$, dễ dẫn tới quyết định nhị phân theo ngưỡng cố định, không tích hợp được kiến thức tiên nghiệm và có thể sai lệch khi các giả định bị vi phạm.
 
 ### Hướng tiếp cận Bayesian
 
@@ -286,7 +286,7 @@ Hãy đi chậm qua 4 bước để vừa làm chủ phép tính tay T-test cổ
 1. **Tính trung bình mẫu $$\bar{x}$$ và độ lệch chuẩn mẫu $$s$$** (chia cho $$n - 1$$, bậc tự do $$\nu = n - 1$$).
 2. **Tính sai số chuẩn $$\text{SE} = s/\sqrt{n}$$:** Đo độ dao động dự kiến của trung bình mẫu.
 3. **Tính thống kê $$t = \frac{\bar{x} - \mu_0}{\text{SE}}$$** và so với giá trị tới hạn $$t_{\nu, 0.975}$$ (với $$\nu = 3$$ là $$3.182$$, lớn hơn hẳn mốc $$1.96$$ của phân phối Chuẩn!).
-4. **Góc nhìn Bayes tương ứng:** Với prior không thông tin chuẩn hóa $$p(\mu, \sigma^2) \propto 1/\sigma^2$$, phân phối hậu nghiệm chính xác của $$\mu$$ sau khi tích phân hóa $$\sigma^2$$ chính là phân phối Student-$$t$$ dịch chuyển:
+4. **Cách nhìn Bayes tương ứng:** Với prior không thông tin chuẩn hóa $$p(\mu, \sigma^2) \propto 1/\sigma^2$$, phân phối hậu nghiệm chính xác của $$\mu$$ sau khi tích phân hóa $$\sigma^2$$ chính là phân phối Student-$$t$$ dịch chuyển:
    $$\frac{\mu - \bar{x}}{s/\sqrt{n}} \;\Big\vert\; \text{data} \;\sim\; t_{n-1}.$$
 
 ### Ví dụ tính toán làm từng bước: 4 mẻ thí nghiệm nhỏ kiểm tra hàm lượng chuẩn $$\mu_0 = 100$$

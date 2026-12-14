@@ -18,7 +18,7 @@ This lesson extends single-predictor Bayesian regression to multiple predictors 
 ## Key ideas: Partial Effects, Standardization, and Posterior Geometry
 
 1. **Conditional ("Holding Other Predictors Constant") Interpretation:** In multiple regression, $$\beta_1$$ answers *"what is the expected change in $$Y$$ for a 1-unit increase in $$X_1$$ among observations with the **exact same** value of $$X_2$$?"*—not the raw marginal correlation!
-2. **Why Standardizing Predictors ($$z = (x - \bar{x})/s_x$$) Is a Bayesian Superpower:** Removes arbitrary unit scales (mm vs. km), centers the intercept $$\alpha$$ at the mean outcome (breaking correlation between $$\alpha$$ and slopes $$\beta_j$$), and lets you apply clean weakly informative priors like $$\beta_j \sim \mathcal{N}(0, 1)$$!
+2. **Why Standardizing Predictors ($$z = (x - \bar{x})/s_x$$) Is a Bayesian Strength:** Removes arbitrary unit scales (mm vs. km), centers the intercept $$\alpha$$ at the mean outcome (breaking correlation between $$\alpha$$ and slopes $$\beta_j$$), and lets you apply clean weakly informative priors like $$\beta_j \sim \mathcal{N}(0, 1)$$!
 3. **Spurious vs. Masked Relationships:** Controlling for a second predictor can *reveal* a spurious correlation (when $$X_2$$ causes both $$X_1$$ and $$Y$$) OR *unmask* a real relationship that was previously hidden by two opposing effects!
 4. **Posterior Uncertainty Reflects Shared Information:** When predictors share variance, Bayesian multiple regression automatically widens the marginal posterior intervals of $$\beta_1, \beta_2$$ to honestly reflect what the data cannot separate.
 

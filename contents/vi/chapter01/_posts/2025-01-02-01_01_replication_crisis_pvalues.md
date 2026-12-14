@@ -11,7 +11,7 @@ lesson_type: required
 
 Năm 2015, dự án *Open Science Collaboration* công bố kết quả gây chấn động cộng đồng khoa học trên tạp chí *Science*: khi 270 nhà nghiên cứu lặp lại cẩn thận 100 thí nghiệm tâm lý học từng đăng trên các tạp chí hàng đầu, chưa đầy 40% tái lập được kết quả có ý nghĩa thống kê. Trước đó một thập kỷ, John Ioannidis đã cảnh báo trong bài báo nổi tiếng *"Why Most Published Research Findings Are False"* (2005) rằng sự kết hợp giữa ngưỡng cứng $$p < 0.05$$, mẫu nhỏ và thiên lệch công bố đang sản sinh hàng loạt phát hiện giả.
 
-Bài học này mở đầu Chương 1 bằng cách mổ xẻ đúng căn nguyên toán học của cuộc khủng hoảng đó — không phải để bài bác công cụ tần suất một cách cảm tính, mà để thấy rõ câu hỏi cốt lõi nào mà $$p$$-value vốn không được thiết kế để trả lời.
+Bài học này mở đầu Chương 1 bằng cách mổ xẻ đúng căn nguyên toán học của cuộc khủng hoảng đó — không phải để bài bác công cụ tần suất một cách cảm tính, mà để thấy rõ câu hỏi chính nào mà $$p$$-value vốn không được thiết kế để trả lời.
 
 ---
 
@@ -25,11 +25,11 @@ Sau bài này, bạn cần nắm được ba nội dung chính. Thứ nhất, v�
 
 ## Kiến thức cần nhớ: Kiểm định giả thuyết, Dương tính giả và Khủng hoảng tái lập
 
-Để hiểu sâu cơ chế toán học đứng sau khủng hoảng tái lập, cần liên kết ba trụ cột:
+Để hiểu sâu cơ chế toán học đứng sau khủng hoảng tái lập, cần liên kết ba phần chính:
 
 - **Kiểm định giả thuyết không (NHST & p-value):** $$p$$-value là xác suất có điều kiện $$P(\text{dữ liệu cực đoan như thế này hoặc hơn} \mid H_0)$$. Nó giả định trước rằng giả thuyết không $$H_0$$ đúng, hoàn toàn không phải xác suất $$P(H_0 \mid \text{dữ liệu})$$.
 - **Lực kiểm định và Tỷ lệ nền (Power & Base Rate):** Xác suất một kết quả có $$p < 0.05$$ thực sự là phát hiện thật phụ thuộc mạnh vào hai yếu tố thường bị bỏ quên: tỷ lệ giả thuyết thật trong lĩnh vực đó (prior $$P(H_1)$$) và lực kiểm định ($$1 - \beta$$).
-- **Cầu nối sang Thống kê Bayes:** Thống kê Bayes đặt trực tiếp câu hỏi mà nhà khoa học thực sự muốn biết — $$P(H_1 \mid \text{dữ liệu})$$ và phân phối hậu nghiệm của độ lớn hiệu ứng — đồng thời miễn nhiễm với lỗi dừng thu thập tùy ý (*optional stopping*) nhờ nguyên lý hợp lý (*likelihood principle*).
+- **Chuyển sang Thống kê Bayes:** Thống kê Bayes đặt trực tiếp câu hỏi mà nhà khoa học thực sự muốn biết — $$P(H_1 \mid \text{dữ liệu})$$ và phân phối hậu nghiệm của độ lớn hiệu ứng — đồng thời miễn nhiễm với lỗi dừng thu thập tùy ý (*optional stopping*) nhờ nguyên lý hợp lý (*likelihood principle*).
 
 ---
 
@@ -149,15 +149,15 @@ P-value không phân biệt được một giả thuyết quen thuộc như “a
 
 Video dài khoảng 16 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): áp cùng một bằng chứng (Bayes Factor ×10) cho thuốc cải tiến (Prior 50% → 90.9%) và năng lực ngoại cảm ESP (Prior 0.1% → chỉ 0.99%).
 
-## 10. Vấn đề cốt lõi: p-value trả lời sai câu hỏi
+## 10. Vấn đề chính: p-value trả lời sai câu hỏi
 
-Đây là điểm quan trọng nhất của bài học. Nhà khoa học thường muốn biết giả thuyết nào đáng tin hơn, tham số có thể nằm trong khoảng nào, dữ liệu ủng hộ giả thuyết mạnh đến mức nào, và độ bất định còn lại là bao nhiêu. Trong khi đó, p-value lại trả lời một câu hỏi khác: nếu giả thuyết không $$H_0$$ đúng thì dữ liệu này bất thường đến đâu. Nó có thể hữu ích trong một số bối cảnh kiểm định nhất định, nhưng không phải câu trả lời trực tiếp cho mối quan tâm khoa học cốt lõi.
+Đây là điểm quan trọng nhất của bài học. Nhà khoa học thường muốn biết giả thuyết nào đáng tin hơn, tham số có thể nằm trong khoảng nào, dữ liệu ủng hộ giả thuyết mạnh đến mức nào, và độ bất định còn lại là bao nhiêu. Trong khi đó, p-value lại trả lời một câu hỏi khác: nếu giả thuyết không $$H_0$$ đúng thì dữ liệu này bất thường đến đâu. Nó có thể hữu ích trong một số bối cảnh kiểm định nhất định, nhưng không phải câu trả lời trực tiếp cho mối quan tâm khoa học chính.
 
 ## 11. Vì sao bài này mở đường cho thống kê Bayes?
 
 Thống kê Bayes hấp dẫn không phải vì phủ nhận p-value, mà vì hướng đến việc trả lời trực tiếp hơn những câu hỏi ta thực sự quan tâm: xác suất của giả thuyết sau khi quan sát dữ liệu, phân phối của tham số chưa biết, mức độ bất định hiện tại và cách cập nhật niềm tin khi có thông tin mới. Bài học này đóng vai trò khởi động cho Chương 1 bằng cách chỉ ra vì sao nhiều nhà nghiên cứu cảm thấy cách suy luận truyền thống là chưa đủ.
 
-> **3 ý cần nhớ.** Khủng hoảng tái lập không chỉ là lỗi cá nhân của từng nhà nghiên cứu mà còn là vấn đề của cả hệ thống suy luận và cơ chế khuyến khích công bố; p-value dễ bị hiểu sai vì nó trả lời một câu hỏi khác với câu hỏi khoa học cốt lõi; và khi p-value trở thành mục tiêu phải đạt, p-hacking cùng thiên lệch công bố gần như chắc chắn sẽ xuất hiện.
+> **3 ý cần nhớ.** Khủng hoảng tái lập không chỉ là lỗi cá nhân của từng nhà nghiên cứu mà còn là vấn đề của cả hệ thống suy luận và cơ chế khuyến khích công bố; p-value dễ bị hiểu sai vì nó trả lời một câu hỏi khác với câu hỏi khoa học chính; và khi p-value trở thành mục tiêu phải đạt, p-hacking cùng thiên lệch công bố gần như chắc chắn sẽ xuất hiện.
 
 ## Giải thích: Tại sao $$p < 0.05$$ không có nghĩa là xác suất sai chỉ 5%?
 

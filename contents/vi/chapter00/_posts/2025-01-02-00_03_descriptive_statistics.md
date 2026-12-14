@@ -21,7 +21,7 @@ Sau khi hoàn thành bài học này, bạn sẽ hiểu rằng thống kê mô t
 
 ## Kiến thức cần nhớ: Thống kê mô tả, Thống kê bền vững và Tóm tắt Hậu nghiệm Bayes
 
-Ba trụ cột gắn kết bài học này với suy diễn Bayes hiện đại:
+Ba phần chính gắn kết bài học này với suy diễn Bayes hiện đại:
 
 - **Tâm và Độ phân tán (Location & Scale):** Trung bình (*mean*), trung vị (*median*) và yếu vị (*mode*) đo vị trí trung tâm; phương sai (*variance*), độ lệch chuẩn (*SD*) và khoảng tứ phân vị (*IQR*) đo mức độ trải rộng. Trong lý thuyết quyết định Bayes, chọn **posterior mean** tối thiểu hóa sai số bình phương kỳ vọng ($$L_2$$ loss), còn chọn **posterior median** tối thiểu hóa sai số tuyệt đối kỳ vọng ($$L_1$$ loss)!
 - **Thống kê bền vững (Robust Statistics):** Trung bình và độ lệch chuẩn rất nhạy với ngoại lai (*outliers*), trong khi trung vị và IQR bền vững hơn nhiều. Tương tự, khi hậu nghiệm bị lệch (như phân phối của phương sai $$\sigma^2$$ hoặc tỷ lệ gần 0), median và khoảng tin cậy (credible interval) cho bức tranh trung thực hơn mean ± SD.
@@ -116,7 +116,7 @@ Hạn chế của phương sai là đơn vị đo bị bình phương so với d
 
 $$s = \sqrt{s^2}$$
 
-Độ lệch chuẩn có cùng đơn vị với dữ liệu gốc và có thể hiểu như độ lệch điển hình của các quan sát so với trung bình. Trong phân tích Bayesian, phương sai (hoặc độ chính xác — nghịch đảo của phương sai) là tham số then chốt cần ước lượng; chẳng hạn với mô hình $$y_i \sim \mathcal{N}(\mu, \sigma^2)$$, $$\sigma^2$$ là phương sai và $$s^2$$ là ước lượng tự nhiên từ mẫu.
+Độ lệch chuẩn có cùng đơn vị với dữ liệu gốc và có thể hiểu như độ lệch điển hình của các quan sát so với trung bình. Trong phân tích Bayesian, phương sai (hoặc độ chính xác — nghịch đảo của phương sai) là tham số quan trọng cần ước lượng; chẳng hạn với mô hình $$y_i \sim \mathcal{N}(\mu, \sigma^2)$$, $$\sigma^2$$ là phương sai và $$s^2$$ là ước lượng tự nhiên từ mẫu.
 
 ### Phân vị và Khoảng Tứ phân vị: Thống kê Bền vững
 

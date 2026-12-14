@@ -74,7 +74,7 @@ $$
 
 The meaning of the posterior predictive distribution is that we infer not only about the parameters, but also about future data or data replicated from the model itself.
 
-This is the bridge between estimation and prediction.
+This is the link between estimation and prediction.
 
 *Reading the formula above*:
 

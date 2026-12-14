@@ -25,7 +25,7 @@ Video dài khoảng 31 giây (có thuyết minh tiếng Việt): 5 mạng nơ-ro
 
 ## Mục tiêu học tập
 
-- Phân biệt hai loại bất định cốt lõi trong học máy: **Bất định Ngẫu nhiên (Aleatoric Uncertainty)** và **Bất định Nhận thức (Epistemic Uncertainty)**.
+- Phân biệt hai loại bất định chính trong học máy: **Bất định Ngẫu nhiên (Aleatoric Uncertainty)** và **Bất định Nhận thức (Epistemic Uncertainty)**.
 - Hiểu cách mạng nơ-ron Bayes (BNN) đặt prior $$p(\mathbf{W})$$ lên trọng số (và mối liên hệ trực tiếp với **Weight Decay / L2 Regularization**).
 - Nắm ba phương pháp thực tế dễ triển khai trong công nghiệp: **Laplace Approximation**, **Monte Carlo Dropout**, và **Deep Ensembles**.
 

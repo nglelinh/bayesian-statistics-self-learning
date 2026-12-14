@@ -21,11 +21,11 @@ Sau bài này, bạn sẽ sử dụng mô phỏng như một công cụ suy lu�
 
 ## Kiến thức cần nhớ: Mô hình sinh dữ liệu, Monte Carlo và Kiểm chứng quy trình Bayes
 
-Mô phỏng kết nối ba trụ cột quan trọng của khoa học dữ liệu định lượng:
+Mô phỏng kết nối ba phần chính quan trọng của khoa học dữ liệu định lượng:
 
 - **Mô hình sinh dữ liệu (Generative Modeling):** Muốn mô phỏng, bạn buộc phải viết rõ ràng từng bước dữ liệu được tạo ra như thế nào (từ tham số đến quan sát). Nếu viết được hàm sinh dữ liệu, bạn đã hiểu trọn vẹn cấu trúc xác suất của bài toán.
 - **Tích phân Monte Carlo (Monte Carlo Integration):** Mọi xác suất $$P(A)$$ hay kỳ vọng $$\mathbb{E}[g(X)]$$ đều có thể xấp xỉ bằng tần suất thực nghiệm trên $$M$$ lần mô phỏng độc lập, với sai số giảm theo $$1/\sqrt{M}$$.
-- **Cầu nối sang Thống kê Bayes (Prior & Posterior Predictive Checks):** Toàn bộ quy trình Bayes hiện đại xoay quanh mô phỏng: *Prior predictive simulation* kiểm tra xem prior có sinh ra dữ liệu hợp lý không, *Simulation-Based Calibration (SBC)* kiểm tra thuật toán suy diễn có khôi phục được tham số thật không, và *Posterior predictive simulation* kiểm tra mô hình sau khi khớp có tái tạo được dữ liệu thực tế không.
+- **Chuyển sang Thống kê Bayes (Prior & Posterior Predictive Checks):** Toàn bộ quy trình Bayes hiện đại xoay quanh mô phỏng: *Prior predictive simulation* kiểm tra xem prior có sinh ra dữ liệu hợp lý không, *Simulation-Based Calibration (SBC)* kiểm tra thuật toán suy diễn có khôi phục được tham số thật không, và *Posterior predictive simulation* kiểm tra mô hình sau khi khớp có tái tạo được dữ liệu thực tế không.
 
 ---
 
@@ -77,7 +77,7 @@ Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung 
 
 ## 5) Liên hệ trực tiếp với thống kê Bayesian
 
-Mô phỏng là "phòng thí nghiệm" cốt lõi của quy trình làm việc Bayesian (Bayesian workflow): nó cho phép thực hiện kiểm tra dự báo tiên nghiệm (prior predictive check), kiểm tra dự báo hậu nghiệm (posterior predictive check) và đánh giá độ ổn định của quyết định khi thay đổi giả định đầu vào. Nói gọn lại, mô phỏng rèn luyện tư duy "mô hình quy định dạng dữ liệu sinh ra" (model implies data).
+Mô phỏng là "phòng thí nghiệm" phần chính của quy trình làm việc Bayesian (Bayesian workflow): nó cho phép thực hiện kiểm tra dự báo tiên nghiệm (prior predictive check), kiểm tra dự báo hậu nghiệm (posterior predictive check) và đánh giá độ ổn định của quyết định khi thay đổi giả định đầu vào. Nói gọn lại, mô phỏng rèn luyện tư duy "mô hình quy định dạng dữ liệu sinh ra" (model implies data).
 
 ### Video ngắn: Kiểm chứng Phục hồi Tham số (Parameter Recovery) & SBC
 
@@ -128,7 +128,7 @@ Giả sử bạn mô phỏng bài toán kiểm tra xem tổng của 2 viên xúc
 ## Câu hỏi tự luyện
 
 1. Nêu một khái niệm xác suất mà bạn hay nhầm lẫn và thiết kế một thí nghiệm mô phỏng nhỏ để tự kiểm chứng.
-2. Vì sao mô phỏng là cầu nối hiệu quả giữa công thức toán học và mã lập trình?
+2. Vì sao mô phỏng là liên kết hiệu quả giữa công thức toán học và mã lập trình?
 3. Khi kết quả mô phỏng khác xa kỳ vọng ban đầu, bạn nên kiểm tra những yếu tố nào trước tiên?
 
 ## Tài liệu tham khảo

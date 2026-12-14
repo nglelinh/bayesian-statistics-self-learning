@@ -22,7 +22,7 @@ Sau khi hoàn thành bài học này, bạn sẽ hiểu **chọn biến (feature
 
 ## Kiến thức cần nhớ: Không gian $$2^p$$ mô hình, PIP và Prior Co cụm Thưa
 
-Để nắm chắc chiến lược chọn lọc biến Bayes, hãy kết nối ba trụ cột:
+Để nắm chắc chiến lược chọn lọc biến Bayes, hãy kết nối ba phần chính:
 
 - **Vấn đề tổ hợp $$2^p$$ mô hình & Bất ổn của Stepwise:** Với $$p$$ biến dự báo, có tới $$2^p$$ tập con mô hình khả dĩ. Các thuật toán tham lam chọn ra đúng một tập con duy nhất thường đánh giá quá cao độ chắc chắn của các hệ số còn lại (*post-selection inference bias*).
 - **Spike-and-Slab & Xác suất chọn biến (PIP):** Mô hình hóa mỗi hệ số qua biến chỉ thị $$\gamma_j \in \{0, 1\}$$: nếu $$\gamma_j = 0$$ hệ số nằm ở đỉnh nhọn tại 0 (*spike*); nếu $$\gamma_j = 1$$ hệ số lấy từ phân phối rộng (*slab*). Trung bình hậu nghiệm $$\mathrm{PIP}_j = P(\gamma_j = 1 \mid y)$$ cho biết xác suất biến $$j$$ thuộc mô hình.

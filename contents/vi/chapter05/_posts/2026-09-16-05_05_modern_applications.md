@@ -85,11 +85,11 @@ Một khoảng hậu nghiệm hẹp cho $$\beta_{\text{xử lý}}$$ sau khi đư
 
 ## Ứng dụng
 
-Thử nghiệm trên nền tảng thị trường, mô hình xếp hạng có kiểm soát, cá nhân hóa điều trị và diễn giải đặc trưng nhúng đều là bài toán hồi quy đa biến kết hợp với câu hỏi nhân quả. Góc nhìn Bayes bổ sung một thông tin mà OLS thường dễ làm mờ đi: mức độ bất định còn lại sau khi đã khai báo rõ cấu trúc mô hình.
+Thử nghiệm trên nền tảng thị trường, mô hình xếp hạng có kiểm soát, cá nhân hóa điều trị và diễn giải đặc trưng nhúng đều là bài toán hồi quy đa biến kết hợp với câu hỏi nhân quả. Cách nhìn Bayes bổ sung một thông tin mà OLS thường dễ làm mờ đi: mức độ bất định còn lại sau khi đã khai báo rõ cấu trúc mô hình.
 
 ## Giới hạn và hướng mở rộng
 
-Học DAG thuần túy từ dữ liệu quan sát không giải quyết được tính không nhận diện (non-identifiability) nếu thiếu giả định cấu trúc. Causal Transformer cũng đòi hỏi các giả định về thứ tự thời gian và tính cân bằng biểu diễn. Bài này chỉ giới thiệu cầu nối ứng dụng chứ không thay thế một học phần đầy đủ về suy luận nhân quả. Ở Chương 6, ta sẽ mở rộng họ hàm hợp lý cho các biến kết quả không tuân theo phân phối Chuẩn, nhưng các nguyên tắc về confounding vẫn giữ nguyên giá trị.
+Học DAG thuần túy từ dữ liệu quan sát không giải quyết được tính không nhận diện (non-identifiability) nếu thiếu giả định cấu trúc. Causal Transformer cũng đòi hỏi các giả định về thứ tự thời gian và tính cân bằng biểu diễn. Bài này chỉ giới thiệu liên kết ứng dụng chứ không thay thế một học phần đầy đủ về suy luận nhân quả. Ở Chương 6, ta sẽ mở rộng họ hàm hợp lý cho các biến kết quả không tuân theo phân phối Chuẩn, nhưng các nguyên tắc về confounding vẫn giữ nguyên giá trị.
 
 ## Video tham khảo
 

@@ -22,7 +22,7 @@ Sau bài này, bạn sẽ thực hành trọn vẹn một quy trình hồi quy B
 
 ## Kiến thức cần nhớ: Phương sai giải thích được, Thống kê đuôi và Nhiễu cộng vs. Nhiễu nhân
 
-Để đọc hiểu trọn vẹn nghiên cứu tình huống `tips`, cần nắm chắc ba khái niệm cầu nối giữa thống kê mô tả và mô hình hóa Bayes:
+Để đọc hiểu trọn vẹn nghiên cứu tình huống `tips`, cần nắm chắc ba khái niệm liên kết giữa thống kê mô tả và mô hình hóa Bayes:
 
 - **Tương quan tuyến tính và phần phương sai chưa giải thích ($$1 - R^2$$):** Hệ số tương quan $$r_{xy} \approx 0.676$$ kéo theo $$R^2 \approx 0.46$$, nghĩa là hơn một nửa (54%) biến thiên của tiền boa nằm ngoài đường thẳng theo `total_bill`. Điều này báo trước rằng việc mô hình hóa phần nhiễu $$\sigma$$ và kiểm tra cấu trúc phần dư quan trọng không kém việc ước lượng hệ số dốc.
 - **Hành vi vùng đuôi (Tail Behavior) và thống kê chỉ thị:** Trung bình mẫu rất "dễ chiều" — ngay cả mô hình sai phân phối vẫn thường tái tạo đúng trung bình. Các thống kê đuôi như phân vị 95% $$Q_{0.95}(y)$$ hay tỷ lệ vượt ngưỡng $$\frac{1}{n}\sum \mathbf{1}(y_i > 6)$$ mới là phép thử sắc bén để phát hiện sự bất đối xứng và đuôi dày.
@@ -192,7 +192,7 @@ Khi PPC và phần dư chỉ ra rằng mô hình tuyến tính cơ sở dự đo
 - Mô hình hóa độ nhiễu $$\sigma$$ thay đổi theo biến dự báo `total_bill`.
 - Bổ sung thành phần phi tuyến nhẹ (như spline hoặc đa thức bậc thấp).
 
-Nguyên tắc cốt lõi là mọi chỉnh sửa đều phải xuất phát trực tiếp từ dấu hiệu sai lệch mà PPC và phân tích phần dư chỉ ra, thay vì thử nghiệm cảm tính.
+Nguyên tắc chính là mọi chỉnh sửa đều phải xuất phát trực tiếp từ dấu hiệu sai lệch mà PPC và phân tích phần dư chỉ ra, thay vì thử nghiệm cảm tính.
 
 ### 7.1. So sánh ba phương án mô hình
 
@@ -224,7 +224,7 @@ Trên tập dữ liệu `tips`, ta đã đi trọn sáu bước của quy trình
 - **Sửa mô hình theo cảm tính:** áp dụng các phép biến đổi tùy hứng mà không gắn với bằng chứng từ PPC hay phần dư sẽ làm mất tính kỷ luật khoa học.
 - **Không nêu rõ phạm vi tin cậy:** một mô hình có thể hoạt động tốt ở vùng hóa đơn trung bình nhưng kém ổn định ở vùng hóa đơn rất lớn; cần nêu rõ giới hạn này khi báo cáo.
 
-## 10. Điểm cốt lõi cần giữ lại
+## 10. Điểm chính cần giữ lại
 
 Một quy trình làm việc Bayes hoàn chỉnh luôn vận hành theo vòng lặp: **mô hình hóa $$\to$$ kiểm tra $$\to$$ dự đoán $$\to$$ điều chỉnh**. Ngay cả với một tập dữ liệu gọn như `tips`, việc đi đủ vòng lặp này là điều kiện cần để đưa ra kết luận có trách nhiệm.
 

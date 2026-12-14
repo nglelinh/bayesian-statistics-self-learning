@@ -9,9 +9,9 @@ categories:
 lesson_type: optional
 ---
 
-Dù các mô hình học sâu ngày nay có hàng tỷ tham số, những cặp liên hợp giản dị như Beta–Binomial hay Gamma–Poisson vẫn đang chạy trong trái tim của nhiều hệ thống công nghiệp khổng lồ: từ thuật toán *Thompson Sampling* phân bổ quảng cáo theo thời gian thực, hệ thống ước lượng tỷ lệ lỗi vi dịch vụ (microservices) đến các bộ lọc dự báo nhu cầu bán lẻ có hàng triệu mã hàng.
+Dù các mô hình học sâu ngày nay có hàng tỷ tham số, những cặp liên hợp giản dị như Beta–Binomial hay Gamma–Poisson vẫn đang chạy trong phần chính của nhiều hệ thống công nghiệp khổng lồ: từ thuật toán *Thompson Sampling* phân bổ quảng cáo theo thời gian thực, hệ thống ước lượng tỷ lệ lỗi vi dịch vụ (microservices) đến các bộ lọc dự báo nhu cầu bán lẻ có hàng triệu mã hàng.
 
-Bài tổng kết Chương 2 này kết nối các khái niệm cốt lõi — prior, likelihood, posterior, liên hợp và xấp xỉ lưới — với cách kỹ sư dữ liệu ứng dụng chúng để ra quyết định nhanh, ổn định và có kiểm soát bất định trong thực tế.
+Bài tổng kết Chương 2 này kết nối các khái niệm chính — prior, likelihood, posterior, liên hợp và xấp xỉ lưới — với cách kỹ sư dữ liệu ứng dụng chúng để ra quyết định nhanh, ổn định và có kiểm soát bất định trong thực tế.
 
 ---
 
@@ -21,7 +21,7 @@ Sau bài học tùy chọn này, bạn sẽ nhìn nhận prior liên hợp (conj
 
 ## Kiến thức cần nhớ: Cập nhật liên hợp trong hệ thống trực tuyến và Thử nghiệm thích nghi
 
-Ba trụ cột ứng dụng dưới đây giải thích vì sao kiến thức Chương 2 có sức sống bền bỉ trong kỹ thuật hiện đại:
+Ba phần chính ứng dụng dưới đây giải thích vì sao kiến thức Chương 2 có sức sống bền bỉ trong kỹ thuật hiện đại:
 
 - **Cập nhật trực tuyến chi phí $$O(1)$$ (Streaming Conjugate Updates):** Trong các hệ thống thời gian thực xử lý hàng triệu sự kiện mỗi giây, không thể chạy MCMC lại từ đầu mỗi khi có một lượt nhấp chuột mới. Mô hình Beta–Binomial và Gamma–Poisson cho phép cập nhật hậu nghiệm tức thì chỉ bằng phép cộng số đếm.
 - **Thompson Sampling (Multi-Armed Bandits):** Thay vì chia đều lưu lượng 50/50 trong suốt thí nghiệm A/B, thuật toán rút ngẫu nhiên một mẫu $$\tilde p_a \sim \text{Beta}(\alpha_a, \beta_a)$$ từ hậu nghiệm của mỗi phương án và chọn phương án có mẫu lớn nhất — tự động giảm thiểu tổn thất cơ hội (*regret*).
@@ -77,7 +77,7 @@ Các sự kiện hạ tầng, suy giảm chất lượng luồng dữ liệu và
 
 ### 4. Khi tính liên hợp không còn đáp ứng: từ lưới đến lập trình xác suất
 
-Các thư viện lập trình xác suất như Stan, PyMC và NumPyro đều coi mô hình liên hợp là trường hợp không cần tiêu tốn tài nguyên cho bộ lấy mẫu, còn các mô hình không liên hợp chính là lý do thuật toán NUTS ra đời. Xấp xỉ lưới vẫn giữ vai trò hình dung cốt lõi: nó cho thấy tích chưa chuẩn hóa $$p(y\mid\theta)p(\theta)$$ như một bề mặt mật độ trên không gian tham số. Hamiltonian Monte Carlo (trình bày ở Chương 4) là công cụ dùng khi bề mặt đó có quá nhiều chiều để dựng lưới. Sau đó, Pathfinder (Zhang, Carpenter, Gelman và Vehtari, 2022) sử dụng quỹ đạo tối ưu quasi-Newton để dựng nhanh một xấp xỉ Gaussian quanh vùng mật độ cao đó, thường dùng làm bước khởi tạo (warm start). Các khái niệm của Chương 2 không bị thay thế, mà được tự động hóa bằng các công cụ tính toán hiện đại.
+Các thư viện lập trình xác suất như Stan, PyMC và NumPyro đều coi mô hình liên hợp là trường hợp không cần tiêu tốn tài nguyên cho bộ lấy mẫu, còn các mô hình không liên hợp chính là lý do thuật toán NUTS ra đời. Xấp xỉ lưới vẫn giữ vai trò hình dung chính: nó cho thấy tích chưa chuẩn hóa $$p(y\mid\theta)p(\theta)$$ như một bề mặt mật độ trên không gian tham số. Hamiltonian Monte Carlo (trình bày ở Chương 4) là công cụ dùng khi bề mặt đó có quá nhiều chiều để dựng lưới. Sau đó, Pathfinder (Zhang, Carpenter, Gelman và Vehtari, 2022) sử dụng quỹ đạo tối ưu quasi-Newton để dựng nhanh một xấp xỉ Gaussian quanh vùng mật độ cao đó, thường dùng làm bước khởi tạo (warm start). Các khái niệm của Chương 2 không bị thay thế, mà được tự động hóa bằng các công cụ tính toán hiện đại.
 
 ## Diễn giải và nhận định
 

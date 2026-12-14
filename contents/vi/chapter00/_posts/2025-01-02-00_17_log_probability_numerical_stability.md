@@ -11,7 +11,7 @@ lesson_type: required
 
 Trên bảng phấn, tích của 1.000 xác suất bằng $$0.1$$ chỉ là một dòng ký hiệu gọn gàng $$10^{-1000}$$. Nhưng ngay khi bạn gõ công thức ấy vào máy tính dấu phẩy động 64-bit chuẩn IEEE 754, con số đó lập tức biến mất thành đúng `0.0` vì vượt quá giới hạn dưới khoảng $$10^{-308}$$. Trong một lần chạy công thức Bayes, chỉ cần tử số và mẫu số cùng bị làm tròn về `0.0`, toàn bộ thuật toán lập tức sập với `0.0 / 0.0 = NaN`.
 
-Bài học này bóc tách **cầu nối giữa toán học lý tưởng và tính toán số thực tế**: làm việc trên thang logarit và sử dụng thủ thuật `log-sum-exp` không phải mẹo lập trình vặt, mà là kỹ thuật quan trọng trong mọi phần mềm Bayes hiện đại như PyMC hay Stan.
+Bài học này bóc tách **liên kết giữa toán học lý tưởng và tính toán số thực tế**: làm việc trên thang logarit và sử dụng thủ thuật `log-sum-exp` không phải mẹo lập trình vặt, mà là kỹ thuật quan trọng trong mọi phần mềm Bayes hiện đại như PyMC hay Stan.
 
 ---
 
@@ -21,11 +21,11 @@ Sau bài này, bạn sẽ hiểu vì sao thực hành Bayesian gần như luôn 
 
 ## Kiến thức cần nhớ: Số học dấu phẩy động, Đại số Logarit và Ổn định MCMC
 
-Để hiểu vì sao mọi công cụ Bayes chuyên nghiệp đều tính hoàn toàn trong không gian log, hãy kết nối ba trụ cột:
+Để hiểu vì sao mọi công cụ Bayes chuyên nghiệp đều tính hoàn toàn trong không gian log, hãy kết nối ba phần chính:
 
 - **Biểu diễn dấu phẩy động IEEE 754 (Floating-Point Arithmetic):** Số `float64` chỉ biểu diễn được các số dương lớn hơn khoảng $$2.2 \times 10^{-308}$$ (và nhỏ hơn $$1.8 \times 10^{308}$$). Khi nhân hàng trăm xác suất nhỏ hơn 1, hiện tượng tràn dưới (*underflow*) chắc chắn xảy ra.
 - **Phép biến đổi đơn điệu Logarit (Log-Space Algebra):** Hàm $$\log$$ biến tích thành tổng ($$\log\prod p_i = \sum \log p_i$$), giữ nguyên thứ tự lớn nhỏ (nên $$\arg\max$$ không đổi) và thu gọn dải giá trị $$10^{-1000}$$ thành một con số hết sức bình thường là $$-2302.6$$.
-- **Kỹ thuật Log-Sum-Exp & Cầu nối sang Bayes:** Khi chuẩn hóa phân phối hậu nghiệm trên lưới hay tính trọng số mô hình (WAIC/LOO), ta buộc phải cộng các xác suất từ thang log. Đẳng thức $$\log\sum_i e^{a_i} = m + \log\sum_i e^{a_i - m}$$ (với $$m = \max_i a_i$$) triệt tiêu cả tràn trên lẫn tràn dưới mà không làm mất một chữ số chính xác nào.
+- **Kỹ thuật Log-Sum-Exp & Chuyển sang Bayes:** Khi chuẩn hóa phân phối hậu nghiệm trên lưới hay tính trọng số mô hình (WAIC/LOO), ta buộc phải cộng các xác suất từ thang log. Đẳng thức $$\log\sum_i e^{a_i} = m + \log\sum_i e^{a_i - m}$$ (với $$m = \max_i a_i$$) triệt tiêu cả tràn trên lẫn tràn dưới mà không làm mất một chữ số chính xác nào.
 
 ---
 
@@ -312,7 +312,7 @@ Bài học rút ra là: khi đã ở thang log, đừng lấy hàm mũ quá sớ
 4. Dùng kỹ thuật trừ `max` hoặc `log-sum-exp` khi chuẩn hóa trọng số.
 5. Kiểm tra `np.isfinite(...)` ở các bước tính quan trọng.
 
-Nguyên tắc cốt lõi cần nhớ: **trong tính toán Bayesian, hãy giữ phép tính trên thang log lâu nhất có thể.**
+Nguyên tắc chính cần nhớ: **trong tính toán Bayesian, hãy giữ phép tính trên thang log lâu nhất có thể.**
 
 ## Tóm tắt nhanh
 

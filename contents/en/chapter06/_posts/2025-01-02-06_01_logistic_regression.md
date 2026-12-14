@@ -11,7 +11,7 @@ lesson_type: required
 
 Linear regression happily predicts probabilities of `1.42` or `-0.18` when fed binary outcomes like *survived/died* or *clicked/ignored*. **Bayesian Logistic Regression** fixes that cleanly by modeling the **log-odds (logit)** linearly—$$\ln\frac{p_i}{1-p_i} = \alpha + \beta x_i$$—and passing it through the inverse-logit (sigmoid) curve $$p_i = \frac{1}{1+e^{-\eta_i}} \in (0, 1)$$.
 
-Because the sigmoid is nonlinear, every Bayesian logistic model holds a crucial surprise: **a constant change in log-odds produces a *different* jump in probability depending on where you start on the S-curve!** This lesson masters link functions, odds ratios, and sensible log-odds priors.
+Because the sigmoid is nonlinear, every Bayesian logistic model holds a important surprise: **a constant change in log-odds produces a *different* jump in probability depending on where you start on the S-curve!** This lesson masters link functions, odds ratios, and sensible log-odds priors.
 
 ---
 

@@ -22,7 +22,7 @@ Sau bài học này, bạn sẽ biết cách chuyển kết quả suy luận Bay
 
 ## Kiến thức cần nhớ: Hàm tổn thất, Tổn thất hậu nghiệm kỳ vọng và Giá trị thông tin
 
-Chuyển từ suy luận sang hành động dựa trên ba trụ cột toán học:
+Chuyển từ suy luận sang hành động dựa trên ba phần chính toán học:
 
 - **Nguyên tắc tối thiểu hóa tổn thất hậu nghiệm kỳ vọng (Bayes Optimal Action):** Với mỗi hành động ứng viên $$a$$, ta tính kỳ vọng tổn thất trên toàn bộ phân phối hậu nghiệm: $$\mathbb{E}_{\theta \mid y}[L(a, \theta)] = \int L(a, \theta) p(\theta \mid y)\,d\theta$$ và chọn $$a^* = \arg\min_a \mathbb{E}_{\theta \mid y}[L(a, \theta)]$$.
 - **Ngưỡng quyết định từ chi phí bất đối xứng:** Trong bài toán quyết định nhị phân (hành động hay không hành động), nếu chi phí báo động giả là $$C_{\text{FP}}$$ và chi phí bỏ sót ca thật là $$C_{\text{FN}}$$, ngưỡng xác suất hậu nghiệm tối ưu không phải $$0.50$$ mà chính xác là $$p^* = \frac{C_{\text{FP}}}{C_{\text{FP}} + C_{\text{FN}}}$$.
@@ -150,7 +150,7 @@ Giả sử hai phiên bản sản phẩm A và B có phân phối hậu nghiệm
 
 Một quy trình chặt chẽ thường gồm bốn bước: (i) xác định tập hành động khả thi, (ii) xây dựng hàm mất mát hoặc lợi ích rõ ràng và hợp lý về mặt nghiệp vụ, (iii) tính mất mát kỳ vọng dựa trên phân phối hậu nghiệm hoặc dự báo hậu nghiệm, và (iv) kiểm tra độ nhạy của quyết định khi thay đổi giả định về chi phí. Bước thứ tư đặc biệt quan trọng vì nhiều quyết định có thể đảo chiều khi ước lượng chi phí thay đổi.
 
-Dưới góc nhìn khoa học, một quyết định Bayes tốt không phải là quyết định chắc chắn đúng tuyệt đối, mà là quyết định tối ưu dựa trên thông tin hiện có và cấu trúc mất mát được khai báo minh bạch.
+Dưới cách nhìn khoa học, một quyết định Bayes tốt không phải là quyết định chắc chắn đúng tuyệt đối, mà là quyết định tối ưu dựa trên thông tin hiện có và cấu trúc mất mát được khai báo minh bạch.
 
 ## 8. Kết luận bài 8.4
 

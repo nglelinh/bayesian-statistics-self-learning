@@ -9,7 +9,7 @@ categories:
 lesson_type: required
 ---
 
-Trong phần lớn thế kỷ 20, thống kê học xoay quanh một câu hỏi tưởng như hiển nhiên: làm sao nén toàn bộ dữ liệu thành *một con số tốt nhất* đại diện cho tham số chưa biết — và "tốt nhất" nghĩa là gì? Ronald Fisher đặt nền móng cho ước lượng hợp lý cực đại (MLE), nhưng năm 1956 Charles Stein gây chấn động giới toán học khi chứng minh rằng ở từ 3 chiều trở lên, một bộ ước lượng *có chệch nhẹ* (co về gốc tọa độ) lại đạt sai số bình phương trung bình thấp hơn mọi bộ ước lượng không chệch cổ điển.
+Trong phần lớn thế kỷ 20, thống kê học xoay quanh một câu hỏi tưởng như hiển nhiên: làm sao nén toàn bộ dữ liệu thành *một con số tốt nhất* đại diện cho tham số chưa biết — và "tốt nhất" nghĩa là gì? Ronald Fisher làm cơ sở cho ước lượng hợp lý cực đại (MLE), nhưng năm 1956 Charles Stein gây chấn động giới toán học khi chứng minh rằng ở từ 3 chiều trở lên, một bộ ước lượng *có chệch nhẹ* (co về gốc tọa độ) lại đạt sai số bình phương trung bình thấp hơn mọi bộ ước lượng không chệch cổ điển.
 
 Câu chuyện của Stein chính là cánh cửa tự nhiên dẫn sang tư duy Bayes: chấp nhận một chút độ chệch có kiểm soát (từ phân phối prior) để đổi lấy sự sụt giảm mạnh của phương sai khi dữ liệu còn ít.
 
@@ -17,9 +17,9 @@ Câu chuyện của Stein chính là cánh cửa tự nhiên dẫn sang tư duy 
 
 ## Mục tiêu học tập
 
-Sau bài này, bạn sẽ hiểu ba tiêu chí cốt lõi để đánh giá một bộ ước lượng (estimator): độ chệch (bias), phương sai (variance) và tính nhất quán (consistency), đồng thời nắm được sự đánh đổi độ chệch – phương sai (bias–variance tradeoff) như một nguyên lý thực hành khi thiết kế mô hình.
+Sau bài này, bạn sẽ hiểu ba tiêu chí chính để đánh giá một bộ ước lượng (estimator): độ chệch (bias), phương sai (variance) và tính nhất quán (consistency), đồng thời nắm được sự đánh đổi độ chệch – phương sai (bias–variance tradeoff) như một nguyên lý thực hành khi thiết kế mô hình.
 
-## Kiến thức cần nhớ: Lý thuyết ước lượng điểm, Phân rã MSE và Cầu nối sang Co cụm Bayes
+## Kiến thức cần nhớ: Lý thuyết ước lượng điểm, Phân rã MSE và Chuyển sang Co cụm Bayes
 
 Bốn khái niệm trong bài này tạo thành ngôn ngữ đánh giá chuẩn cho mọi bộ ước lượng (từ MLE, OLS đến Posterior Mean và MAP):
 
@@ -108,7 +108,7 @@ Nói đơn giản, khi lượng dữ liệu ngày càng lớn, ước lượng s
 
 ## 6) Liên hệ với thống kê Bayesian
 
-Trong thống kê Bayesian, ta làm việc với toàn bộ phân phối hậu nghiệm thay vì chỉ một ước lượng điểm. Dù vậy, góc nhìn bias–variance vẫn rất hữu ích: một phân phối tiên nghiệm mạnh thường giúp giảm phương sai ước lượng nhưng có thể kéo theo độ chệch nếu tiên nghiệm đặt lệch; ngược lại, tiên nghiệm yếu ít gây chệch nhưng có thể khiến phương sai lớn khi dữ liệu còn ít.
+Trong thống kê Bayesian, ta làm việc với toàn bộ phân phối hậu nghiệm thay vì chỉ một ước lượng điểm. Dù vậy, cách nhìn bias–variance vẫn rất hữu ích: một phân phối tiên nghiệm mạnh thường giúp giảm phương sai ước lượng nhưng có thể kéo theo độ chệch nếu tiên nghiệm đặt lệch; ngược lại, tiên nghiệm yếu ít gây chệch nhưng có thể khiến phương sai lớn khi dữ liệu còn ít.
 
 ### Video ngắn: Nghịch lý James–Stein & Co cụm (Shrinkage) trong Bayes Phân tầng
 
@@ -116,7 +116,7 @@ Trong thống kê Bayesian, ta làm việc với toàn bộ phân phối hậu n
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-18b-stein-shrinkage.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): vì sao ước lượng trung bình từng nhóm độc lập dễ quá khớp, cơ chế kéo về trung bình chung (Partial Pooling) và cầu nối tới mô hình phân tầng Bayes.
+Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung thuyết minh): vì sao ước lượng trung bình từng nhóm độc lập dễ quá khớp, cơ chế kéo về trung bình chung (Partial Pooling) và chuyển tới mô hình phân tầng Bayes.
 
 ## Tóm tắt nhanh
 

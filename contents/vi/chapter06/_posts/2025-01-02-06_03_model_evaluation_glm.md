@@ -17,12 +17,12 @@ Bài học này trang bị bộ công cụ đánh giá chuyên biệt cho GLM Ba
 
 ## Mục tiêu học tập
 
-Sau khi hoàn thành bài học này, bạn sẽ nắm cách đánh giá các **mô hình GLM** như hồi quy logistic và hồi quy Poisson trong thực tế. Trọng tâm của bài là chọn đúng tiêu chí đánh giá theo bản chất của biến kết quả: từ các **thước đo phân lớp (classification metrics)** như accuracy, sensitivity, specificity và đường cong ROC, đến **đồ thị hiệu chỉnh xác suất (calibration plot)**, **độ lệch mô hình (deviance)** và **kiểm tra dự báo hậu nghiệm (posterior predictive checks)**. Một mô hình chỉ thực sự hữu ích khi ta biết rõ nó làm tốt ở điểm nào, hạn chế ở đâu và còn tồn tại những sai lệch nào.
+Sau khi hoàn thành bài học này, bạn sẽ nắm cách đánh giá các **mô hình GLM** như hồi quy logistic và hồi quy Poisson trong thực tế. Trọng tâm của bài là chọn tiêu chí đánh giá theo bản chất của biến kết quả: từ các **thước đo phân lớp (classification metrics)** như accuracy, sensitivity, specificity và đường cong ROC, đến **đồ thị hiệu chỉnh xác suất (calibration plot)**, **độ lệch mô hình (deviance)** và **kiểm tra dự báo hậu nghiệm (posterior predictive checks)**. Một mô hình chỉ thực sự hữu ích khi ta biết rõ nó làm tốt ở điểm nào, hạn chế ở đâu và còn tồn tại những sai lệch nào.
 
 
 ## Kiến thức cần nhớ: Phân biệt, Hiệu chỉnh và Phản biện mô hình GLM Bayes
 
-Đánh giá đúng một mô hình GLM đòi hỏi kết hợp ba trụ cột độc lập:
+Đánh giá đúng một mô hình GLM đòi hỏi kết hợp ba phần chính độc lập:
 
 - **Khả năng phân biệt vs. Độ hiệu chỉnh (Discrimination vs. Calibration):** AUC-ROC chỉ đo xem mô hình có xếp hạng ca dương tính cao hơn ca âm tính hay không (bất biến nếu nhân đôi mọi xác suất miễn giữ thứ tự). Trong khi đó, **Calibration** kiểm tra xem nhóm có dự báo $$p = 0.70$$ có thực sự xảy ra khoảng $$70\%$$ hay không — yếu tố quan trọng cho ra quyết định dựa trên chi phí.
 - **Thước đo xác suất nghiêm ngặt (Proper Scoring Rules):** Brier score $$\frac{1}{n}\sum (y_i - \hat p_i)^2$$ và Log-loss (tương ứng Deviance / ELPD) đánh giá đồng thời cả khả năng phân biệt lẫn độ hiệu chỉnh.
@@ -165,7 +165,7 @@ $$
 BF_{10}=\frac{p(D\mid M_1)}{p(D\mid M_0)}.
 $$
 
-Khi $$BF_{10}>1$$, dữ liệu ủng hộ $$M_1$$ nhiều hơn $$M_0$$; khi $$BF_{10}<1$$, bằng chứng nghiêng về $$M_0$$. Như vậy, Bayes factor bổ sung cho ROC/AUC ở một góc nhìn khác: ROC đánh giá năng lực phân biệt nhãn, còn Bayes factor đo mức bằng chứng tương đối giữa các mô hình hoặc giả thuyết.
+Khi $$BF_{10}>1$$, dữ liệu ủng hộ $$M_1$$ nhiều hơn $$M_0$$; khi $$BF_{10}<1$$, bằng chứng nghiêng về $$M_0$$. Như vậy, Bayes factor bổ sung cho ROC/AUC ở một cách nhìn khác: ROC đánh giá năng lực phân biệt nhãn, còn Bayes factor đo mức bằng chứng tương đối giữa các mô hình hoặc giả thuyết.
 
 ### 1.2. Đường cong ROC (ROC Curve)
 

@@ -22,7 +22,7 @@ Sau khi hoàn thành bài học này, bạn sẽ hiểu **hồi quy logistic (lo
 
 ## Kiến thức cần nhớ: Hàm liên kết Logit, Tỷ số Odds và Suy diễn Bayes phi liên hợp
 
-Để làm chủ hồi quy logistic Bayes ở trình độ chuyên sâu, hãy kết nối ba trụ cột:
+Để làm chủ hồi quy logistic Bayes ở trình độ chuyên sâu, hãy kết nối ba phần chính:
 
 - **Cấu trúc GLM với liên kết Logit (Generalized Linear Model):** Hồi quy logistic gắn ba thành phần: (1) thành phần ngẫu nhiên $$y_i \sim \text{Bernoulli}(p_i)$$, (2) bộ dự báo tuyến tính $$\eta_i = \alpha + \beta x_i \in (-\infty, +\infty)$$, và (3) hàm liên kết logit $$\eta_i = \log\frac{p_i}{1 - p_i}$$ cùng hàm nghịch đảo sigmoid $$p_i = \frac{1}{1 + e^{-\eta_i}}$$.
 - **Diễn giải hệ số trên thang Log-Odds và Odds Ratio:** Tăng $$x$$ thêm 1 đơn vị làm **log-odds** tăng cộng thêm $$\beta$$, tương đương nhân **odds** với $$e^\beta$$. Tuy nhiên, mức thay đổi trên thang *xác suất* $$\Delta p$$ là phi tuyến và phụ thuộc vào giá trị nền của $$x$$.
@@ -44,9 +44,9 @@ Vấn đề xuất hiện ngay lập tức: hồi quy tuyến tính có thể d�
 
 ![Logistic Regression Basics]({{ site.baseurl }}/img/chapter_img/chapter06/logistic_regression_basics.png)
 
-Đối với dữ liệu nhị phân, hạn chế cốt lõi của hồi quy tuyến tính nằm ở chỗ mô hình này không bị ràng buộc để đầu ra là một xác suất. Ở hình bên trái, đường hồi quy tuyến tính có thể cho ra các dự đoán nhỏ hơn 0 hoặc lớn hơn 1, vốn không có ý nghĩa khi diễn giải dưới dạng xác suất. Ở hình bên phải, hồi quy logistic khắc phục nhược điểm này bằng cách dùng **hàm logistic (logistic function)** để chuyển **bộ dự báo tuyến tính (linear predictor)** thành xác suất hợp lệ, bảo đảm mọi giá trị dự đoán đều nằm trong đoạn $$[0,1]$$.
+Đối với dữ liệu nhị phân, hạn chế phần chính của hồi quy tuyến tính nằm ở chỗ mô hình này không bị ràng buộc để đầu ra là một xác suất. Ở hình bên trái, đường hồi quy tuyến tính có thể cho ra các dự đoán nhỏ hơn 0 hoặc lớn hơn 1, vốn không có ý nghĩa khi diễn giải dưới dạng xác suất. Ở hình bên phải, hồi quy logistic khắc phục nhược điểm này bằng cách dùng **hàm logistic (logistic function)** để chuyển **bộ dự báo tuyến tính (linear predictor)** thành xác suất hợp lệ, bảo đảm mọi giá trị dự đoán đều nằm trong đoạn $$[0,1]$$.
 
-## 2. Hồi quy logistic dưới góc nhìn mô hình sinh
+## 2. Hồi quy logistic dưới cách nhìn mô hình sinh
 
 ![Link Functions Comparison]({{ site.baseurl }}/img/chapter_img/chapter06/link_functions_comparison.png)
 
@@ -83,7 +83,7 @@ $$
 \hat c(x)=\arg\max_i\;P(c_i\mid x).
 $$
 
-Đây là cầu nối trực tiếp từ định lý Bayes (Chương 1–2) sang bài toán phân lớp.
+Đây là liên kết trực tiếp từ định lý Bayes (Chương 1–2) sang bài toán phân lớp.
 
 ### 2.4. Ví dụ về dịch chuyển tiên nghiệm (prior-shift) trong phân lớp trái cây
 
@@ -373,9 +373,9 @@ plt.show()
 
 ## Tóm tắt
 
-Hồi quy logistic là lựa chọn tự nhiên khi biến kết quả chỉ có hai trạng thái. Thay vì dùng hồi quy tuyến tính vốn không thể bảo đảm dự đoán nằm trong đoạn $$[0,1]$$, mô hình sử dụng **hàm liên kết logit** để nối cấu trúc tuyến tính bên trong với xác suất hợp lệ ở đầu ra. Phương trình cốt lõi có dạng $$\log\left(\frac{p}{1-p}\right)=\alpha+\beta x$$, và hệ số nên được diễn giải qua **tỷ số odds** $$e^\beta$$ thay vì theo mức tăng cộng trên $$y$$ như ở hồi quy tuyến tính. Trong PyMC, mô hình được triển khai trực tiếp bằng phân phối `pm.Bernoulli` kết hợp với `pm.math.invlogit`.
+Hồi quy logistic là lựa chọn tự nhiên khi biến kết quả chỉ có hai trạng thái. Thay vì dùng hồi quy tuyến tính vốn không thể bảo đảm dự đoán nằm trong đoạn $$[0,1]$$, mô hình sử dụng **hàm liên kết logit** để nối cấu trúc tuyến tính bên trong với xác suất hợp lệ ở đầu ra. Phương trình chính có dạng $$\log\left(\frac{p}{1-p}\right)=\alpha+\beta x$$, và hệ số nên được diễn giải qua **tỷ số odds** $$e^\beta$$ thay vì theo mức tăng cộng trên $$y$$ như ở hồi quy tuyến tính. Trong PyMC, mô hình được triển khai trực tiếp bằng phân phối `pm.Bernoulli` kết hợp với `pm.math.invlogit`.
 
-Điểm cốt lõi cần nắm là tư duy của GLM: giữ lại phần dự báo tuyến tính, đồng thời chọn hàm liên kết và phân phối phù hợp để xử lý những biến kết quả không tuân theo giả định Gaussian.
+Điểm chính cần nắm là tư duy của GLM: giữ lại phần dự báo tuyến tính, đồng thời chọn hàm liên kết và phân phối phù hợp để xử lý những biến kết quả không tuân theo giả định Gaussian.
 
 Bài tiếp theo: **Hồi quy Poisson (Poisson Regression)** cho dữ liệu đếm.
 

@@ -22,7 +22,7 @@ Sau khi hoàn thành bài học này, bạn sẽ hiểu **hồi quy Poisson (Poi
 
 ## Kiến thức cần nhớ: Hàm liên kết Log, Exposure Offset và Bài toán Quá phân tán
 
-Làm chủ hồi quy dữ liệu đếm đòi hỏi nắm vững ba trụ cột:
+Làm chủ hồi quy dữ liệu đếm đòi hỏi nắm vững ba phần chính:
 
 - **Hàm liên kết Log & Tỷ số tốc độ (Rate Ratio):** Trong hồi quy Poisson, $$y_i \sim \text{Poisson}(\lambda_i)$$ với $$\log \lambda_i = \alpha + \beta x_i \iff \lambda_i = e^{\alpha + \beta x_i}$$. Hàm mũ bảo đảm tốc độ kỳ vọng $$\lambda_i$$ luôn dương, và tăng $$x$$ thêm 1 đơn vị sẽ **nhân** số đếm kỳ vọng với $$e^\beta$$ (*Incidence Rate Ratio — IRR*).
 - **Biến bù phơi nhiễm (Exposure Offset):** Khi các quan sát có thời gian theo dõi hoặc quy mô khác nhau (ví dụ $$t_i$$ ngày hay $$E_i$$ nghìn người), ta mô hình hóa tốc độ trên một đơn vị phơi nhiễm: $$\log \lambda_i = \log(t_i) + \alpha + \beta x_i$$ (hệ số của $$\log(t_i)$$ cố định bằng 1).
@@ -40,11 +40,11 @@ Làm chủ hồi quy dữ liệu đếm đòi hỏi nắm vững ba trụ cột:
 
 Khó khăn cơ bản của hồi quy tuyến tính trong bối cảnh này là mô hình có thể tạo ra dự đoán âm, trong khi số lần xảy ra của một sự kiện không thể nhỏ hơn 0. Hình minh họa cho thấy ở hình bên trái, đường hồi quy tuyến tính có thể đi vào vùng giá trị âm; còn ở hình bên phải, hồi quy Poisson dùng **hàm liên kết log (log link)** để bảo đảm tham số cường độ $$\lambda$$ luôn dương. Nói cách khác, thay vì dự đoán trực tiếp số đếm, ta mô hình hóa log của tốc độ kỳ vọng để đầu ra luôn phù hợp với bản chất dữ liệu.
 
-## 2. Hồi quy Poisson dưới góc nhìn mô hình sinh
+## 2. Hồi quy Poisson dưới cách nhìn mô hình sinh
 
 ### 2.1. Hàm liên kết log (Log Link Function)
 
-Ý tưởng cốt lõi của hồi quy Poisson là giữ phần tuyến tính ở bên trong, nhưng dùng **hàm liên kết log** để bảo đảm tốc độ kỳ vọng $$\lambda$$ luôn lớn hơn 0.
+Ý chính của hồi quy Poisson là giữ phần tuyến tính ở bên trong, nhưng dùng **hàm liên kết log** để bảo đảm tốc độ kỳ vọng $$\lambda$$ luôn lớn hơn 0.
 
 **Hàm liên kết log**:
 $$
@@ -339,7 +339,7 @@ Từ tỷ số phương sai/trung bình đến kiểm tra dự báo hậu nghi�
 
 Hồi quy Poisson là mô hình tự nhiên cho dữ liệu đếm vì nó khắc phục trực tiếp điểm yếu của hồi quy tuyến tính: dự đoán tuyến tính có thể âm, còn số đếm thì không. Bằng cách dùng **hàm liên kết log** để mô hình hóa $$\log(\lambda)=\alpha+\beta x$$ rồi chuyển về $$\lambda$$ trên thang gốc, hồi quy Poisson bảo đảm tốc độ kỳ vọng luôn dương. Hệ số của mô hình được diễn giải tốt nhất qua **tỷ số tốc độ** $$e^\beta$$, và giả định quan trọng nhất cần kiểm tra là phương sai có xấp xỉ trung bình hay không. Nếu dữ liệu bị quá phân tán, cần chuyển sang các mô hình linh hoạt hơn.
 
-Điểm cốt lõi cần nhớ là hàm liên kết log không chỉ là một phép biến đổi toán học, mà là cơ chế giúp phần tuyến tính của mô hình tương thích với bản chất của dữ liệu đếm và dữ liệu tốc độ.
+Điểm chính cần nhớ là hàm liên kết log không chỉ là một phép biến đổi toán học, mà là cơ chế giúp phần tuyến tính của mô hình tương thích với bản chất của dữ liệu đếm và dữ liệu tốc độ.
 
 Bài tiếp theo: **Đánh giá mô hình cho GLMs (Model Evaluation for GLMs)**.
 

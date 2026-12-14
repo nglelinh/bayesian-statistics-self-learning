@@ -21,7 +21,7 @@ Sau bài học tùy chọn này, bạn sẽ nhìn định lý Bayes không chỉ
 
 ## Kiến thức cần nhớ: Định lý Bayes trong Hệ thống Thông minh và Khoa học Máy tính
 
-Ba trụ cột sau cho thấy cách định lý Bayes vượt ra khỏi sách giáo khoa để vận hành các hệ thống quy mô lớn:
+Ba phần chính sau cho thấy cách định lý Bayes vượt ra khỏi sách giáo khoa để vận hành các hệ thống quy mô lớn:
 
 - **Phân loại xác suất & Lọc thông tin (Naive Bayes & Probabilistic Classifiers):** Chuyển bài toán phân loại văn bản, phát hiện gian lận hay chẩn đoán lỗi thành phép tính log-prior cộng tổng log-likelihood từng đặc trưng, cho tốc độ cập nhật trực tuyến cực nhanh.
 - **Suy luận trực tuyến & Lọc trạng thái (Recursive Bayesian Filtering):** Trong robot học, định vị GPS và theo dõi mục tiêu, trạng thái ẩn của hệ thống được cập nhật liên tục theo thời gian qua chu kỳ *Dự báo (Predict) → Cập nhật Bayes (Update)* — trong đó bộ lọc Kalman là trường hợp tuyến tính – Gaussian kinh điển.
@@ -35,7 +35,7 @@ Bài viết kế thừa các bài 1.1–1.4, không lặp lại phần phê phá
 
 ## Mở đầu
 
-Chương 1 đã chỉ ra một mâu thuẫn cốt lõi: p-value trả lời một câu hỏi khác với điều người dùng cần, trong khi việc ra quyết định thực tế lại đòi hỏi xác suất của giả thuyết sau khi quan sát dữ liệu. Bộ lọc thư rác, cổng thanh toán và trợ lý hội thoại (chatbot) đều đối mặt với đúng bài toán này. Chúng phải chuyển một quan sát mới — một email, một giao dịch hay một câu trả lời vừa được sinh ra — thành niềm tin đã cập nhật đủ tin cậy để làm cơ sở hành động. Nếu chỉ dừng ở một điểm số xếp hạng, hệ thống vẫn chưa thể xác định nên giữ im lặng hay phát cảnh báo.
+Chương 1 đã chỉ ra một mâu thuẫn chính: p-value trả lời một câu hỏi khác với điều người dùng cần, trong khi việc ra quyết định thực tế lại đòi hỏi xác suất của giả thuyết sau khi quan sát dữ liệu. Bộ lọc thư rác, cổng thanh toán và trợ lý hội thoại (chatbot) đều đối mặt với đúng bài toán này. Chúng phải chuyển một quan sát mới — một email, một giao dịch hay một câu trả lời vừa được sinh ra — thành niềm tin đã cập nhật đủ tin cậy để làm cơ sở hành động. Nếu chỉ dừng ở một điểm số xếp hạng, hệ thống vẫn chưa thể xác định nên giữ im lặng hay phát cảnh báo.
 
 ## Phát triển khái niệm
 
@@ -89,7 +89,7 @@ Posterior trong các hệ thống này trả lời câu hỏi: “giả thuyết
 
 ## Ứng dụng
 
-Cả ba lĩnh vực — lọc thư rác/lừa đảo, phát hiện gian lận thanh toán và định lượng bất định ngôn ngữ — đều là các bài toán ra quyết định dưới tỷ lệ nền mất cân bằng và chi phí sai sót không đối xứng. Chúng đặt nền móng trực tiếp cho phân tích quyết định ở Chương 8, nhưng bản chất của chúng đã có thể hiểu rõ chỉ từ định lý Bayes.
+Cả ba lĩnh vực — lọc thư rác/lừa đảo, phát hiện gian lận thanh toán và định lượng bất định ngôn ngữ — đều là các bài toán ra quyết định dưới tỷ lệ nền mất cân bằng và chi phí sai sót không đối xứng. Chúng xây dựng cơ sở trực tiếp cho phân tích quyết định ở Chương 8, nhưng bản chất của chúng đã có thể hiểu rõ chỉ từ định lý Bayes.
 
 ## Giới hạn và hướng mở rộng
 

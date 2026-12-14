@@ -20,7 +20,7 @@ When a dataset arrives with 40 candidate predictors, the traditional textbook re
 1. **Continuous Shrinkage (Horseshoe / Regularized Horseshoe):** Keeps all predictors in the model while shrinking irrelevant noise slopes aggressively toward `0`, avoiding brittle discrete include/exclude cliffs.
 2. **Spike-and-Slab (Posterior Inclusion Probabilities — PIP):** Places a mixture prior on each $$\beta_j$$ (a point-mass "spike" at 0 + a wide "slab"), directly estimating $$P(\beta_j \neq 0 \mid y)$$ for every feature!
 3. **Predictive Selection (LOO-CV / Projection Predictive):** Evaluates whether adding feature $$X_j$$ genuinely improves out-of-sample **ELPD** beyond Monte Carlo standard error.
-4. **Causal vs. Predictive Selection (Crucial Warning!):** Never run automated feature selection to build a *causal* model—dropping a weak confounder or keeping a strong collider can improve prediction while completely destroying causal accuracy!
+4. **Causal vs. Predictive Selection (Important Warning!):** Never run automated feature selection to build a *causal* model—dropping a weak confounder or keeping a strong collider can improve prediction while completely destroying causal accuracy!
 
 ---
 

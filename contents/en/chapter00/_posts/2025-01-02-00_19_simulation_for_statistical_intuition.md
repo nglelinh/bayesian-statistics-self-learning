@@ -128,7 +128,7 @@ From these simulated worlds, average simulated clicks $$\approx 2.0$$ (matching 
 ## Practice questions
 
 1. Name a probability concept that you often misunderstand and propose a simulation to check it.
-2. Why is simulation a good bridge between math and code?
+2. Why is simulation a good link between math and code?
 3. When a simulation gives a surprising result, what should you check first?
 
 ## References

@@ -29,7 +29,7 @@ Tính liên hợp không phải sự trùng hợp ngẫu nhiên mà xuất phát
 
 - **Cấu trúc lõi (Kernel Matching):** Một cặp prior–likelihood là liên hợp khi phần phụ thuộc vào $$\theta$$ của prior có cùng dạng đại số với phần phụ thuộc vào $$\theta$$ của likelihood (nhờ vậy khi nhân lại, ta chỉ cần cộng các số mũ).
 - **Cập nhật qua Thống kê đủ (Sufficient Statistics):** Mọi cặp liên hợp đều cập nhật siêu tham số chỉ bằng các thống kê đủ của dữ liệu (như $$(n, \sum y_i)$$ cho Gamma–Poisson và Normal–Normal, hay $$(n, k)$$ cho Beta–Binomial) — giúp cập nhật trực tuyến với bộ nhớ $$O(1)$$.
-- **Giới hạn và Cầu nối sang MCMC:** Trong mô hình hồi quy logistic, mô hình hỗn hợp hay mô hình phân cấp nhiều tầng, không tồn tại prior liên hợp cho toàn bộ mô hình. Khi đó ta chuyển sang xấp xỉ lưới (Bài 2.6) và MCMC (Chương 3–4).
+- **Giới hạn và Chuyển sang MCMC:** Trong mô hình hồi quy logistic, mô hình hỗn hợp hay mô hình phân cấp nhiều tầng, không tồn tại prior liên hợp cho toàn bộ mô hình. Khi đó ta chuyển sang xấp xỉ lưới (Bài 2.6) và MCMC (Chương 3–4).
 
 ---
 
@@ -574,7 +574,7 @@ Không đúng. Prior liên hợp vẫn là nền tảng xây dựng trực giác
 
 **Prior liên hợp là prior đảm bảo posterior thuộc cùng một họ phân phối sau khi cập nhật.** Nhờ tính chất này, các bài toán cơ bản có thể giải tay gọn gàng, dễ diễn giải và cập nhật tuần tự nhanh chóng. Bốn cặp nền tảng cần nắm gồm Beta–Binomial, Beta–Geometric, Gamma–Poisson và Normal–Normal. Tuy nhiên, cần luôn ghi nhớ rằng sự tiện lợi về đại số không đồng nghĩa với mô hình tốt nhất: khi prior liên hợp không còn phản ánh đúng thực tế, ta nên chuyển sang các phương pháp tính toán linh hoạt hơn.
 
-## Giải thích: Công thức cập nhật 3 cặp liên hợp cốt lõi và ví dụ Gamma–Poisson
+## Giải thích: Công thức cập nhật 3 cặp liên hợp chính và ví dụ Gamma–Poisson
 
 Bất cứ khi nào nhận ra bài toán thuộc họ liên hợp, bạn chỉ cần làm đúng 3 bước: (1) xác định cặp likelihood–prior khớp miền, (2) tính thống kê đủ từ dữ liệu, và (3) cộng trực tiếp vào siêu tham số của prior:
 

@@ -21,11 +21,11 @@ Sau bài này, bạn sẽ hiểu vai trò của phân phối Normal, diễn gi�
 
 ## Kiến thức cần nhớ: Entropy cực đại, Định lý Giới hạn Trung tâm và Cập nhật Normal–Normal
 
-Nhìn ở bậc đại học trở lên, sự thống trị của phân phối Chuẩn đến từ ba trụ cột lý thuyết:
+Nhìn ở bậc đại học trở lên, sự thống trị của phân phối Chuẩn đến từ ba phần chính lý thuyết:
 
 - **Lý thuyết thông tin (Maximum Entropy):** Trong tất cả các phân phối liên tục trên $$(-\infty, +\infty)$$ có cùng trung bình $$\mu$$ và phương sai $$\sigma^2$$, phân phối Chuẩn có **entropy lớn nhất** — tức là phân phối "ít giả định thừa nhất" khi bạn chỉ biết trung tâm và độ phân tán.
 - **Lý thuyết giới hạn (CLT & Laplace Approximation):** Không chỉ tổng các biến ngẫu nhiên hội tụ về Chuẩn, mà ngay cả log-posterior $$\log p(\theta \mid y)$$ quanh đỉnh cực đại (MAP) khi khai triển Taylor bậc 2 cũng cho một parabol úp ngược — đồng nghĩa posterior gần đỉnh xấp xỉ một phân phối Chuẩn. Đây là nền tảng của xấp xỉ Laplace và nhiều biến thể Variational Inference.
-- **Cầu nối sang Prior liên hợp (Normal–Normal):** Khi dữ liệu tuân theo $$y_i \sim \mathcal{N}(\mu, \sigma^2)$$ (biết $$\sigma^2$$) và prior là $$\mu \sim \mathcal{N}(\mu_0, \tau_0^2)$$, hậu nghiệm của $$\mu$$ vẫn là phân phối Chuẩn với **độ chính xác cộng dồn** (precision $$= 1/\text{variance}$$).
+- **Chuyển sang Prior liên hợp (Normal–Normal):** Khi dữ liệu tuân theo $$y_i \sim \mathcal{N}(\mu, \sigma^2)$$ (biết $$\sigma^2$$) và prior là $$\mu \sim \mathcal{N}(\mu_0, \tau_0^2)$$, hậu nghiệm của $$\mu$$ vẫn là phân phối Chuẩn với **độ chính xác cộng dồn** (precision $$= 1/\text{variance}$$).
 
 ---
 

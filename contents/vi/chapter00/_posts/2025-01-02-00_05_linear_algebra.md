@@ -21,11 +21,11 @@ Sau bài này, bạn sẽ hiểu vì sao đại số tuyến tính là nền t�
 
 ## Kiến thức cần nhớ: Không gian vector, Ma trận xác định dương và Hồi quy Bayes đa biến
 
-Ba trụ cột đại số tuyến tính thiết yếu cho suy diễn Bayes:
+Ba phần chính đại số tuyến tính thiết yếu cho suy diễn Bayes:
 
 - **Tích ma trận & Chiếu trực giao (Linear Maps & Projections):** Ma trận thiết kế $$\mathbf{X}$$ ánh xạ vector tham số $$\boldsymbol{\beta}$$ sang không gian dự đoán $$\hat{\mathbf{y}} = \mathbf{X}\boldsymbol{\beta}$$. Nghiệm bình phương tối thiểu cổ điển $$\hat{\boldsymbol{\beta}}_{\text{OLS}} = (\mathbf{X}^T\mathbf{X})^{-1}\mathbf{X}^T\mathbf{y}$$ thực chất là phép chiếu trực giao vector dữ liệu $$\mathbf{y}$$ xuống không gian cột của $$\mathbf{X}$$.
-- **Ma trận đối xứng xác định dương & Phân rã phổ (SPD Matrices & Eigendecomposition):** Mọi ma trận hiệp phương sai $$\boldsymbol{\Sigma}$$ và ma trận độ chính xác $$\boldsymbol{\Lambda} = \boldsymbol{\Sigma}^{-1}$$ hợp lệ đều đối xứng và bán xác định dương (mọi trị riêng $$\lambda_i \ge 0$$). Phân rã Cholesky $$\boldsymbol{\Sigma} = \mathbf{L}\mathbf{L}^T$$ là công cụ cốt lõi để sinh mẫu Chuẩn đa biến và tính log-determinant ổn định mà không cần nghịch đảo ma trận trực tiếp.
-- **Cầu nối sang Hồi quy Tuyến tính Bayes (Ridge = Gaussian Prior):** Khi đặt prior Chuẩn $$\boldsymbol{\beta} \sim \mathcal{N}(\mathbf{0}, \tau^2 \mathbf{I})$$, ma trận độ chính xác hậu nghiệm trở thành $$\mathbf{X}^T\mathbf{X}/\sigma^2 + \mathbf{I}/\tau^2$$. Phép cộng $$\lambda \mathbf{I}$$ vào đường chéo làm tăng mọi trị riêng thêm $$\lambda > 0$$, giúp ma trận **luôn khả nghịch** ngay cả khi dữ liệu bị đa cộng tuyến!
+- **Ma trận đối xứng xác định dương & Phân rã phổ (SPD Matrices & Eigendecomposition):** Mọi ma trận hiệp phương sai $$\boldsymbol{\Sigma}$$ và ma trận độ chính xác $$\boldsymbol{\Lambda} = \boldsymbol{\Sigma}^{-1}$$ hợp lệ đều đối xứng và bán xác định dương (mọi trị riêng $$\lambda_i \ge 0$$). Phân rã Cholesky $$\boldsymbol{\Sigma} = \mathbf{L}\mathbf{L}^T$$ là công cụ chính để sinh mẫu Chuẩn đa biến và tính log-determinant ổn định mà không cần nghịch đảo ma trận trực tiếp.
+- **Chuyển sang Hồi quy Tuyến tính Bayes (Ridge = Gaussian Prior):** Khi đặt prior Chuẩn $$\boldsymbol{\beta} \sim \mathcal{N}(\mathbf{0}, \tau^2 \mathbf{I})$$, ma trận độ chính xác hậu nghiệm trở thành $$\mathbf{X}^T\mathbf{X}/\sigma^2 + \mathbf{I}/\tau^2$$. Phép cộng $$\lambda \mathbf{I}$$ vào đường chéo làm tăng mọi trị riêng thêm $$\lambda > 0$$, giúp ma trận **luôn khả nghịch** ngay cả khi dữ liệu bị đa cộng tuyến!
 
 ---
 
@@ -35,7 +35,7 @@ Khi số biến tăng lên, việc viết mô hình bằng từng phương trìn
 
 Nếu Bài 0.7 cung cấp công cụ lập trình bằng Python, thì bài học này cung cấp ngôn ngữ toán học tương ứng cho các chương mô hình hóa phía sau.
 
-## Cầu nối sang suy luận Bayesian
+## Chuyển sang suy luận Bayesian
 
 Nhiều mô hình Bayesian cơ bản có thể viết gọn bằng ký hiệu ma trận. Chẳng hạn, mô hình hồi quy Gaussian được viết là:
 

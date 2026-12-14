@@ -25,11 +25,11 @@ Sau bài này, bạn cần hiểu vì sao thống kê Bayes xem xác suất là 
 
 ## Kiến thức cần nhớ: Diễn giải xác suất, Định lý Cox và Tính nhất quán Dutch Book
 
-Bài học này đặt nền móng triết học – toán học cho toàn bộ khóa học thông qua ba trụ cột:
+Bài học này xây dựng cơ sở triết học – toán học cho toàn bộ khóa học thông qua ba phần chính:
 
 - **Tần suất dài hạn so với Độ hợp lý (Frequentist vs. Epistemic Probability):** Trường phái tần suất định nghĩa xác suất qua giới hạn của thí nghiệm lặp vô hạn, nên không thể gán xác suất cho sự kiện đơn lẻ hay tham số cố định. Trường phái Bayes xem xác suất là **độ hợp lý có điều kiện trên thông tin hiện có**, áp dụng thống nhất cho cả dữ liệu lẫn tham số chưa biết.
 - **Định lý Cox & Lập luận Dutch Book:** Chứng minh rằng xác suất Bayes không phải sự tùy tiện chủ quan, mà là hệ quả logic duy nhất của yêu cầu nhất quán (*coherence*).
-- **Cầu nối sang Mô hình hóa Bayes:** Khi xem tham số $$\theta$$ cũng có phân phối xác suất biểu diễn trạng thái tri thức, mọi bài toán suy luận, dự báo và kiểm định đều quy về một phép toán duy nhất: tính xác suất có điều kiện và biên hóa.
+- **Chuyển sang Mô hình hóa Bayes:** Khi xem tham số $$\theta$$ cũng có phân phối xác suất biểu diễn trạng thái tri thức, mọi bài toán suy luận, dự báo và kiểm định đều quy về một phép toán duy nhất: tính xác suất có điều kiện và biên hóa.
 
 ---
 
@@ -131,7 +131,7 @@ Logic cổ điển xử lý các mệnh đề chắc chắn đúng hoặc chắc
 
 ## 9. Đại lượng nào ngẫu nhiên, đại lượng nào cố định?
 
-Đây là khác biệt cốt lõi giữa hai trường phái Frequentist và Bayesian.
+Đây là khác biệt chính giữa hai trường phái Frequentist và Bayesian.
 
 ### Trường phái Frequentist
 

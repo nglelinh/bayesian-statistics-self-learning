@@ -11,7 +11,7 @@ lesson_type: required
 
 Cuối thế kỷ 17, Jacob Bernoulli tự hỏi một câu vừa giản dị vừa sâu sắc: nếu một biến cố có xác suất thật $$p$$ ẩn giấu sau màn sương ngẫu nhiên, liệu ta có thể "nhìn thấy" $$p$$ chỉ bằng cách lặp đi lặp lại thí nghiệm đủ nhiều lần? Ông mất hơn hai mươi năm để chứng minh câu trả lời — Luật số lớn. Một thế kỷ sau, Pierre-Simon Laplace và Abraham de Moivre còn đi xa hơn: không chỉ biết trung bình mẫu tiến về đâu, họ phát hiện mọi dao động quanh điểm hội tụ đó đều mang chung một hình bóng kỳ lạ — đường cong chuông chuẩn.
 
-Trong thống kê Bayes hiện đại, hai định lý kinh điển này là xương sống của **phương pháp Monte Carlo và MCMC**: mỗi khi ta rút hàng nghìn mẫu từ phân phối hậu nghiệm, chính Luật số lớn đảm bảo trung bình mẫu hội tụ về kỳ vọng hậu nghiệm, còn Định lý giới hạn trung tâm cho phép đo chính xác sai số tính toán (MCSE).
+Trong thống kê Bayes hiện đại, hai định lý kinh điển này là phần chính của **phương pháp Monte Carlo và MCMC**: mỗi khi ta rút hàng nghìn mẫu từ phân phối hậu nghiệm, chính Luật số lớn đảm bảo trung bình mẫu hội tụ về kỳ vọng hậu nghiệm, còn Định lý giới hạn trung tâm cho phép đo chính xác sai số tính toán (MCSE).
 
 ---
 
@@ -21,11 +21,11 @@ Sau bài này, bạn sẽ hiểu vì sao trung bình mẫu trở nên ổn đị
 
 ## Kiến thức cần nhớ: Hội tụ xác suất, Phân phối tiệm cận và Monte Carlo Bayes gặp nhau ở đâu?
 
-Để hiểu hai định lý này ở tầm đại học – sau đại học thay vì chỉ thuộc phát biểu, hãy đặt chúng trên ba trụ cột:
+Để hiểu hai định lý này ở tầm đại học – sau đại học thay vì chỉ thuộc phát biểu, hãy đặt chúng trên ba phần chính:
 
 - **Lý thuyết hội tụ của biến ngẫu nhiên (Convergence Modes):** Luật số lớn yếu (WLLN) phát biểu sự hội tụ theo xác suất ($$\bar X_n \xrightarrow{P} \mu$$), còn Luật số lớn mạnh (SLLN) phát biểu hội tụ hầu chắc chắn ($$\bar X_n \xrightarrow{\text{a.s.}} \mu$$). Đây là cơ sở lý thuyết giải thích vì sao ước lượng trung bình không bị trôi vô định khi cỡ mẫu tăng.
 - **Tiệm cận phân phối (Asymptotic Distribution & CLT):** Định lý giới hạn trung tâm mô tả hội tụ theo phân phối của đại lượng chuẩn hóa $$\sqrt{n}(\bar X_n - \mu)/\sigma \xrightarrow{d} \mathcal{N}(0,1)$$. Điểm đáng chú ý là tính chuẩn tiệm cận không đòi hỏi dữ liệu gốc phải chuẩn, miễn phương sai hữu hạn.
-- **Cầu nối sang Thống kê Bayes & MCMC:** Trong thực hành Bayes, tích phân hậu nghiệm $$\mathbb{E}[g(\theta) \mid y]$$ thường không có công thức đóng. Ta thay tích phân bằng trung bình mẫu $$\frac{1}{S}\sum_{s=1}^S g(\theta^{(s)})$$ (nhờ LLN / định lý Ergodic cho chuỗi Markov) và đánh giá sai số chuẩn Monte Carlo $$\text{MCSE} = \hat{\sigma}_g / \sqrt{S_{\text{eff}}}$$ (nhờ CLT).
+- **Chuyển sang Thống kê Bayes & MCMC:** Trong thực hành Bayes, tích phân hậu nghiệm $$\mathbb{E}[g(\theta) \mid y]$$ thường không có công thức đóng. Ta thay tích phân bằng trung bình mẫu $$\frac{1}{S}\sum_{s=1}^S g(\theta^{(s)})$$ (nhờ LLN / định lý Ergodic cho chuỗi Markov) và đánh giá sai số chuẩn Monte Carlo $$\text{MCSE} = \hat{\sigma}_g / \sqrt{S_{\text{eff}}}$$ (nhờ CLT).
 
 ---
 

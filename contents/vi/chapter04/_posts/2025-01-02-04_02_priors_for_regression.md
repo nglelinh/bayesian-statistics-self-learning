@@ -22,7 +22,7 @@ Sau bài này, bạn sẽ biết cách lựa chọn phân phối tiên nghiệm 
 
 ## Kiến thức cần nhớ: Bất biến thang đo, Điều chuẩn hình học và Dự báo tiên nghiệm
 
-Để không còn cảm giác "chọn prior là đoán mò", hãy đặt bài toán này trên ba trụ cột toán học quen thuộc từ bậc đại học:
+Để không còn cảm giác "chọn prior là đoán mò", hãy đặt bài toán này trên ba phần chính toán học quen thuộc từ bậc đại học:
 
 - **Chuẩn hóa tuyến tính ($$z$$-score) và bất biến đơn vị:** Phép biến đổi $$x_{\text{std}} = (x - \bar x)/\mathrm{SD}(x)$$ đưa mọi biến về không thứ nguyên với trung bình 0 và phương sai 1. Trong hồi quy chuẩn hóa, hệ số dốc $$\beta$$ có cùng thang đo với hệ số tương quan: $$\lvert \beta \rvert$$ hiếm khi vượt quá 1 hoặc 2 trong các hệ thực, giúp ta đặt tiên nghiệm nhất quán bất kể đơn vị đo ban đầu là mét, inch hay triệu đồng.
 - **Phân phối tiên nghiệm thông tin yếu (Weakly Informative Prior) và điều chuẩn:** Trong giải tích lồi, thêm thành phần phạt $$\lambda \beta^2$$ (hồi quy Ridge) tương đương trực tiếp với đặt tiên nghiệm Gaussian $$\beta \sim \mathcal{N}(0, \tau^2)$$ với $$\lambda = \sigma^2 / \tau^2$$. Tiên nghiệm thông tin yếu không áp đặt kết luận thay dữ liệu, mà dựng một "hàng rào mềm" loại bỏ các vùng tham số phi vật lý và làm mượt hình học mặt hậu nghiệm cho MCMC.
@@ -156,7 +156,7 @@ Trước khi cần đến máy tính mô phỏng hàng nghìn đường thẳng,
 3. **So sánh hai lựa chọn tiên nghiệm cho $$\beta$$:**
    - **Lựa chọn A (prior "phẳng" $$\sigma_\beta = 10$$):** $$\operatorname{Var}(\mu) = 1 + 4(100) = 401 \implies \mathrm{SD}(\mu) \approx 20.02$$. Khoảng 95% tiên nghiệm của $$\mu$$ tại $$x_z = 2$$ rộng tới $$[-39.2,\ +39.2]$$ độ lệch chuẩn! Nếu $$y$$ là cân nặng có $$\bar y = 65$$ kg và $$\mathrm{SD}(y) = 10$$ kg, mô hình trước khi thấy dữ liệu đã gán xác suất đáng kể cho những người cao 1m85 nhưng nặng **âm 320 kg** hoặc **dương 450 kg**.
    - **Lựa chọn B (weakly informative $$\sigma_\beta = 0.5$$):** $$\operatorname{Var}(\mu) = 1 + 4(0.25) = 2 \implies \mathrm{SD}(\mu) = \sqrt{2} \approx 1.414$$. Khoảng 95% tiên nghiệm của $$\mu$$ tại $$x_z = 2$$ là $$[-2.77,\ +2.77]$$ độ lệch chuẩn — tức quanh $$37$$–$$93$$ kg, vừa đủ rộng để dữ liệu quyết định xu hướng, vừa loại trừ các kịch bản vô lý.
-4. **Bài học cốt lõi:** Một phân phối tiên nghiệm "phẳng" trên không gian tham số thường biến thành một phân phối cực kỳ **điên rồ** trên không gian dự đoán. Luôn kiểm tra bằng phép tính nhẩm phương sai hoặc mô phỏng prior predictive trước khi bấm chạy MCMC.
+4. **Bài học chính:** Một phân phối tiên nghiệm "phẳng" trên không gian tham số thường biến thành một phân phối cực kỳ **điên rồ** trên không gian dự đoán. Luôn kiểm tra bằng phép tính nhẩm phương sai hoặc mô phỏng prior predictive trước khi bấm chạy MCMC.
 
 ### Video ngắn: Chọn Prior cho Hồi quy: Prior Quá rộng vs Chuẩn hóa Dữ liệu
 
@@ -235,7 +235,7 @@ $$
 - **Bỏ qua bước kiểm tra dự báo tiên nghiệm:** nếu không mô phỏng dữ liệu từ tiên nghiệm, ta rất dễ bỏ sót các giả định vô lý ẩn sau công thức.
 - **Không thực hiện phân tích độ nhạy:** ngay cả khi tiên nghiệm ban đầu có vẻ hợp lý, vẫn nên đối chiếu với một vài lựa chọn lân cận để đánh giá độ vững của kết luận.
 
-> **3 ý cần nhớ.** Chuẩn hóa dữ liệu giúp việc chọn và diễn giải phân phối tiên nghiệm trong hồi quy trở nên đơn giản và nhất quán hơn; phân phối tiên nghiệm thông tin yếu giúp loại bỏ các giá trị phi thực tế mà vẫn để dữ liệu đóng vai trò quyết định; và kiểm tra dự báo tiên nghiệm cùng phân tích độ nhạy là hai công cụ cốt lõi để thẩm định lựa chọn tiên nghiệm.
+> **3 ý cần nhớ.** Chuẩn hóa dữ liệu giúp việc chọn và diễn giải phân phối tiên nghiệm trong hồi quy trở nên đơn giản và nhất quán hơn; phân phối tiên nghiệm thông tin yếu giúp loại bỏ các giá trị phi thực tế mà vẫn để dữ liệu đóng vai trò quyết định; và kiểm tra dự báo tiên nghiệm cùng phân tích độ nhạy là hai công cụ chính để thẩm định lựa chọn tiên nghiệm.
 
 ## Video tham khảo
 

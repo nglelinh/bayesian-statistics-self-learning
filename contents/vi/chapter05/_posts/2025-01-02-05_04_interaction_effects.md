@@ -22,7 +22,7 @@ Sau bài này, bạn sẽ hiểu hiệu ứng tương tác (interaction effect) 
 
 ## Kiến thức cần nhớ: Đạo hàm riêng hỗn hợp, Tính đối xứng của tương tác và Phép dịch tâm
 
-Ở góc độ giải tích nhiều biến và thống kê Bayes, hiệu ứng tương tác xoay quanh ba ý niệm cốt lõi:
+Ở góc độ giải tích nhiều biến và thống kê Bayes, hiệu ứng tương tác xoay quanh ba ý niệm chính:
 
 - **Đạo hàm hỗn hợp và mặt cong uốn xoắn:** Trong mô hình $$\mu(x_1, x_2) = \alpha + \beta_1 x_1 + \beta_2 x_2 + \beta_3 x_1 x_2$$, độ dốc theo $$x_1$$ là $$\frac{\partial \mu}{\partial x_1} = \beta_1 + \beta_3 x_2$$, còn đạo hàm riêng hỗn hợp là $$\frac{\partial^2 \mu}{\partial x_1 \partial x_2} = \beta_3$$. Về mặt hình học, $$\beta_3 \neq 0$$ uốn mặt phẳng hồi quy thành một mặt yên ngựa (hyperbolic paraboloid).
 - **Tính đối xứng tuyệt đối của tương tác:** Vì $$\frac{\partial^2 \mu}{\partial x_1 \partial x_2} = \frac{\partial^2 \mu}{\partial x_2 \partial x_1} = \beta_3$$, dữ liệu không phân biệt "biến nào điều tiết biến nào". Nếu tác động của giờ học thay đổi theo trình độ nền, thì đồng thời tác động của trình độ nền cũng thay đổi theo số giờ học.
@@ -128,7 +128,7 @@ Hiệu ứng tương tác không chỉ giới hạn ở biến nhị phân mà c
 
 ![Các đường hiệu ứng khi cả hai biến đều liên tục]({{ site.baseurl }}/img/chapter_img/chapter05/chapter05_interaction_continuous_lines.png)
 
-![Góc nhìn 3D của tương tác giữa hai biến liên tục]({{ site.baseurl }}/img/chapter_img/chapter05/chapter05_continuous_interaction_3d.png)
+![Cách nhìn 3D của tương tác giữa hai biến liên tục]({{ site.baseurl }}/img/chapter_img/chapter05/chapter05_continuous_interaction_3d.png)
 
 ![Contour plot của tương tác giữa hai biến liên tục]({{ site.baseurl }}/img/chapter_img/chapter05/chapter05_continuous_interaction_contour.png)
 
@@ -192,7 +192,7 @@ Sau đó mới bổ sung các con số ước lượng và khoảng bất địn
 
 ## 11. Tổng kết Chương 5
 
-Kết thúc Chương 5, bạn đã nắm bốn trụ cột của hồi quy đa biến: diễn giải hệ số có điều kiện, phân tích cấu trúc nhân quả và biến gây nhiễu bằng DAG, nhận diện và xử lý đa cộng tuyến, cùng cách mô hình hóa hiệu ứng tương tác. Nhờ đó, hồi quy chuyển từ kỹ thuật khớp đường thuần túy thành công cụ suy luận có cấu trúc về cơ chế sinh dữ liệu.
+Kết thúc Chương 5, bạn đã nắm bốn phần chính của hồi quy đa biến: diễn giải hệ số có điều kiện, phân tích cấu trúc nhân quả và biến gây nhiễu bằng DAG, nhận diện và xử lý đa cộng tuyến, cùng cách mô hình hóa hiệu ứng tương tác. Nhờ đó, hồi quy chuyển từ kỹ thuật khớp đường thuần túy thành công cụ suy luận có cấu trúc về cơ chế sinh dữ liệu.
 
 > **3 ý cần nhớ.** Hiệu ứng tương tác xuất hiện khi tác động của một biến thay đổi theo giá trị của biến khác; khi mô hình có tương tác, cần diễn giải qua hiệu ứng có điều kiện kết hợp biểu đồ trực quan thay vì chỉ đọc từng hệ số riêng lẻ; và tương tác rất phổ biến trong thực tế vì hiệu quả của can thiệp hiếm khi đồng nhất ở mọi bối cảnh.
 

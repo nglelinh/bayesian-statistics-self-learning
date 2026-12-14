@@ -19,13 +19,13 @@ Muốn hiểu vì sao thống kê Bayes ngày càng được giới nghiên cứ
 
 Sau khi hoàn thành bài học này, bạn sẽ hiểu rõ bản chất của **p-value** và kiểm định giả thuyết theo quan điểm tần suất (**frequentist**), không chỉ để áp dụng đúng mà quan trọng hơn là nhận diện rõ các giới hạn của chúng. Bạn sẽ hiểu vì sao p-value thường bị diễn giải sai, vì sao nó không trả lời trực tiếp nhiều câu hỏi mà nhà khoa học quan tâm, và vì sao **phương pháp Bayesian mang lại cách tiếp cận tự nhiên và mạch lạc hơn cho suy diễn thống kê**. Mục tiêu không phải loại bỏ hoàn toàn kiểm định giả thuyết, mà là sử dụng nó một cách phản biện và biết khi nào cần chuyển sang công cụ khác.
 
-## Kiến thức cần nhớ: Kiểm định Frequentist, Sai lầm loại I/II và Góc nhìn đối sánh Bayes
+## Kiến thức cần nhớ: Kiểm định Frequentist, Sai lầm loại I/II và Cách nhìn đối sánh Bayes
 
-Ba trụ cột giúp bạn đọc sâu bài này mà không rơi vào tranh cãi cảm tính giữa hai trường phái:
+Ba phần chính giúp bạn đọc sâu bài này mà không rơi vào tranh cãi cảm tính giữa hai trường phái:
 
 - **Kiểm định ý nghĩa thống kê (NHST — Fisher & Neyman–Pearson):** Giả định trước giả thuyết không $$H_0$$ là đúng, rồi tính xác suất thu được dữ liệu cực đoan bằng hoặc hơn dữ liệu đã quan sát: $$p\text{-value} = P(\text{dữ liệu cực đoan} \ge \text{quan sát} \mid H_0)$$. Chú ý chiều điều kiện: $$H_0$$ nằm ở *vế sau* dấu gạch đứng.
 - **Lực thống kê & Tỷ lệ dương tính giả (Power & Base Rate):** Ngưỡng $$\alpha = 0.05$$ chỉ kiểm soát tỷ lệ báo động giả *khi $$H_0$$ đúng*. Nó hoàn toàn phớt lờ xác suất tiên nghiệm $$P(H_1)$$ (giả thuyết có hợp lý không trước khi làm thí nghiệm?) và lực kiểm định $$1 - \beta$$.
-- **Cầu nối sang Thống kê Bayes (Posterior & Bayes Factor):** Điều nhà khoa học thực sự muốn biết là $$P(H_0 \mid \text{data})$$ hoặc phân phối hậu nghiệm của độ lớn hiệu ứng $$\delta \mid \text{data}$$. Định lý Bayes cho thấy muốn đảo chiều từ $$P(\text{data} \mid H_0)$$ sang $$P(H_0 \mid \text{data})$$, ta *bắt buộc* phải đưa vào prior $$P(H_0)$$ và so sánh với likelihood dưới $$H_1$$.
+- **Chuyển sang Thống kê Bayes (Posterior & Bayes Factor):** Điều nhà khoa học thực sự muốn biết là $$P(H_0 \mid \text{data})$$ hoặc phân phối hậu nghiệm của độ lớn hiệu ứng $$\delta \mid \text{data}$$. Định lý Bayes cho thấy muốn đảo chiều từ $$P(\text{data} \mid H_0)$$ sang $$P(H_0 \mid \text{data})$$, ta *bắt buộc* phải đưa vào prior $$P(H_0)$$ và so sánh với likelihood dưới $$H_1$$.
 
 ---
 
@@ -59,7 +59,7 @@ $$p = P(T \geq t_{obs} \mid H_0)$$
 
 (và công thức tương tự cho kiểm định một phía bên trái hoặc hai phía).
 
-Định nghĩa này gồm ba thành phần then chốt:
+Định nghĩa này gồm ba thành phần Điểm chính:
 
 1. **"Xác suất"**: p-value là một số nằm trong đoạn $$[0, 1]$$.
 2. **"Ít nhất bất thường như dữ liệu thực tế"**: không chỉ tính xác suất của riêng kết quả quan sát được mà gộp cả mọi kết quả cực đoan hơn theo hướng kiểm định.
@@ -291,7 +291,7 @@ $$P(\theta \mid \text{dữ liệu}) = \frac{P(\text{dữ liệu} \mid \theta) \c
 
 Ví dụ, thay vì phát biểu "bác bỏ giả thuyết hiệu quả thuốc bằng 0 với $$p = 0.03$$", ta có thể nói trực tiếp: "với dữ liệu này, có 95% xác suất hậu nghiệm rằng hiệu quả giảm huyết áp của thuốc nằm trong khoảng từ 2 đến 8 mmHg". Ngoài ra, khung Bayesian còn cho phép tính xác suất giữa các giả thuyết, kết hợp thông tin từ nhiều nghiên cứu, và đưa ra phân phối dự đoán cho dữ liệu mới.
 
-### Video ngắn: Sai lầm Loại I, Loại II & Góc nhìn Đối sánh Bayes
+### Video ngắn: Sai lầm Loại I, Loại II & Cách nhìn Đối sánh Bayes
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-11b-type12-vs-bayes.mp4"></video>

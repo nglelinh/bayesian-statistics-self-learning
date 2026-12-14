@@ -13,7 +13,7 @@ Năm 1899, nhà thống kê người Anh Udny Yule đối diện một tranh lu�
 
 ## Mục tiêu học tập
 
-Sau bài này, bạn sẽ hiểu vì sao phần lớn bài toán thực tế không thể giải quyết thỏa đáng chỉ với một biến dự báo (predictor). Bạn cũng sẽ nắm nguyên tắc cốt lõi của hồi quy đa biến (multiple regression): mỗi hệ số phản ánh tác động của một biến khi tất cả các biến dự báo còn lại trong mô hình được giữ cố định. Đây là nền tảng để đọc đúng kết quả hồi quy trong toàn bộ Chương 5.
+Sau bài này, bạn sẽ hiểu vì sao phần lớn bài toán thực tế không thể giải quyết thỏa đáng chỉ với một biến dự báo (predictor). Bạn cũng sẽ nắm nguyên tắc phần chính của hồi quy đa biến (multiple regression): mỗi hệ số phản ánh tác động của một biến khi tất cả các biến dự báo còn lại trong mô hình được giữ cố định. Đây là nền tảng để đọc đúng kết quả hồi quy trong toàn bộ Chương 5.
 
 > **Ví dụ ngắn.** Một công ty muốn dự đoán mức lương của nhân viên. Nếu chỉ dựa vào số năm kinh nghiệm, mô hình sẽ bỏ sót trình độ học vấn, vị trí công việc và khu vực làm việc. Hồi quy đa biến cho phép đưa đồng thời các yếu tố này vào mô hình để so sánh công bằng và sát thực tế hơn.
 >
@@ -22,7 +22,7 @@ Sau bài này, bạn sẽ hiểu vì sao phần lớn bài toán thực tế kh�
 
 ## Kiến thức cần nhớ: Siêu phẳng tuyến tính, Phép chiếu trực giao và Thiên lệch bỏ sót biến
 
-Để hiểu sâu sắc cơ chế bên trong hồi quy đa biến ở trình độ đại học, hãy nối bài học này với ba trụ cột toán học:
+Để hiểu rõ cơ chế bên trong hồi quy đa biến ở trình độ đại học, hãy nối bài học này với ba phần chính toán học:
 
 - **Siêu phẳng kỳ vọng và đạo hàm riêng:** Khi có $$k$$ biến dự báo, đường thẳng hồi quy trở thành một siêu phẳng $$\mu(x) = \alpha + \sum_{j=1}^k \beta_j x_j$$ trong $$\mathbb{R}^{k+1}$$. Hệ số $$\beta_j = \partial \mu / \partial x_j$$ chính là đạo hàm riêng theo tọa độ $$x_j$$ — giải thích vì sao ta luôn phải đọc kèm điều kiện "giữ các biến còn lại cố định".
 - **Phép chiếu trực giao và Định lý Frisch–Waugh–Lovell:** Trong đại số tuyến tính, ước lượng $$\beta_1$$ trong mô hình có cả $$x_1$$ và $$x_2$$ tương đương với việc lấy *phần dư* của $$x_1$$ sau khi đã trừ đi phần giải thích được bởi $$x_2$$, rồi mới hồi quy $$y$$ trên phần dư đó. Nói cách khác, $$\beta_1$$ chỉ sử dụng **phần thông tin độc lập** của $$x_1$$ mà $$x_2$$ chưa biết.
@@ -53,9 +53,9 @@ Ba biểu đồ dưới đây minh họa cách cùng một biến kết quả th
 
 ![Cân nặng theo tuổi, tô màu theo chiều cao]({{ site.baseurl }}/img/chapter_img/chapter05/chapter05_weight_vs_age_colored_by_height.png)
 
-![Góc nhìn 3D của cân nặng theo chiều cao và tuổi]({{ site.baseurl }}/img/chapter_img/chapter05/chapter05_weight_height_age_3d.png)
+![Cách nhìn 3D của cân nặng theo chiều cao và tuổi]({{ site.baseurl }}/img/chapter_img/chapter05/chapter05_weight_height_age_3d.png)
 
-## 3. Nguyên tắc cốt lõi: "giữ các biến khác cố định"
+## 3. Nguyên tắc chính: "giữ các biến khác cố định"
 
 Trong hồi quy đa biến, hệ số $$\beta_1$$ không còn được đọc đơn giản là:
 

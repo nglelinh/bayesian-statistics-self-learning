@@ -31,7 +31,7 @@ Video dài khoảng 26 giây (có thuyết minh tiếng Việt): minh họa từ
 
 ## Kiến thức cần nhớ: Chuỗi Markov và Cân bằng chi tiết
 
-- **Ý tưởng cốt lõi:** Thay vì rút các mẫu độc lập, MCMC xây dựng một bước đi ngẫu nhiên (chuỗi Markov $$\theta^{(0)}, \theta^{(1)}, \theta^{(2)}, \dots$$) sao cho **phân phối dừng (stationary distribution)** của chuỗi trùng đúng với hậu nghiệm $$p(\theta \mid y)$$.
+- **Ý chính:** Thay vì rút các mẫu độc lập, MCMC xây dựng một bước đi ngẫu nhiên (chuỗi Markov $$\theta^{(0)}, \theta^{(1)}, \theta^{(2)}, \dots$$) sao cho **phân phối dừng (stationary distribution)** của chuỗi trùng đúng với hậu nghiệm $$p(\theta \mid y)$$.
 - **Điều kiện cân bằng chi tiết (Detailed Balance):** Nếu xác suất chuyển trạng thái $$T(\theta \to \theta')$$ thỏa mãn
   $$\pi(\theta)\,T(\theta \to \theta') = \pi(\theta')\,T(\theta' \to \theta)$$
   thì $$\pi(\theta) = p(\theta \mid y)$$ chắc chắn là phân phối dừng của chuỗi.

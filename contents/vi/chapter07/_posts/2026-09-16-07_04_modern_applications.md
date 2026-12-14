@@ -22,7 +22,7 @@ Sau bài học tùy chọn này, bạn sẽ nhìn nhận weight decay, horseshoe
 
 ## Kiến thức cần nhớ: Từ Điều chuẩn Cổ điển đến Học sâu Bayes (BDL)
 
-Ba trụ cột sau nối liền Chương 7 với nghiên cứu học máy hiện đại:
+Ba phần chính sau nối liền Chương 7 với nghiên cứu học máy hiện đại:
 
 - **Mạng nơ-ron Bayes (BNN) & Suy diễn xấp xỉ:** Đặt phân phối prior $$p(\mathbf{w})$$ lên toàn bộ trọng số mạng. Vì MCMC đầy đủ (HMC) quá đắt đỏ ở hàng triệu chiều, thực hành hiện đại dùng các phép xấp xỉ nhanh như **Variational Inference (Bayes by Backprop)**, **Last-Layer Laplace Approximation** và **SWAG**.
 - **Tách biệt hai loại bất định (Aleatoric vs. Epistemic):** Trong thị giác máy tính và y khoa, mô hình cần phân biệt giữa *dữ liệu mờ/nhiễu* (aleatoric — không sửa được bằng cách thu thêm dữ liệu) và *mẫu nằm ngoài vùng đã học* (epistemic — nơi các mạng con trong ensemble bất đồng mạnh, cảnh báo con người can thiệp).

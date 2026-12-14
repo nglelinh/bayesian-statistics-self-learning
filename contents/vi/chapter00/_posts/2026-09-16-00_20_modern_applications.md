@@ -17,13 +17,13 @@ Bài tổng kết Chương 0 này nối các khái niệm tưởng chừng rời
 
 ## Mục tiêu học tập
 
-Sau bài đọc mở rộng này, bạn sẽ không còn xem xác suất, phân phối đồng thời (joint distribution), kỳ vọng, log-probability và mô phỏng chỉ là phần "ôn tập trước khi học Bayes", mà nhận ra chúng chính là ngôn ngữ cốt lõi mà khoa học máy tính và khoa học dữ liệu hiện đại sử dụng khi đánh giá một mô hình có được hiệu chỉnh (calibration) hay không, có ổn định số học hay không, và có phản ánh đúng cơ chế sinh dữ liệu hay không. Mục tiêu là thay đổi góc nhìn: đưa các khái niệm nền tảng trở thành câu hỏi thiết kế trực tiếp cho hệ thống thực tế.
+Sau bài đọc mở rộng này, bạn sẽ không còn xem xác suất, phân phối đồng thời (joint distribution), kỳ vọng, log-probability và mô phỏng chỉ là phần "ôn tập trước khi học Bayes", mà nhận ra chúng chính là ngôn ngữ chính mà khoa học máy tính và khoa học dữ liệu hiện đại sử dụng khi đánh giá một mô hình có được hiệu chỉnh (calibration) hay không, có ổn định số học hay không, và có phản ánh đúng cơ chế sinh dữ liệu hay không. Mục tiêu là thay đổi cách nhìn: đưa các khái niệm nền tảng trở thành câu hỏi thiết kế trực tiếp cho hệ thống thực tế.
 
 ## Kiến thức cần nhớ: Xác suất nền tảng trong hệ thống dữ liệu và AI hiện đại
 
-Bốn trụ cột dưới đây cho thấy kiến thức Chương 0 được "cài đặt" trực tiếp vào các hệ thống sản phẩm như thế nào:
+Bốn phần chính dưới đây cho thấy kiến thức Chương 0 được "cài đặt" trực tiếp vào các hệ thống sản phẩm như thế nào:
 
-- **Mô hình sinh dữ liệu trong kỹ thuật phần mềm & ML:** Các họ phân phối rời rạc/liên tục (Bernoulli, Poisson, Normal, Beta) là viên gạch cơ bản của hàm mất mát: tối thiểu hóa cross-entropy hay MSE thực chất là tối đa hóa log-likelihood của các phân phối này.
+- **Mô hình sinh dữ liệu trong kỹ thuật phần mềm & ML:** Các họ phân phối rời rạc/liên tục (Bernoulli, Poisson, Normal, Beta) là thành phần cơ bản của hàm mất mát: tối thiểu hóa cross-entropy hay MSE thực chất là tối đa hóa log-likelihood của các phân phối này.
 - **Tính toán số quy mô lớn (Log-space & Vectorization):** Mọi thư viện hiện đại (PyTorch, JAX, PyMC) đều dùng `log_softmax`, `logsumexp` và tính toán song song trên GPU/CPU để tránh tràn số khi xử lý hàng triệu điểm dữ liệu.
 - **Định lượng bất định và ra quyết định (Uncertainty Quantification):** Thay vì chỉ xuất ra một điểm dự báo, các hệ thống hiện đại cần phân phối dự báo đầy đủ để đo rủi ro đuôi, phát hiện lệch phân phối (*distribution shift*) và tối ưu hóa quyết định kinh doanh.
 
@@ -45,7 +45,7 @@ Một con số $$p$$ gắn kèm dự báo là một phát biểu về quá trìn
 
 ### 1. Hiệu chỉnh xác suất của bộ phân loại và mô hình ngôn ngữ
 
-Bộ lọc thư rác, mô hình phát hiện gian lận và hệ thống cảnh báo y tế đều xuất ra các con số nằm trong đoạn $$[0,1]$$. Câu hỏi đúng theo góc nhìn sinh dữ liệu không chỉ là "mô hình xếp hạng có tốt không?", mà là "khi mô hình dự báo $$P(\text{dương}\mid x)=0.8$$, liệu có đúng khoảng tám trên mười trường hợp như vậy xảy ra không?" Kadavath et al. (2022) cho thấy các mô hình ngôn ngữ lớn có thể đạt mức hiệu chỉnh khá tốt trên các câu hỏi đúng/sai hoặc trắc nghiệm có định dạng rõ ràng khi được hỏi $$P(\text{True})$$ cho câu trả lời vừa sinh. Tian et al. (2023) tiếp tục chỉ ra rằng các mô hình tinh chỉnh theo phản hồi của con người thường cho mức độ tự tin diễn đạt bằng lời (verbalized confidence) được hiệu chỉnh tốt hơn so với xác suất token thô. Bài học từ Chương 0 vẫn giữ nguyên giá trị: một con số nằm trong $$[0,1]$$ chưa tự động là xác suất cho đến khi nó vượt qua phép kiểm tra hiệu chỉnh theo tần suất.
+Bộ lọc thư rác, mô hình phát hiện gian lận và hệ thống cảnh báo y tế đều xuất ra các con số nằm trong đoạn $$[0,1]$$. Câu hỏi đúng theo cách nhìn sinh dữ liệu không chỉ là "mô hình xếp hạng có tốt không?", mà là "khi mô hình dự báo $$P(\text{dương}\mid x)=0.8$$, liệu có đúng khoảng tám trên mười trường hợp như vậy xảy ra không?" Kadavath et al. (2022) cho thấy các mô hình ngôn ngữ lớn có thể đạt mức hiệu chỉnh khá tốt trên các câu hỏi đúng/sai hoặc trắc nghiệm có định dạng rõ ràng khi được hỏi $$P(\text{True})$$ cho câu trả lời vừa sinh. Tian et al. (2023) tiếp tục chỉ ra rằng các mô hình tinh chỉnh theo phản hồi của con người thường cho mức độ tự tin diễn đạt bằng lời (verbalized confidence) được hiệu chỉnh tốt hơn so với xác suất token thô. Bài học từ Chương 0 vẫn giữ nguyên giá trị: một con số nằm trong $$[0,1]$$ chưa tự động là xác suất cho đến khi nó vượt qua phép kiểm tra hiệu chỉnh theo tần suất.
 
 #### Video ngắn: Hiệu chuẩn Xác suất (Calibration) & Điểm Brier trong AI Hiện đại
 
@@ -71,7 +71,7 @@ Một chương trình viết bằng PyMC hoặc NumPyro thực chất định ng
 
 ### 4. Mô phỏng như phép kiểm tra trực giác
 
-Chương 0 dùng mô phỏng để quan sát biến thiên lấy mẫu. Cùng nguyên lý đó được mở rộng trong thực hành Bayesian thành kiểm tra dự báo hậu nghiệm (posterior predictive check) và hiệu chỉnh dựa trên mô phỏng (simulation-based calibration): rút tham số từ phân phối tiên nghiệm, sinh dữ liệu giả, khớp lại mô hình rồi kiểm tra xem độ bất định thu được có khớp với quy trình sinh hay không (Modrák et al., 2025). Ngay trước khi bước vào Markov chain Monte Carlo, bạn đã nắm được câu hỏi cốt lõi: thuật toán tính toán có tái tạo chính xác mô hình xác suất ban đầu hay không?
+Chương 0 dùng mô phỏng để quan sát biến thiên lấy mẫu. Cùng nguyên lý đó được mở rộng trong thực hành Bayesian thành kiểm tra dự báo hậu nghiệm (posterior predictive check) và hiệu chỉnh dựa trên mô phỏng (simulation-based calibration): rút tham số từ phân phối tiên nghiệm, sinh dữ liệu giả, khớp lại mô hình rồi kiểm tra xem độ bất định thu được có khớp với quy trình sinh hay không (Modrák et al., 2025). Ngay trước khi bước vào Markov chain Monte Carlo, bạn đã nắm được câu hỏi chính: thuật toán tính toán có tái tạo chính xác mô hình xác suất ban đầu hay không?
 
 ## Diễn giải và nhận định
 

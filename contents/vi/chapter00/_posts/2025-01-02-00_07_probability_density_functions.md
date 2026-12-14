@@ -21,11 +21,11 @@ Bài học này trình bày có hệ thống về **hàm mật độ xác suất
 
 ## Kiến thức cần nhớ: Độ đo Lebesgue, Tích phân mật độ và Biểu diễn Hậu nghiệm liên tục
 
-Ba trụ cột toán học làm nên bản chất của PDF trong thống kê Bayes:
+Ba phần chính toán học làm nên bản chất của PDF trong thống kê Bayes:
 
 - **Từ PMF sang PDF (Hàm khối lượng vs. Hàm mật độ):** Với biến rời rạc, $$P(X = x)$$ là xác suất trực tiếp nằm trong $$[0, 1]$$. Với biến liên tục, $$f(x)$$ là **mật độ xác suất trên mỗi đơn vị chiều dài** (đơn vị $$[\text{đơn vị của } x]^{-1}$$), nên $$f(x)$$ có thể lớn hơn 1 miễn là $$f(x) \ge 0$$ và $$\int_{-\infty}^{\infty} f(x)\,dx = 1$$.
 - **Hàm phân phối tích lũy (CDF) & Hàm phân vị (Quantile):** $$F(x) = \int_{-\infty}^x f(t)\,dt$$ là cây cầu biến mật độ thành xác suất thật trên khoảng: $$P(a \le X \le b) = F(b) - F(a)$$. Ngược lại, hàm phân vị $$F^{-1}(q)$$ chính là công cụ xây dựng **khoảng tin cậy Bayes** (*credible intervals*).
-- **Cầu nối sang Suy diễn Bayes:** Trong mô hình liên tục, cả prior $$p(\theta)$$, likelihood $$p(y \mid \theta)$$ (với $$y$$ liên tục) và posterior $$p(\theta \mid y)$$ đều là mật độ. Khi lấy mẫu MCMC, máy tính không tính trực tiếp tích phân $$F(x)$$ mà sinh ra hàng nghìn điểm mẫu có mật độ dày đặc đúng theo chiều cao của $$p(\theta \mid y)$$.
+- **Chuyển sang Suy diễn Bayes:** Trong mô hình liên tục, cả prior $$p(\theta)$$, likelihood $$p(y \mid \theta)$$ (với $$y$$ liên tục) và posterior $$p(\theta \mid y)$$ đều là mật độ. Khi lấy mẫu MCMC, máy tính không tính trực tiếp tích phân $$F(x)$$ mà sinh ra hàng nghìn điểm mẫu có mật độ dày đặc đúng theo chiều cao của $$p(\theta \mid y)$$.
 
 ---
 
@@ -229,7 +229,7 @@ Ngược lại, **xác suất không phụ thuộc vào đơn vị đo**: $$P(16
 | **Xác suất khoảng** | $$\sum_{a}^{b} P(X=x)$$ | $$\int_a^b f(x)dx$$ |
 | **Đơn vị** | Không đơn vị | 1/(đơn vị của X) |
 
-Điểm khác biệt cốt lõi: với PMF, $$P(X=x)$$ **là xác suất**; với PDF, $$f(x)$$ **chỉ là mật độ**, và xác suất chỉ xuất hiện khi lấy tích phân trên một khoảng.
+Điểm khác biệt chính: với PMF, $$P(X=x)$$ **là xác suất**; với PDF, $$f(x)$$ **chỉ là mật độ**, và xác suất chỉ xuất hiện khi lấy tích phân trên một khoảng.
 
 ## 5. Các Sai lầm Thường gặp
 

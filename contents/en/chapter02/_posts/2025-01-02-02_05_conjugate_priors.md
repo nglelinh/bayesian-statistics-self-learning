@@ -20,7 +20,7 @@ This lesson builds a complete cheat sheet of the **Big Four Conjugate Families**
 1. **Definition of Conjugacy:** Prior $$p(\theta)$$ is conjugate to likelihood $$p(y\mid\theta)$$ if the posterior $$p(\theta\mid y)$$ belongs to the **same parametric family** as $$p(\theta)$$—turning integration into simple hyperparameter addition!
 2. **Kernel Matching (Drop Constants, Match Exponents):** You never need to carry normalizing constants when deriving a conjugate posterior—simply multiply the $$\theta$$-dependent **kernels** and read off the updated parameters!
 3. **The Exponential Family Engine:** Every classical conjugate pair exists because Binomial, Poisson, Normal, and Multinomial all belong to the **exponential family** $$p(y\mid\theta) = h(y)\exp(\eta(\theta)^T T(y) - A(\theta))$$, whose sufficient statistics $$T(y)$$ add linearly!
-4. **When Conjugacy Ends (And MCMC Begins):** The moment you add logistic link functions, Student-$$t$$ robust likelihoods, or hierarchical random effects, conjugacy breaks—and modern HMC/NUTS takes over seamlessly.
+4. **When Conjugacy Ends (And MCMC Begins):** The moment you add logistic link functions, Student-$$t$$ robust likelihoods, or hierarchical random effects, conjugacy breaks—and modern HMC/NUTS takes over smoothly.
 
 ---
 

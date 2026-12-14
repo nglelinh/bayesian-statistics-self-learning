@@ -108,7 +108,7 @@
 
 10. **statistical_model_definition_flow.png** - Sơ đồ dòng chảy mô hình thống kê
      - Minh họa chuỗi: tham số chưa biết $$\theta$$ -> mô hình $$p(x\mid\theta)$$ -> dữ liệu $$x$$ -> posterior $$p(\theta\mid x)$$
-     - Nhấn mạnh góc nhìn generative story trước khi đi vào suy luận Bayes
+     - Nhấn mạnh cách nhìn generative story trước khi đi vào suy luận Bayes
 
 ### Bài 0.13-0.19: Nền tảng mở rộng (MỚI!)
 

@@ -344,7 +344,7 @@ Just two heads shifted belief in the Biased-Heads coin from $$33.3\%$$ to **$$68
 
 1. **Order of independent data does not matter (Sequential Invariance):** Updating on Flip 1 (`H`) and using that posterior as the prior for Flip 2 (`H`) gives the *exact same* `[4.3%, 26.9%, 68.8%]` as updating on `HH` all at once!
 2. **Never assign a prior of exact `0` unless logically impossible (Cromwell’s Rule):** Because $$0 \times \text{anything} = 0$$, no finite amount of data can ever rescue a hypothesis given prior probability `0`!
-3. **Proportionality ($$\propto$$) is your algebraic superpower:** You can drop any constant that doesn’t depend on $$\theta$$ during intermediate steps and normalize *once* at the very end.
+3. **Proportionality ($$\propto$$) is your algebraic strength:** You can drop any constant that doesn’t depend on $$\theta$$ during intermediate steps and normalize *once* at the very end.
 4. **Stronger data overwhelms reasonable priors:** After 100 flips, the likelihood factor $$p^{k}(1-p)^{n-k}$$ dominates any non-zero prior.
 
 **Quick check.** Using the posterior `[4.3%, 26.9%, 68.8%]` from the table above as your new prior, if Flip 3 comes up **Tails (`T`)** (likelihoods $$0.8, 0.5, 0.2$$), which hypothesis now has the highest posterior probability?

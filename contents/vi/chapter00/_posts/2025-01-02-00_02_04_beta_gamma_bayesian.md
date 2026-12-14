@@ -21,11 +21,11 @@ Sau bài này, bạn sẽ hiểu phân phối Beta dùng để mô tả các đ�
 
 ## Kiến thức cần nhớ: Hàm đặc biệt (Gamma/Beta), Họ mũ và Prior liên hợp
 
-Ba trụ cột toán học nâng đỡ bài học này:
+Ba phần chính toán học nâng đỡ bài học này:
 
 - **Giải tích hàm đặc biệt (Special Functions):** Hàm Gamma $$\Gamma(\alpha) = \int_0^\infty t^{\alpha-1} e^{-t}\,dt$$ mở rộng giai thừa sang số thực dương ($$\Gamma(n) = (n-1)!$$), còn hàm Beta $$B(\alpha, \beta) = \frac{\Gamma(\alpha)\Gamma(\beta)}{\Gamma(\alpha+\beta)}$$ là hằng số chuẩn hóa đảm bảo tích phân mật độ trên $$[0,1]$$ bằng đúng 1.
 - **Không gian tham số và Miền giá trị (Support Matching):** Một nguyên tắc vàng khi xây mô hình Bayes là miền giá trị của prior phải khớp với miền hợp lệ của tham số: $$\theta \in (0,1) \Rightarrow \text{Beta}$$; $$\lambda > 0 \Rightarrow \text{Gamma}$$ (hoặc Half-Normal, Log-Normal).
-- **Cầu nối sang Tính liên hợp & Mô hình tổng quát:** Beta và Gamma là hai đại diện kinh điển của **họ mũ (exponential family)** có prior liên hợp dạng đóng. Khi bước sang các mô hình không liên hợp (như hồi quy logistic hay mạng Bayes), ta vẫn giữ tư duy tương tự về hình dạng prior nhưng thay giải tích dạng đóng bằng **MCMC** hoặc **Variational Inference**.
+- **Chuyển sang Tính liên hợp & Mô hình tổng quát:** Beta và Gamma là hai đại diện kinh điển của **họ mũ (exponential family)** có prior liên hợp dạng đóng. Khi bước sang các mô hình không liên hợp (như hồi quy logistic hay mạng Bayes), ta vẫn giữ tư duy tương tự về hình dạng prior nhưng thay giải tích dạng đóng bằng **MCMC** hoặc **Variational Inference**.
 
 ---
 
@@ -72,7 +72,7 @@ $$
 
 Video dài khoảng 3 phút 2 giây: các hình dáng Beta(1,1), chữ U Beta(0.5,0.5), lệch Beta(2,8), so sánh Beta(7,3) với Beta(70,30) và tính ổn định số log-beta.
 
-## 3) Hàm Gamma và cầu nối tới hàm Beta
+## 3) Hàm Gamma và chuyển tới hàm Beta
 
 Để biểu diễn hằng số chuẩn hóa của Beta, ta sử dụng hàm Gamma:
 
@@ -347,7 +347,7 @@ Giả sử bạn tin một loại thuốc mới có tỷ lệ hiệu quả quanh
 
 ## Tổng kết
 
-Beta và Gamma là hai họ phân phối nền tảng trong thống kê: Beta dành cho biến trên $$[0,1]$$, còn Gamma dành cho biến dương. Điểm cốt lõi cần nhớ là chọn đúng phân phối theo miền giá trị và hiểu vai trò của hằng số chuẩn hóa trong việc biến một phần lõi hàm thành phân phối hợp lệ.
+Beta và Gamma là hai họ phân phối nền tảng trong thống kê: Beta dành cho biến trên $$[0,1]$$, còn Gamma dành cho biến dương. Điểm chính cần nhớ là chọn phân phối theo miền giá trị và hiểu vai trò của hằng số chuẩn hóa trong việc biến một phần lõi hàm thành phân phối hợp lệ.
 
 ---
 

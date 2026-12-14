@@ -156,7 +156,7 @@ Vietnamese special characters cause font warnings (DejaVu Sans Mono doesn't have
 - **Pedagogical value**: HIGH - Clearly explains the fundamental choice students face
 - **Completeness**: Covers both theory and practice
 - **Visual quality**: Professional, publication-ready
-- **Integration**: Seamlessly integrated into existing lesson structure
+- **Integration**: Smoothly integrated into existing lesson structure
 
 ## Future Enhancements
 

@@ -19,9 +19,9 @@ Chính sự chênh lệch độ khó giữa hai phép toán này — lấy đạ
 
 Sau bài này, bạn sẽ hiểu vai trò của đạo hàm, tích phân và tối ưu hóa trong suy luận thống kê Bayesian. Cụ thể, bạn sẽ nắm cách dùng đạo hàm để phân tích độ nhạy và tìm cực trị, dùng tích phân để chuẩn hóa mật độ và tính xác suất trên miền liên tục, và dùng tối ưu hóa để tìm ước lượng xấp xỉ (như MAP) trước hoặc song song với lấy mẫu hậu nghiệm.
 
-## Kiến thức cần nhớ: Đạo hàm–Gradient, Tích phân chuẩn hóa và Cầu nối sang HMC / Variational Inference
+## Kiến thức cần nhớ: Đạo hàm–Gradient, Tích phân chuẩn hóa và Chuyển sang HMC / Variational Inference
 
-Ba trụ cột giải tích mà mọi nhà thực hành Bayes cần nắm chắc:
+Ba phần chính giải tích mà mọi nhà thực hành Bayes cần nắm chắc:
 
 - **Vi phân, Gradient & Ma trận Hessian:** Gradient $$\nabla_\theta \log p(\theta \mid y)$$ chỉ hướng tăng nhanh nhất của log-posterior, giúp tìm điểm MAP. Ma trận Hessian $$\mathbf{H} = \nabla^2_\theta \log p(\theta \mid y)$$ đo độ cong tại đỉnh: đỉnh càng nhọn (độ cong âm lớn), phương sai hậu nghiệm càng nhỏ. Trong **Hamiltonian Monte Carlo (HMC / NUTS)** — động cơ mặc định của Stan và PyMC — gradient của log-posterior đóng vai trò "lực hấp dẫn" dẫn đường cho hạt chuyển động mượt mà qua không gian hàng nghìn chiều.
 - **Tích phân & Chuẩn hóa (Marginal Likelihood / Evidence):** Mẫu số $$Z = p(y) = \int p(y \mid \theta)p(\theta)\,d\theta$$ là diện tích dưới đường cong chưa chuẩn hóa. Nếu không chuẩn hóa được bằng giải tích (như prior liên hợp), ta cần tích phân số (Grid), lấy mẫu (MCMC) hoặc cận dưới biến phân (ELBO trong Variational Inference).

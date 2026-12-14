@@ -34,9 +34,9 @@ Trong thống kê, dữ liệu quan sát mới chỉ là điểm khởi đầu. 
 
 ## 1) Động cơ: Dữ liệu không tự trả lời nếu thiếu mô hình
 
-Từ một tập dữ liệu, ta có thể tính trung bình, độ lệch chuẩn hay vẽ histogram. Tuy nhiên, những con số mô tả đó chưa tự trả lời được các câu hỏi suy luận như tỷ lệ thật trong quần thể là bao nhiêu, hiệu ứng có đủ lớn về mặt thực tiễn hay không, hoặc dự báo tương lai bất định đến mức nào. Để giải quyết các câu hỏi này, ta cần cầu nối từ "tham số chưa biết" sang "dữ liệu có thể quan sát" — đó chính là mô hình thống kê.
+Từ một tập dữ liệu, ta có thể tính trung bình, độ lệch chuẩn hay vẽ histogram. Tuy nhiên, những con số mô tả đó chưa tự trả lời được các câu hỏi suy luận như tỷ lệ thật trong quần thể là bao nhiêu, hiệu ứng có đủ lớn về mặt thực tiễn hay không, hoặc dự báo tương lai bất định đến mức nào. Để giải quyết các câu hỏi này, ta cần chuyển từ "tham số chưa biết" sang "dữ liệu có thể quan sát" — đó chính là mô hình thống kê.
 
-## 2) Định nghĩa cốt lõi
+## 2) Định nghĩa chính
 
 Một **mô hình thống kê** là một họ các phân phối xác suất cho dữ liệu $$x$$, được chỉ số hóa bởi tham số $$\theta$$:
 
@@ -46,15 +46,15 @@ $$
 
 Trong đó, $$x$$ là dữ liệu quan sát được, $$\theta$$ là đại lượng chưa biết chi phối cơ chế sinh dữ liệu, và $$\Theta$$ là không gian tham số — tập tất cả các giá trị hợp lệ mà $$\theta$$ có thể nhận. Nói ngắn gọn, mô hình thống kê mô tả "nếu tham số nhận giá trị $$\theta$$, dữ liệu sẽ có xu hướng phân bố như thế nào".
 
-## 3) Góc nhìn sinh dữ liệu (generative story)
+## 3) Cách nhìn sinh dữ liệu (generative story)
 
 Trong khóa học này, ta ưu tiên đọc mô hình theo cơ chế sinh dữ liệu: trước hết tồn tại một tham số $$\theta$$ chưa biết, từ $$\theta$$ dữ liệu $$x$$ được sinh ra theo $$p(x\mid\theta)$$, và nhiệm vụ của phân tích là đối chiếu dữ liệu quan sát được với những gì mô hình dự kiến dưới các giá trị khả dĩ của $$\theta$$.
 
 Xét ví dụ tung đồng xu: $$\theta$$ là xác suất ra Ngửa, mỗi lần tung cho một quan sát $$y_i \sim \text{Bernoulli}(\theta)$$, và sau $$n$$ lần tung thì tổng số lần ra Ngửa $$k=\sum_i y_i$$ tuân theo $$\text{Binomial}(n,\theta)$$. Ở đây, mô hình không chỉ là công thức nhị thức, mà còn bao gồm các giả định: mỗi lần tung có cùng xác suất $$\theta$$, các lần tung độc lập nhau, và thông tin được tóm tắt qua số lần ra Ngửa trong $$n$$ phép thử.
 
-![Mô hình thống kê như cầu nối giữa tham số và dữ liệu]({{ site.baseurl }}/img/chapter_img/chapter00/statistical_model_definition_flow.png)
+![Mô hình thống kê như liên kết giữa tham số và dữ liệu]({{ site.baseurl }}/img/chapter_img/chapter00/statistical_model_definition_flow.png)
 
-*Hình 1: Mô hình thống kê đóng vai trò cầu nối giữa tham số chưa biết $$\theta$$ và dữ liệu quan sát $$x$$ thông qua cơ chế sinh dữ liệu $$p(x\mid\theta)$$, từ đó cập nhật thành phân phối hậu nghiệm $$p(\theta\mid x)$$.*
+*Hình 1: Mô hình thống kê nối giữa tham số chưa biết $$\theta$$ và dữ liệu quan sát $$x$$ thông qua cơ chế sinh dữ liệu $$p(x\mid\theta)$$, từ đó cập nhật thành phân phối hậu nghiệm $$p(\theta\mid x)$$.*
 
 ### Video ngắn: Mô hình Thống kê = Câu chuyện Sinh dữ liệu
 

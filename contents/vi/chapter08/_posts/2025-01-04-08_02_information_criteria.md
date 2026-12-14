@@ -22,7 +22,7 @@ Sau bài học này, bạn sẽ hiểu WAIC và LOO như những công cụ xấ
 
 ## Kiến thức cần nhớ: ELPD, WAIC, PSIS-LOO và Chẩn đoán Pareto $$k$$
 
-So sánh mô hình Bayes hiện đại xoay quanh ba trụ cột toán học cốt lõi:
+So sánh mô hình Bayes hiện đại xoay quanh ba phần chính toán học chính:
 
 - **Mật độ dự báo log kỳ vọng (ELPD — Expected Log Pointwise Predictive Density):** Thước đo mục tiêu cho khả năng dự báo ngoài mẫu: $$\text{elpd} = \sum_{i=1}^n \mathbb{E}_{\tilde y_i}[\log p(\tilde y_i \mid y)]$$. Điểm ELPD càng **cao** (càng ít âm) thì mô hình dự báo càng tốt (khác với thang deviance/AIC càng thấp càng tốt).
 - **WAIC (Widely Applicable Information Criterion):** Tách ELPD thành độ khớp trong mẫu (**lppd**) trừ đi số tham số hiệu dụng (**$$p_{\text{WAIC}}$$** — tính bằng tổng phương sai của log-likelihood hậu nghiệm từng điểm). Khác với AIC hay DIC, WAIC tận dụng toàn bộ phân phối hậu nghiệm thay vì chỉ một ước lượng điểm.
@@ -107,7 +107,7 @@ Nói cách khác, so sánh mô hình trong thống kê Bayes là bài toán suy 
 
 ## 7. Thực hành tốt khi dùng WAIC và LOO
 
-Có ba nguyên tắc thực hành cốt lõi. Thứ nhất, luôn so sánh các mô hình trên cùng một tập dữ liệu và cùng biến mục tiêu để chênh lệch có ý nghĩa. Thứ hai, luôn đọc đồng thời giá trị ước lượng và sai số chuẩn thay vì chỉ nhìn thứ hạng. Thứ ba, khi nhiều mô hình đạt hiệu năng sát nhau, hãy chuyển từ tư duy "chọn duy nhất mô hình đứng đầu" sang tư duy kết hợp dự báo.
+Có ba nguyên tắc thực hành chính. Thứ nhất, luôn so sánh các mô hình trên cùng một tập dữ liệu và cùng biến mục tiêu để chênh lệch có ý nghĩa. Thứ hai, luôn đọc đồng thời giá trị ước lượng và sai số chuẩn thay vì chỉ nhìn thứ hạng. Thứ ba, khi nhiều mô hình đạt hiệu năng sát nhau, hãy chuyển từ tư duy "chọn duy nhất mô hình đứng đầu" sang tư duy kết hợp dự báo.
 
 Trong tổng thể quy trình Bayes, WAIC và LOO không thay thế PPC: một mô hình có điểm dự báo tốt hơn vẫn có thể sai lệch cơ chế ở những vùng quan trọng của bài toán. Vì vậy, phê bình mô hình (PPC) và so sánh mô hình (WAIC/LOO) cần được sử dụng bổ trợ cho nhau.
 

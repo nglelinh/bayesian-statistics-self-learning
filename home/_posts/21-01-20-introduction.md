@@ -24,11 +24,11 @@ $$p(\theta \mid \mathcal{D}) = \frac{p(\mathcal{D} \mid \theta)\,p(\theta)}{p(\m
 <figure class="textbook-figure" style="margin: 1.6rem 0; text-align: center;">
   <img src="{{ site.baseurl }}/img/home/intro_concept.svg" alt="Cập nhật phân phối Tiên nghiệm và Hàm hợp lý thành Hậu nghiệm kèm vùng HDI 94% và quỹ đạo lấy mẫu Hamiltonian Monte Carlo" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
   <figcaption style="margin-top: 0.6rem; font-size: 0.92rem; color: #475569; font-style: italic;">
-    Cơ chế cốt lõi của Thống kê Bayes hiện đại: (Trái) Nhân phân phối Tiên nghiệm \(p(\theta)\) với Hàm hợp lý \(p(\mathcal{D}\mid\theta)\) tạo ra phân phối Hậu nghiệm \(p(\theta\mid\mathcal{D})\) sắc nét hơn cùng khoảng mật độ cao nhất (94% HDI); (Phải) Trên không gian nhiều tham số tương quan \((\theta_1, \theta_2)\), thuật toán Hamiltonian Monte Carlo (HMC / NUTS) mượn động lực học vật lý để lấy mẫu mượt mà không bị kẹt như bước đi ngẫu nhiên cổ điển.
+    Cơ chế phần chính của Thống kê Bayes hiện đại: (Trái) Nhân phân phối Tiên nghiệm \(p(\theta)\) với Hàm hợp lý \(p(\mathcal{D}\mid\theta)\) tạo ra phân phối Hậu nghiệm \(p(\theta\mid\mathcal{D})\) sắc nét hơn cùng khoảng mật độ cao nhất (94% HDI); (Phải) Trên không gian nhiều tham số tương quan \((\theta_1, \theta_2)\), thuật toán Hamiltonian Monte Carlo (HMC / NUTS) mượn động lực học vật lý để lấy mẫu mượt mà không bị kẹt như bước đi ngẫu nhiên cổ điển.
   </figcaption>
 </figure>
 
-## Bốn trụ cột nhận thức xuyên suốt 13 chương
+## Bốn phần chính nhận thức xuyên suốt 13 chương
 
 Lấy cảm hứng từ lối dẫn dắt sâu sắc của giáo trình *Statistical Rethinking* (Richard McElreath) kết hợp thực hành lập trình xác suất hiện đại bằng **Python, PyMC và ArviZ**, khóa học gồm **13 chương (85 bài giảng tiếng Việt và 88 bài tiếng Anh)** cùng **128 video ngắn** và công cụ tương tác [DAG Explorer]({{ site.baseurl }}/tools/dag-explorer-page/):
 
@@ -41,7 +41,7 @@ Lấy cảm hứng từ lối dẫn dắt sâu sắc của giáo trình *Statist
 
 **Kiến thức cần biết trước:** Biết lập trình Python cơ bản và nắm sơ lược về đạo hàm, tích phân, vector – ma trận. Ngay cả khi bạn đã quên nhiều kiến thức xác suất đại cương, **[Chương 00: Kiến thức Cơ bản]({{ site.baseurl }}/contents/vi/chapter00/)** (22 bài được thiết kế riêng như một khóa đệm hoàn chỉnh) sẽ giúp bạn tự tin bắt nhịp từ đầu.
 
-| Đối tượng người học | Lộ trình đề xuất | Trọng tâm cốt lõi cần nắm vững |
+| Đối tượng người học | Lộ trình đề xuất | Trọng tâm chính cần nắm vững |
 |---|---|---|
 | **Người mới bắt đầu hoặc muốn xây lại gốc Xác suất** | Học từ **[Chương 00]({{ site.baseurl }}/contents/vi/chapter00/)** $$\rightarrow$$ tuần tự **Chương 01–09** $$\rightarrow$$ chọn làm Lab Chương 12 | Phân phối cơ bản, cập nhật prior $$\rightarrow$$ posterior, MCMC/PyMC, hồi quy Bayes và mô hình phân cấp |
 | **Nhà Khoa học Dữ liệu, Kinh tế, Y sinh & Nghiên cứu Nhân quả** | Vào thẳng **Chương 01–09** (kết hợp công cụ *DAG Explorer*) $$\rightarrow$$ **Chương 12** | Phê phán $$p$$-value, đồ thị nhân quả DAG, GLM đếm/nhị phân, kiểm tra dự báo hậu nghiệm (PPC), WAIC/LOO và *partial pooling* |
@@ -58,7 +58,7 @@ Lấy cảm hứng từ lối dẫn dắt sâu sắc của giáo trình *Statist
 
 ### Mở rộng sang các ngành Toán học hiện đại
 - **Lý thuyết quyết định thống kê (*Statistical Decision Theory*):** Khi gắn phân phối hậu nghiệm với một hàm tổn thất $$L(\theta, a)$$, quy tắc quyết định Bayes luôn cực tiểu hóa rủi ro kỳ vọng; sâu sắc hơn, **Định lý lớp hoàn chỉnh của Abraham Wald** chứng minh rằng mọi thủ tục thống kê "chấp nhận được" (*admissible* — không bị thủ tục nào khác tốt hơn ở mọi trường hợp) đều bản chất là một ước lượng Bayes hoặc giới hạn của ước lượng Bayes.
-- **Hệ động lực Hamilton, Hình học Symplectic và Lý thuyết Ergodic:** Đây là cầu nối đáng kinh ngạc nhất giữa vật lý toán và thống kê tính toán: thuật toán HMC/NUTS ở Chương 03–04 biến log-mật độ hậu nghiệm $$-\log p(\theta \mid \mathcal{D})$$ thành *thế năng trọng trường*, bổ sung biến động lượng giả và tích phân phương trình vi phân Hamilton bảo toàn thể tích không gian pha (Định lý Liouville), kết hợp định lý ergodic của xích Markov để lấy mẫu chính xác trên không gian hàng vạn chiều.
+- **Hệ động lực Hamilton, Hình học Symplectic và Lý thuyết Ergodic:** Đây là liên kết đáng kinh ngạc nhất giữa vật lý toán và thống kê tính toán: thuật toán HMC/NUTS ở Chương 03–04 biến log-mật độ hậu nghiệm $$-\log p(\theta \mid \mathcal{D})$$ thành *thế năng trọng trường*, bổ sung biến động lượng giả và tích phân phương trình vi phân Hamilton bảo toàn thể tích không gian pha (Định lý Liouville), kết hợp định lý ergodic của xích Markov để lấy mẫu chính xác trên không gian hàng vạn chiều.
 - **Phép tính biến phân và Hình học thông tin (*Variational Inference & Information Geometry*):** Khi dữ liệu lên tới hàng chục triệu điểm, *Suy luận biến phân* đổi bài toán tính tích phân Bayes sang bài toán tối ưu phiếm hàm: tìm phân phối xấp xỉ $$q^*(\theta)$$ gần hậu nghiệm thật nhất theo phân kỳ Kullback–Leibler $$D_{\mathrm{KL}}(q \parallel p)$$ trên đa tạp Riemann của các phân phối xác suất.
 - **Giải tích hàm trên Không gian Hilbert nhân tái tạo (*Gaussian Processes & RKHS*):** Ở Chương 10, Quá trình Gaussian nâng tiên nghiệm Bayes từ vector tham số hữu hạn chiều lên **không gian hàm vô hạn chiều** thông qua hàm nhân hiệp phương sai nửa xác định dương (Định lý Mercer).
 

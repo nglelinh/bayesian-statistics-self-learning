@@ -9,7 +9,7 @@ categories:
 lesson_type: required
 ---
 
-Năm 1763 — hai năm sau khi mục sư Thomas Bayes qua đời — người bạn thân Richard Price tìm thấy trong di cảo của ông một bản thảo ngắn về bài toán "xác suất ngược": biết kết quả quan sát được trên bàn bi-a, làm sao suy ngược lại vị trí ban đầu của quả bóng ẩn? Bản thảo ấy, cùng công trình độc lập và tổng quát hơn của Pierre-Simon Laplace năm 1774, đã đặt nền móng cho phương trình nổi tiếng nhất của thống kê hiện đại: **Định lý Bayes**.
+Năm 1763 — hai năm sau khi mục sư Thomas Bayes qua đời — người bạn thân Richard Price tìm thấy trong di cảo của ông một bản thảo ngắn về bài toán "xác suất ngược": biết kết quả quan sát được trên bàn bi-a, làm sao suy ngược lại vị trí ban đầu của quả bóng ẩn? Bản thảo ấy, cùng công trình độc lập và tổng quát hơn của Pierre-Simon Laplace năm 1774, đã làm cơ sở cho phương trình nổi tiếng nhất của thống kê hiện đại: **Định lý Bayes**.
 
 Sức mạnh của công thức Bayes nằm ở sự kết hợp rõ ràng: nó biến trực giác học hỏi từ kinh nghiệm thành một phép nhân tường minh giữa *kiến thức ban đầu* (prior) và *bằng chứng dữ liệu* (likelihood), rồi chuẩn hóa bằng *bằng chứng toàn phần* (evidence).
 
@@ -25,7 +25,7 @@ Sau bài này, bạn cần hiểu định lý Bayes như một quy tắc cập n
 
 ## Kiến thức cần nhớ: Bốn thành phần của Định lý Bayes và Cơ chế cập nhật tuần tự
 
-Để làm chủ hoàn toàn công thức $$P(\theta \mid y) = \frac{P(y \mid \theta)P(\theta)}{P(y)}$$, hãy nhìn rõ ba trụ cột cấu thành nó:
+Để làm chủ hoàn toàn công thức $$P(\theta \mid y) = \frac{P(y \mid \theta)P(\theta)}{P(y)}$$, hãy nhìn rõ ba phần chính cấu thành nó:
 
 - **Bốn thành phần giải phẫu (Prior, Likelihood, Evidence, Posterior):** Prior $$P(\theta)$$ mã hóa niềm tin trước dữ liệu; Likelihood $$P(y \mid \theta)$$ đo mức độ tương thích của dữ liệu dưới từng giả thuyết $$\theta$$; Evidence $$P(y) = \sum_\theta P(y \mid \theta)P(\theta)$$ là hằng số chuẩn hóa; và Posterior $$P(\theta \mid y)$$ là niềm tin sau khi tổng hợp cả hai.
 - **Dạng tỷ số khả dĩ (Odds Form & Bayes Factor):** Viết dưới dạng tỷ lệ giữa hai giả thuyết: $$\frac{P(H_1 \mid y)}{P(H_0 \mid y)} = \frac{P(y \mid H_1)}{P(y \mid H_0)} \times \frac{P(H_1)}{P(H_0)}$$. Tỷ số ở giữa chính là **hệ số Bayes (Bayes Factor)** — đo trực tiếp sức mạnh bằng chứng của dữ liệu mà không cần tính mẫu số $$P(y)$$.
@@ -212,7 +212,7 @@ $$
 P(\text{Holmes crashes}\mid \text{Watson crashes})=0.8\times 0.95+0.1\times 0.05=0.765.
 $$
 
-Điểm cốt lõi của ví dụ này là ta cập nhật niềm tin về điều kiện môi trường (đường có đóng băng hay không), rồi dùng niềm tin mới đó để suy ra xác suất của sự kiện tiếp theo.
+Điểm phần chính của ví dụ này là ta cập nhật niềm tin về điều kiện môi trường (đường có đóng băng hay không), rồi dùng niềm tin mới đó để suy ra xác suất của sự kiện tiếp theo.
 
 ## 8. Vai trò của evidence
 
@@ -312,7 +312,7 @@ Cùng một bộ dữ liệu nhưng posterior khác nhau vì prior đưa thông 
 
 Video dài khoảng 20 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): so sánh song song Prior yếu Beta(2,2) và Prior mạnh Beta(20,20) trước cùng luồng dữ liệu 80% Ngửa: mẫu nhỏ thì Prior mạnh kháng cự, mẫu lớn thì dữ liệu thắng áp đảo.
 
-## 11. Tư duy cốt lõi của định lý Bayes
+## 11. Tư duy phần chính của định lý Bayes
 
 Định lý Bayes không chỉ cung cấp một công thức tính xác suất có điều kiện, mà đề xuất một cách suy luận minh bạch: dữ liệu không tự mang ý nghĩa nếu tách khỏi mô hình, kiến thức ban đầu không phải điều cấm kỵ, dữ liệu mới có quyền điều chỉnh niềm tin cũ, và toàn bộ quá trình cập nhật đều được trình bày rõ ràng. Khi nắm được tinh thần đó, các khái niệm prior và posterior sẽ trở nên tự nhiên.
 

@@ -169,7 +169,7 @@ These 7 regenerated images provide comprehensive visual support for teaching gri
 - **Complete coverage**: From basics to limitations
 - **Decision guidance**: Clear comparison with other methods
 
-The lesson is now fully illustrated and ready for students to understand grid approximation as a bridge between analytical methods (conjugate priors) and computational methods (MCMC).
+The lesson is now fully illustrated and ready for students to understand grid approximation as a link between analytical methods (conjugate priors) and computational methods (MCMC).
 
 ---
 

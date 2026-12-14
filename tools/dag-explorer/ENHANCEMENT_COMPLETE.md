@@ -389,7 +389,7 @@ _site/tools/
 
 ### Integration: ⭐⭐⭐⭐⭐
 
-- **Seamless Jekyll**: Builds without errors, no conflicts
+- **Smooth Jekyll**: Builds without errors, no conflicts
 - **Multiple Access Methods**: Standalone, iframe, direct link
 - **Responsive**: Works on different screen sizes
 - **Browser Compatible**: Chrome, Firefox, Safari, Edge
@@ -436,7 +436,7 @@ The Interactive DAG Explorer v2.0 is now a **production-ready, pedagogically sou
 
 ✅ **Correct Algorithms**: Proper d-separation and backdoor criterion  
 ✅ **Feature-Complete UI**: Node/edge deletion, undo/redo, auto layout  
-✅ **Jekyll Integration**: Seamless integration with course site  
+✅ **Jekyll Integration**: Smooth integration with course site  
 ✅ **Comprehensive Documentation**: 40+ pages in Vietnamese  
 ✅ **Tested & Verified**: All features tested, Jekyll builds successfully  
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bài 7.2: Bias-Variance Tradeoff - Cốt lõi của Model Selection"
+title: "Bài 7.2: Bias-Variance Tradeoff - Phần chính của Model Selection"
 chapter: '07'
 order: 2
 lang: vi
@@ -22,7 +22,7 @@ Sau khi hoàn thành bài học này, bạn sẽ hiểu rõ **sự đánh đổi
 
 ## Kiến thức cần nhớ: Phân rã Sai số Dự báo, Đường cong Học và Cách giải của Bayes
 
-Bức tranh tổng thể về độ phức tạp mô hình đứng trên ba trụ cột:
+Tổng quan về độ phức tạp mô hình đứng trên ba phần chính:
 
 - **Phân rã sai số ngoài mẫu (Expected Prediction Error):** Tại một điểm mới $$x_0$$, sai số bình phương kỳ vọng luôn tách thành: $$\mathbb{E}[(y_0 - \hat f(x_0))^2] = \mathrm{Bias}(\hat f(x_0))^2 + \mathrm{Var}(\hat f(x_0)) + \sigma_\varepsilon^2$$. Thành phần cuối $$\sigma_\varepsilon^2$$ là **nhiễu không thể khử (irreducible noise)** — không mô hình nào vượt qua được trần này.
 - **Chẩn đoán bằng Đường cong học (Learning Curves):** Vẽ sai số tập huấn luyện và tập kiểm định theo cỡ mẫu $$n$$ giúp phân biệt tức thì hai bệnh: hai đường hội tụ sát nhau ở mức lỗi cao là **High Bias** (cần mô hình giàu biểu diễn hơn); hai đường cách xa nhau với lỗi huấn luyện rất thấp là **High Variance** (cần thêm dữ liệu hoặc điều chuẩn mạnh hơn).
@@ -92,7 +92,7 @@ Ví dụ với đa thức bậc 10 minh họa rõ điểm này. Khi $$\lambda=0.
 
 Video dài khoảng 22 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): trượt độ phức tạp mô hình từ thiếu khớp sang quá khớp để theo dõi Bias² giảm, Variance tăng vọt và điểm cân bằng tổng sai số nhỏ nhất.
 
-## 4. Góc nhìn Bayes
+## 4. Cách nhìn Bayes
 
 Trong thống kê Bayes, vai trò của điều chuẩn chuyển thành vai trò của **độ mạnh tiên nghiệm (prior strength)**. Tiên nghiệm yếu để dữ liệu quyết định nhiều hơn nên mô hình linh hoạt hơn nhưng cũng dễ dao động hơn; tiên nghiệm mạnh ràng buộc mô hình chặt hơn giúp giảm phương sai, nhưng có thể làm tăng độ lệch nếu tiên nghiệm quá cứng.
 
@@ -237,7 +237,7 @@ Khi cần chọn độ phức tạp mô hình trong bài toán hồi quy hoặc 
 
 Sự đánh đổi giữa độ lệch và phương sai cho thấy sai số dự báo không thể được đánh giá chỉ bằng độ khớp trên tập huấn luyện. **Độ lệch (bias)** phản ánh cái giá của một mô hình quá đơn giản, còn **phương sai (variance)** phản ánh cái giá của một mô hình quá nhạy với dữ liệu huấn luyện. Công thức $$\text{MSE}=\text{Bias}^2+\text{Variance}+\text{Irreducible Error}$$ nhắc ta rằng mô hình tốt là mô hình cân bằng được hai xu hướng đối nghịch này. Điều chuẩn là công cụ thực hành để điều chỉnh điểm cân bằng đó, và trong thống kê Bayes, chính độ mạnh của phân phối tiên nghiệm đảm nhiệm vai trò ấy.
 
-Điểm cốt lõi cần ghi nhớ là một mô hình khớp rất sát tập huấn luyện chưa chắc là mô hình tốt; mô hình tốt phải khái quát hóa hiệu quả trên dữ liệu mới.
+Điểm chính cần ghi nhớ là một mô hình khớp rất sát tập huấn luyện chưa chắc là mô hình tốt; mô hình tốt phải khái quát hóa hiệu quả trên dữ liệu mới.
 
 Bài tiếp theo: **Chọn biến (Feature Selection)** — hoàn tất nghiên cứu tình huống bằng kiểm tra độ ổn định (stability selection) và diễn giải có xét đến độ bất định.
 

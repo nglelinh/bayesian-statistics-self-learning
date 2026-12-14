@@ -96,29 +96,29 @@ Video dài khoảng 20 giây (mô phỏng chuyển động liên tục, sẽ b�
 
 ## 5. P-value và xác suất hậu nghiệm (Posterior probability)
 
-### Theo góc nhìn Frequentist
+### Theo cách nhìn Frequentist
 
 P-value đánh giá rằng nếu giả thuyết không là đúng thì dữ liệu quan sát được bất thường đến mức nào.
 
-### Theo góc nhìn Bayesian
+### Theo cách nhìn Bayesian
 
 Xác suất hậu nghiệm cho biết sau khi thấy dữ liệu, giả thuyết hoặc tham số có khả năng nằm ở đâu.
 
 Đây là khác biệt giữa việc đánh giá **độ bất thường của dữ liệu** và việc đánh giá **độ tin cậy của giả thuyết**.
 
-![P-value ở góc nhìn Frequentist]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_pvalue_vs_posterior_frequentist.png)
+![P-value ở cách nhìn Frequentist]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_pvalue_vs_posterior_frequentist.png)
 
-![Posterior probability ở góc nhìn Bayesian]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_pvalue_vs_posterior_bayesian.png)
+![Posterior probability ở cách nhìn Bayesian]({{ site.baseurl }}/img/chapter_img/chapter01/chapter01_pvalue_vs_posterior_bayesian.png)
 
 ## 6. Ví dụ y khoa minh họa sự khác biệt
 
 Giả sử một xét nghiệm trả về kết quả dương tính.
 
-### Theo góc nhìn Frequentist
+### Theo cách nhìn Frequentist
 
 Câu hỏi thường đặt ra là: nếu bệnh nhân không mắc bệnh, xác suất xét nghiệm vẫn cho kết quả dương tính là bao nhiêu?
 
-### Theo góc nhìn Bayesian
+### Theo cách nhìn Bayesian
 
 Câu hỏi trực tiếp hơn: sau khi nhận kết quả dương tính, xác suất bệnh nhân thực sự mắc bệnh là bao nhiêu?
 
@@ -168,7 +168,7 @@ Trong thực hành hiện đại, nhiều nhà phân tích kết hợp cả hai 
 
 ## 11. Vì sao khóa học này tập trung vào Bayes?
 
-Trong phần lớn các bài toán hiện đại mà người học quan tâm, thống kê Bayes trả lời trực tiếp hơn những câu hỏi cốt lõi: tham số có khả năng nằm ở đâu, độ bất định còn lại lớn đến mức nào, xác suất giả thuyết này vượt trội hơn giả thuyết kia là bao nhiêu, và dự báo tương lai nên được hiểu ra sao. Nói gọn lại, kết quả Bayes thường sát với thông tin mà nhà nghiên cứu, bác sĩ, kỹ sư hay chuyên viên phân tích sản phẩm thực sự cần.
+Trong phần lớn các bài toán hiện đại mà người học quan tâm, thống kê Bayes trả lời trực tiếp hơn những câu hỏi chính: tham số có khả năng nằm ở đâu, độ bất định còn lại lớn đến mức nào, xác suất giả thuyết này vượt trội hơn giả thuyết kia là bao nhiêu, và dự báo tương lai nên được hiểu ra sao. Nói gọn lại, kết quả Bayes thường sát với thông tin mà nhà nghiên cứu, bác sĩ, kỹ sư hay chuyên viên phân tích sản phẩm thực sự cần.
 
 ## 12. Tóm lược dễ nhớ
 

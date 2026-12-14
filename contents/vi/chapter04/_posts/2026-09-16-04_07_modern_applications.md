@@ -18,7 +18,7 @@ Sau bài tùy chọn này, bạn sẽ hiểu Hamiltonian Monte Carlo (HMC) và N
 
 ## Kiến thức cần nhớ: Tập điển hình nhiều chiều, Tích phân Leapfrog và Suy luận lai
 
-Để hiểu vì sao các bộ lấy mẫu giai đoạn 2022–2026 lại có hình hài như ngày nay, cần nhìn rõ ba trụ cột toán học:
+Để hiểu vì sao các bộ lấy mẫu giai đoạn 2022–2026 lại có hình hài như ngày nay, cần nhìn rõ ba phần chính toán học:
 
 - **Tập điển hình (Typical Set) trong không gian nhiều chiều:** Ở 1 chiều, phần lớn khối lượng xác suất nằm quanh đỉnh mật độ (mode). Nhưng ở $$d = 100$$ chiều, thể tích hình cầu tăng theo $$r^{d-1}$$ nên xác suất tập trung trong một lớp vỏ mỏng nằm *cách xa* đỉnh gọi là tập điển hình. Thuật toán tìm cực đại (MAP) bị hút vào đỉnh (nơi ít khối lượng xác suất), còn bước đi ngẫu nhiên dễ nhảy văng khỏi lớp vỏ mỏng đó; HMC dùng động lượng để lướt êm dọc theo đúng lớp vỏ này.
 - **Tích phân bảo toàn thể tích (Symplectic Leapfrog Integrator):** Khi mô phỏng phương trình Hamilton rời rạc theo thời gian, phương pháp Euler thông thường làm năng lượng trôi dạt và phá vỡ tính thuận nghịch. Tích phân leapfrog (nửa bước động lượng – trọn bước vị trí – nửa bước động lượng) bảo toàn thể tích pha và gần như bảo toàn năng lượng $$H(\theta, r)$$, giúp tỷ lệ chấp nhận Metropolis tiến sát 100% ngay cả khi bước nhảy rất xa.
@@ -45,7 +45,7 @@ chính là công cụ mà hồi quy Bayes dùng để tính ước lượng hệ
 
 ### 1. NUTS trong Stan, PyMC và NumPyro cho hồi quy phân cấp
 
-Cấu trúc sinh dữ liệu cốt lõi vẫn không đổi: tham số tuân theo phân phối tiên nghiệm, còn dữ liệu dao động theo phân phối Chuẩn quanh một siêu phẳng tuyến tính. Điểm khác biệt trong thực tế công nghiệp là siêu phẳng ấy thường có hệ số chặn thay đổi theo quốc gia, chiến dịch hoặc máy chủ. Tài liệu hướng dẫn của Stan cùng hệ sinh thái PyMC và NumPyro đều chọn NUTS làm mặc định vì đạo hàm của hàm mật độ log có thể tính chính xác bằng vi phân tự động (automatic differentiation). Khi đọc một khoảng tin cậy hậu nghiệm cho hệ số quảng cáo, thực chất bạn đang đọc bản tóm tắt của các mẫu NUTS chứ không phải công thức OLS.
+Cấu trúc sinh dữ liệu chính vẫn không đổi: tham số tuân theo phân phối tiên nghiệm, còn dữ liệu dao động theo phân phối Chuẩn quanh một siêu phẳng tuyến tính. Điểm khác biệt trong thực tế công nghiệp là siêu phẳng ấy thường có hệ số chặn thay đổi theo quốc gia, chiến dịch hoặc máy chủ. Tài liệu hướng dẫn của Stan cùng hệ sinh thái PyMC và NumPyro đều chọn NUTS làm mặc định vì đạo hàm của hàm mật độ log có thể tính chính xác bằng vi phân tự động (automatic differentiation). Khi đọc một khoảng tin cậy hậu nghiệm cho hệ số quảng cáo, thực chất bạn đang đọc bản tóm tắt của các mẫu NUTS chứ không phải công thức OLS.
 
 ### 2. Pathfinder: bước khởi động ấm thay vì thay thế MCMC
 

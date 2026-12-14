@@ -25,7 +25,7 @@ Khóa học này được xây dựng với một mục tiêu rõ ràng: giúp b
 
 ## Kiến thức cần nhớ: Lộ trình 4 tầng của Tư duy Thống kê Bayes
 
-Toàn bộ khóa học này được thiết kế như một hành trình gồm ba trụ cột liên kết chặt chẽ với nhau:
+Toàn bộ khóa học này được thiết kế như một hành trình gồm ba phần chính liên kết chặt chẽ với nhau:
 
 - **Tầng 1 — Nền tảng xác suất & Tư duy Bayes (Chương 0–2):** Xây dựng ngôn ngữ xác suất, trực giác prior–likelihood–posterior, họ liên hợp và xấp xỉ lưới để bạn nhìn thấy tường tận cơ chế cập nhật niềm tin bằng tay trước khi dùng phần mềm.
 - **Tầng 2 — Tính toán hậu nghiệm & Mô hình hóa (Chương 3–7):** Vượt qua rào cản tích phân nhiều chiều bằng MCMC (Metropolis–Hastings, HMC/NUTS trong PyMC), sau đó xây dựng hồi quy tuyến tính, mô hình tuyến tính tổng quát (GLM), điều chuẩn bằng prior và mô hình phân cấp.
@@ -113,7 +113,7 @@ Cấu phần đánh giá hiện tại gồm 20% thường kỳ, 30% giữa kỳ 
 
 ## Bạn không cần giỏi toán mới học được Bayes
 
-Bạn chỉ cần sự kiên nhẫn để chấp nhận ba nguyên tắc: độ bất định cần được mô hình hóa tường minh, dữ liệu không tự mang ý nghĩa nếu thiếu mô hình, và cập nhật niềm tin nhất quán là cốt lõi của suy luận. Khi nắm vững tinh thần đó, thống kê Bayes sẽ không còn là một chủ đề khó tiếp cận mà trở thành một cách tư duy tự nhiên.
+Bạn chỉ cần sự kiên nhẫn để chấp nhận ba nguyên tắc: độ bất định cần được mô hình hóa tường minh, dữ liệu không tự mang ý nghĩa nếu thiếu mô hình, và cập nhật niềm tin nhất quán là phần chính của suy luận. Khi nắm vững tinh thần đó, thống kê Bayes sẽ không còn là một chủ đề khó tiếp cận mà trở thành một cách tư duy tự nhiên.
 
 > **3 ý cần nhớ.** Khóa học này không chỉ dạy công thức Bayes mà dạy cả một cách tư duy học từ dữ liệu; thống kê Bayes mạnh ở chỗ kết nối mô hình, độ bất định và ra quyết định trong cùng một quy trình; và để học tốt, bạn nên ưu tiên trực giác mô hình hóa trước rồi mới đến kỹ thuật tính toán.
 

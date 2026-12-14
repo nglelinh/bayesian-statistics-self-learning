@@ -22,7 +22,7 @@ Sau bài này, bạn sẽ biết cách chuyển một mô hình hồi quy tuyế
 
 ## Kiến thức cần nhớ: Lập trình xác suất, Vi phân tự động và Sai số Monte Carlo
 
-Bài học này nối liền lý thuyết xác suất trên giấy với thực hành tính toán hiện đại qua ba trụ cột:
+Bài học này nối liền lý thuyết xác suất trên giấy với thực hành tính toán hiện đại qua ba phần chính:
 
 - **Đồ thị xác suất và Ngôn ngữ lập trình xác suất (PPL):** Mỗi khối `with pm.Model()` thực chất đang xây dựng một đồ thị có hướng không chu trình (DAG) biểu diễn phân phối đồng thời $$p(y, \theta) = p(y \mid \theta)p(\theta)$$. Tách bạch *đặc tả mô hình* khỏi *thuật toán suy luận* giúp bạn thay đổi giả định phân phối chỉ bằng một dòng lệnh mà không phải viết lại bộ lấy mẫu.
 - **Vi phân tự động (Reverse-mode Automatic Differentiation):** Bộ lấy mẫu NUTS cần gradient $$\nabla_\theta \log p(\theta \mid y)$$ tại mỗi bước leapfrog. PyMC (thông qua PyTensor) tính đạo hàm này chính xác đến sai số dấu phẩy động bằng quy tắc dây chuyền trên đồ thị tính toán, thay vì xấp xỉ sai phân hữu hạn.
@@ -84,7 +84,7 @@ Tích phân này không thể tính bằng công thức giải tích thông thư
 
 Khi không có công thức dạng đóng, ta sử dụng **MCMC (Markov Chain Monte Carlo)** để rút mẫu trực tiếp từ phân phối hậu nghiệm.
 
-> **Ý tưởng cốt lõi:** Thay vì giải tích phân nhiều chiều, ta rút một tập mẫu đại diện từ phân phối hậu nghiệm — tương tự như khảo sát một mẫu đại diện gồm vài nghìn người thay vì hỏi toàn bộ hàng triệu dân.
+> **Ý chính:** Thay vì giải tích phân nhiều chiều, ta rút một tập mẫu đại diện từ phân phối hậu nghiệm — tương tự như khảo sát một mẫu đại diện gồm vài nghìn người thay vì hỏi toàn bộ hàng triệu dân.
 
 Quy trình MCMC gồm bốn bước:
 
@@ -207,7 +207,7 @@ az.summary(idata, var_names=["alpha", "beta", "sigma"])
 
 Từng khối lệnh trong đoạn mã ánh xạ trực tiếp sang mô hình thống kê:
 
-- `alpha`, `beta`, `sigma` là phân phối tiên nghiệm của ba tham số cốt lõi.
+- `alpha`, `beta`, `sigma` là phân phối tiên nghiệm của ba tham số chính.
 - `mu = alpha + beta * x_z` biểu diễn xu hướng trung bình tuyến tính.
 - `y_obs = pm.Normal(...)` là hàm hợp lý mô tả cách dữ liệu dao động quanh đường trung bình.
 - `pm.sample(...)` thực hiện lấy mẫu từ phân phối hậu nghiệm thay vì tìm một ước lượng điểm duy nhất.

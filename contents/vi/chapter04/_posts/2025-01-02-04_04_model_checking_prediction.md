@@ -9,7 +9,7 @@ categories:
 lesson_type: required
 ---
 
-Một cỗ máy MCMC có thể chạy trơn tru, cho $$\hat{R} = 1.00$$, số mẫu hiệu dụng lên tới hàng nghìn và khoảng tin cậy 95% của hệ số dốc hẹp như sợi chỉ — nhưng mô hình đó vẫn có thể **sai hoàn toàn**. Lý do rất đơn giản: định lý Bayes chỉ trả lời chính xác *trong phạm vi thế giới giả định của mô hình bạn viết ra*. Muốn biết thế giới giả định ấy có giống thế giới thực hay không, ta phải cho mô hình tự sinh lại dữ liệu và đặt dữ liệu giả lập ấy cạnh dữ liệu thật — bước phê bình mô hình mà George Box gọi là linh hồn của vòng lặp khoa học.
+Một cỗ máy MCMC có thể chạy trơn tru, cho $$\hat{R} = 1.00$$, số mẫu hiệu dụng lên tới hàng nghìn và khoảng tin cậy 95% của hệ số dốc hẹp như sợi chỉ — nhưng mô hình đó vẫn có thể **sai hoàn toàn**. Lý do rất đơn giản: định lý Bayes chỉ trả lời chính xác *trong phạm vi thế giới giả định của mô hình bạn viết ra*. Muốn biết thế giới giả định ấy có giống thế giới thực hay không, ta phải cho mô hình tự sinh lại dữ liệu và đặt dữ liệu giả lập ấy cạnh dữ liệu thật — bước phê bình mô hình mà George Box gọi là phần chính của vòng lặp khoa học.
 
 ## Mục tiêu học tập
 
@@ -22,7 +22,7 @@ Sau bài này, bạn sẽ hiểu rằng việc khớp mô hình (fitting) mới 
 
 ## Kiến thức cần nhớ: Tích phân dự báo hậu nghiệm, Thống kê kiểm tra và Giải phẫu phần dư
 
-Bước kiểm tra mô hình (model checking) và dự đoán trong thống kê Bayes dựa trên ba khái niệm then chốt:
+Bước kiểm tra mô hình (model checking) và dự đoán trong thống kê Bayes dựa trên ba khái niệm Điểm chính:
 
 - **Phân phối dự báo hậu nghiệm (Posterior Predictive Distribution):** Tích phân $$p(\tilde y \mid y) = \int p(\tilde y \mid \theta)p(\theta \mid y)\,d\theta$$ gộp đồng thời bất định tham số $$p(\theta \mid y)$$ và nhiễu sinh dữ liệu $$p(\tilde y \mid \theta)$$. Trong thực hành, nó đóng hai vai trò: dự đoán cho quan sát mới ngoài mẫu và tạo tập dữ liệu tái lập $$y_{\text{rep}}$$ để kiểm tra mô hình.
 - **Thống kê kiểm tra $$T(y)$$ và giá trị $$p$$ dự báo hậu nghiệm (Bayesian $$p$$-value):** Thay vì chỉ nhìn mắt thường, ta chọn một hàm thống kê $$T(y)$$ phản ánh khía cạnh quan tâm (trung bình, phương sai, cực đại, độ lệch) rồi đo tỷ lệ mẫu mô phỏng vượt quá giá trị quan sát: $$p_B = P(T(y_{\text{rep}}) \ge T(y_{\text{obs}}) \mid y)$$. Nếu $$p_B$$ quá gần 0 hoặc 1 (chẳng hạn $$<0.05$$ hoặc $$>0.95$$), mô hình đang bỏ sót đặc trưng đó của dữ liệu.
@@ -45,7 +45,7 @@ $$
 p(\tilde y \mid y) = \int p(\tilde y \mid \theta)\,p(\theta \mid y)\,d\theta.
 $$
 
-Công thức này là cầu nối trực tiếp giữa suy luận tham số và dự đoán dữ liệu tương lai (hoặc dữ liệu tái tạo từ chính mô hình):
+Công thức này là liên kết trực tiếp giữa suy luận tham số và dự đoán dữ liệu tương lai (hoặc dữ liệu tái tạo từ chính mô hình):
 
 - $$\tilde y$$ là dữ liệu mới hoặc dữ liệu mô phỏng cần dự đoán.
 - $$\theta$$ là vector tham số của mô hình.
@@ -184,7 +184,7 @@ Khoảng thứ nhất trả lời câu hỏi về điểm trung bình của cả
 
 ### Giải thích: Tính tay Bayesian $$p$$-value và phân tách hai nguồn phương sai dự đoán
 
-Hãy tự kiểm chứng hai phép tính cốt lõi của kiểm tra mô hình và dự đoán bằng những con số nhỏ gọn:
+Hãy tự kiểm chứng hai phép tính phần chính của kiểm tra mô hình và dự đoán bằng những con số nhỏ gọn:
 
 **1. Tự tính Bayesian $$p$$-value cho độ phân tán:**
 Giả sử trên tập dữ liệu thực tế, bạn đo được độ lệch chuẩn mẫu là $$T(y_{\text{obs}}) = 4.2$$. Bạn rút $$S = 10$$ tập dữ liệu giả lập $$y_{\text{rep}}^{(1)}, \dots, y_{\text{rep}}^{(10)}$$ từ phân phối dự báo hậu nghiệm và tính được 10 độ lệch chuẩn mô phỏng:

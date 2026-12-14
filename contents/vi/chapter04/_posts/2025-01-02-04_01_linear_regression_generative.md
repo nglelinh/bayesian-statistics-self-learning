@@ -22,11 +22,11 @@ Sau bài này, bạn sẽ hiểu hồi quy tuyến tính Bayes như một **mô 
 
 ## Kiến thức cần nhớ: Mô hình sinh dữ liệu, Phân phối có điều kiện và Bất định hai tầng
 
-Với người đọc đã có nền tảng đại học (giải tích, đại số tuyến tính, xác suất cơ bản), bước chuyển lớn nhất khi học hồi quy Bayes không nằm ở công thức mới mà ở cách thay đổi góc nhìn trên ba trụ cột:
+Với người đọc đã có nền tảng đại học (giải tích, đại số tuyến tính, xác suất cơ bản), bước chuyển lớn nhất khi học hồi quy Bayes không nằm ở công thức mới mà ở cách thay đổi cách nhìn trên ba phần chính:
 
 - **Phân phối có điều kiện và mô hình sinh dữ liệu (Generative Model):** Thay vì xem $$y = \alpha + \beta x + \varepsilon$$ như một phương trình đại số có thêm "rác" $$\varepsilon$$, thống kê Bayes đọc nó như một họ phân phối xác suất $$p(y \mid x, \alpha, \beta, \sigma) = \mathcal{N}(\alpha + \beta x, \sigma^2)$$. Tại mỗi mức $$x$$, không có một giá trị $$y$$ duy nhất mà có cả một phân phối các giá trị khả dĩ.
 - **Tham số như biến ngẫu nhiên trên không gian liên tục:** Nếu xác suất đại học quen gán phân phối cho dữ liệu $$y$$, thì suy luận Bayes gán phân phối cho chính các tham số chưa biết $$(\alpha, \beta, \sigma)$$. Khi kết hợp tiên nghiệm và hàm hợp lý qua định lý Bayes, kết quả không phải một điểm tối ưu mà là mật độ xác suất hậu nghiệm $$p(\alpha, \beta, \sigma \mid x, y)$$ trên $$\mathbb{R}^2 \times \mathbb{R}_+$$.
-- **Hai tầng bất định (Epistemic vs. Aleatoric Uncertainty):** Bất định về tham số $$(\alpha, \beta)$$ (*bất định nhận thức*) sẽ thu hẹp dần về 0 khi ta thu thập thêm nhiều dữ liệu; ngược lại, nhiễu cá thể $$\sigma$$ (*bất định ngẫu nhiên nội tại*) vẫn tồn tại ngay cả khi cỡ mẫu tiến ra vô cực. Tách bạch hai tầng này là chìa khóa để phân biệt khoảng tin cậy cho trung bình với khoảng dự đoán cho một cá nhân mới.
+- **Hai tầng bất định (Epistemic vs. Aleatoric Uncertainty):** Bất định về tham số $$(\alpha, \beta)$$ (*bất định nhận thức*) sẽ thu hẹp dần về 0 khi ta thu thập thêm nhiều dữ liệu; ngược lại, nhiễu cá thể $$\sigma$$ (*bất định ngẫu nhiên nội tại*) vẫn tồn tại ngay cả khi cỡ mẫu tiến ra vô cực. Tách bạch hai tầng này là điều quan trọng để phân biệt khoảng tin cậy cho trung bình với khoảng dự đoán cho một cá nhân mới.
 ## 1. Hồi quy không chỉ là vẽ một đường thẳng
 
 Khi mới học hồi quy, nhiều người thường tiếp cận bài toán bằng cách chọn phương trình đường thẳng $$y = \alpha + \beta x$$ rồi tìm các hệ số sao cho tổng bình phương sai số đạt giá trị nhỏ nhất. Cách làm này hữu ích, nhưng dễ tạo ra cảm giác hồi quy chỉ là một kỹ thuật khớp đường mang tính hình học.
@@ -67,7 +67,7 @@ Ta không biết trước giá trị chính xác của hệ số chặn $$\alpha
 
 ![Tóm tắt generative story của regression]({{ site.baseurl }}/img/chapter_img/chapter04/chapter04_regression_story_summary.png)
 
-## 3. Ba tham số cốt lõi cần nắm vững
+## 3. Ba tham số chính cần nắm vững
 
 ### 3.1. Hệ số chặn $$\alpha$$
 
@@ -93,13 +93,13 @@ Hệ số dốc cho biết giá trị trung bình của $$y$$ thay đổi bao nh
 
 Phương pháp bình phương tối thiểu thông thường (OLS — Ordinary Least Squares) tập trung tìm một đường thẳng "tốt nhất" duy nhất theo tiêu chí tối thiểu hóa tổng bình phương sai số.
 
-![Góc nhìn point estimate của OLS]({{ site.baseurl }}/img/chapter_img/chapter04/chapter04_frequentist_point_estimate.png)
+![Cách nhìn point estimate của OLS]({{ site.baseurl }}/img/chapter_img/chapter04/chapter04_frequentist_point_estimate.png)
 
 ### Hồi quy Bayes trả lời câu hỏi gì?
 
 Hồi quy Bayes đặt câu hỏi rộng hơn: những đường thẳng nào vẫn hợp lý sau khi quan sát dữ liệu, mức độ bất định của hệ số chặn và hệ số dốc là bao nhiêu, và dự đoán cho một quan sát mới có độ bất định lớn đến mức nào. Nói ngắn gọn, OLS cho một đường ước lượng điểm, còn hồi quy Bayes cho một **phân phối gồm nhiều đường thẳng khả dĩ**.
 
-![Góc nhìn bất định của Bayesian regression]({{ site.baseurl }}/img/chapter_img/chapter04/chapter04_bayesian_uncertainty_quantification.png)
+![Cách nhìn bất định của Bayesian regression]({{ site.baseurl }}/img/chapter_img/chapter04/chapter04_bayesian_uncertainty_quantification.png)
 
 ### 4.1. Các giả định nền cần nêu rõ trước khi suy luận Bayes
 
@@ -132,7 +132,7 @@ Thêm từng điểm dữ liệu để quan sát bó đường thẳng khả dĩ
 
 Video dài khoảng 22 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): so sánh đường OLS đơn lẻ với bó 25 đường thẳng hậu nghiệm, đồng thời tách rõ bất định của đường trung bình và khoảng dự đoán cá nhân tại 175 cm.
 
-## 5. Vì sao góc nhìn sinh dữ liệu lại quan trọng?
+## 5. Vì sao cách nhìn sinh dữ liệu lại quan trọng?
 
 Khi xem hồi quy là một mô hình sinh dữ liệu, ta sẽ chủ động đặt ra những câu hỏi sát thực tế hơn: dữ liệu được tạo ra theo cơ chế nào, giả định phân phối Chuẩn cho phần dư (residual) có phù hợp không, độ nhiễu có đồng nhất trên toàn miền giá trị của $$x$$ không, và dữ liệu mô phỏng từ mô hình có giống dữ liệu quan sát hay không. Đây chính là ranh giới giữa việc "chạy hồi quy xong là dừng" và việc "xây dựng mô hình rồi kiểm tra lại".
 
@@ -315,7 +315,7 @@ trong đó $$\mathbf w=(\alpha,\beta_1,\dots,\beta_p)^\top$$ là vector tham s�
 
 Mỗi khi gặp một bài toán hồi quy, hãy lần lượt trả lời năm câu hỏi: dữ liệu được sinh ra từ quá trình nào, đâu là xu hướng trung bình, đâu là phần nhiễu, những tham số nào chưa biết, và khi dự đoán cho quan sát mới thì cần giữ lại những nguồn bất định nào. Thực hành đều đặn chuỗi câu hỏi này sẽ giúp bạn tiếp cận bài toán như một người làm mô hình hóa Bayes thay vì chỉ chạy thuật toán khớp đường.
 
-> **3 ý cần nhớ.** Hồi quy tuyến tính Bayes là một mô hình sinh dữ liệu, trong đó các quan sát dao động quanh một xu hướng trung bình kèm nhiễu; hệ số chặn, hệ số dốc và độ nhiễu đều là các đại lượng chưa biết cần được suy luận bằng phân phối thay vì ước lượng điểm; và ưu điểm cốt lõi của hồi quy Bayes là giữ lại đầy đủ bất định của cả tham số lẫn dự đoán thay vì chỉ đưa ra một đường thẳng duy nhất.
+> **3 ý cần nhớ.** Hồi quy tuyến tính Bayes là một mô hình sinh dữ liệu, trong đó các quan sát dao động quanh một xu hướng trung bình kèm nhiễu; hệ số chặn, hệ số dốc và độ nhiễu đều là các đại lượng chưa biết cần được suy luận bằng phân phối thay vì ước lượng điểm; và ưu điểm phần chính của hồi quy Bayes là giữ lại đầy đủ bất định của cả tham số lẫn dự đoán thay vì chỉ đưa ra một đường thẳng duy nhất.
 
 ## Video tham khảo
 
@@ -327,7 +327,7 @@ Mỗi khi gặp một bài toán hồi quy, hãy lần lượt trả lời năm 
 
 1. Hãy mô tả quá trình sinh dữ liệu cho mối quan hệ giữa số giờ học và điểm thi.
 2. Vì sao $$\sigma$$ là một tham số quan trọng của mô hình chứ không chỉ là phần dư phụ thêm?
-3. Sự khác biệt cốt lõi giữa "khớp một đường thẳng" (fit a line) và "mô hình hóa một quá trình" (model a process) là gì?
+3. Sự khác biệt chính giữa "khớp một đường thẳng" (fit a line) và "mô hình hóa một quá trình" (model a process) là gì?
 4. Trong công việc hoặc lĩnh vực bạn quan tâm, bài toán hồi quy nào nên được tiếp cận theo hướng mô hình sinh dữ liệu?
 
 ## Tài liệu tham khảo

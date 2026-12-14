@@ -21,11 +21,11 @@ Sau bài này, bạn sẽ phân biệt rõ phân phối Bernoulli và Binomial, 
 
 ## Kiến thức cần nhớ: Mô hình sinh dữ liệu nhị phân, Likelihood và Tính liên hợp
 
-Để đọc sâu bài này dưới góc nhìn tốt nghiệp đại học, hãy nối ba mảnh ghép:
+Để đọc sâu bài này dưới cách nhìn tốt nghiệp đại học, hãy nối ba mảnh ghép:
 
 - **Tổ hợp và Phân phối rời rạc (Combinatorics & Discrete PMF):** Bernoulli mô tả một phép thử đơn $$X \in \{0, 1\}$$, còn Binomial tổng hợp $$n$$ phép thử độc lập cùng xác suất $$p$$ bằng hệ số tổ hợp $$\binom{n}{k}$$. Đây là bước chuyển từ dữ liệu chi tiết từng lần thử sang **thống kê đủ** (*sufficient statistic*) $$(n, k)$$.
 - **Hàm hợp lý (Likelihood Function):** Khi dữ liệu $$(n, k)$$ đã cố định, ta đọc biểu thức $$\binom{n}{k} p^k (1-p)^{n-k}$$ như hàm theo tham số $$p$$. Hệ số $$\binom{n}{k}$$ không phụ thuộc $$p$$ nên trở thành hằng số tỷ lệ trong công thức Bayes — chỉ còn lõi $$p^k (1-p)^{n-k}$$ thực sự "kéo" hậu nghiệm.
-- **Cầu nối sang Prior liên hợp (Conjugate Priors):** Dạng lõi $$p^k (1-p)^{n-k}$$ có cùng cấu trúc đại số với phân phối $$\text{Beta}(\alpha, \beta) \propto p^{\alpha-1}(1-p)^{\beta-1}$$. Nhờ đó, cập nhật Bayes cho dữ liệu nhị phân chỉ quy về phép cộng số nguyên: $$\alpha_{\text{post}} = \alpha + k$$ và $$\beta_{\text{post}} = \beta + (n - k)$$.
+- **Chuyển sang Prior liên hợp (Conjugate Priors):** Dạng lõi $$p^k (1-p)^{n-k}$$ có cùng cấu trúc đại số với phân phối $$\text{Beta}(\alpha, \beta) \propto p^{\alpha-1}(1-p)^{\beta-1}$$. Nhờ đó, cập nhật Bayes cho dữ liệu nhị phân chỉ quy về phép cộng số nguyên: $$\alpha_{\text{post}} = \alpha + k$$ và $$\beta_{\text{post}} = \beta + (n - k)$$.
 
 ---
 

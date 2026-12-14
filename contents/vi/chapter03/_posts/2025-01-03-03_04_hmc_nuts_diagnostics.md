@@ -38,7 +38,7 @@ Video minh họa trực quan bằng mô phỏng vật lý: so sánh bước đi 
 - **Tích phân nhảy cóc (Leapfrog Integrator):** Rời rạc hóa thời gian bằng bước $$\epsilon$$ theo thứ tự: nửa bước động lượng $$\to$$ trọn bước vị trí $$\to$$ nửa bước động lượng, giúp bảo toàn thể tích không gian pha (symplectic) và độ lệch năng lượng nhỏ.
 - **NUTS (Hoffman & Gelman, 2014):** Tự động dừng quỹ đạo ngay khi hạt bắt đầu quay đầu (U-turn), loại bỏ gánh nặng chọn tay số bước $$L$$.
 
-## 1. Bốn trụ cột Chẩn đoán Hội tụ MCMC
+## 1. Bốn phần chính Chẩn đoán Hội tụ MCMC
 
 Chạy xong MCMC **chưa bao giờ** đồng nghĩa với kết quả đã đáng tin. Trước khi đọc bảng summary, hãy luôn kiểm tra:
 

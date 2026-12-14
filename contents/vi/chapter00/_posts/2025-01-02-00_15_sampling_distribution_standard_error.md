@@ -9,7 +9,7 @@ categories:
 lesson_type: required
 ---
 
-Đầu thế kỷ 20, William Sealy Gosset làm việc tại nhà máy bia Guinness ở Dublin với một bài toán hết sức thực tế: ông chỉ có thể thử nghiệm trên vài mẻ lúa mạch nhỏ, nhưng vẫn cần biết trung bình mẫu của mình dao động mạnh đến mức nào nếu lặp lại thí nghiệm. Công trình ký bút danh "Student" của ông đã làm rõ khái niệm **phân phối lấy mẫu (sampling distribution)** — chiếc cầu nối giữa một mẫu hữu hạn ta cầm trên tay và quần thể ẩn phía sau.
+Đầu thế kỷ 20, William Sealy Gosset làm việc tại nhà máy bia Guinness ở Dublin với một bài toán hết sức thực tế: ông chỉ có thể thử nghiệm trên vài mẻ lúa mạch nhỏ, nhưng vẫn cần biết trung bình mẫu của mình dao động mạnh đến mức nào nếu lặp lại thí nghiệm. Công trình ký bút danh "Student" của ông đã làm rõ khái niệm **phân phối lấy mẫu (sampling distribution)** — chiếc liên kết giữa một mẫu hữu hạn ta cầm trên tay và quần thể ẩn phía sau.
 
 Dù thống kê Bayes sử dụng phân phối hậu nghiệm thay cho phân phối lấy mẫu tần suất để suy luận trực tiếp về tham số, việc hiểu rạch ròi sự khác biệt giữa độ lệch chuẩn của dữ liệu (SD), sai số chuẩn của ước lượng (SE) và độ lệch chuẩn hậu nghiệm là điều kiện bắt buộc để đọc đúng mọi bảng kết quả thống kê.
 
@@ -21,11 +21,11 @@ Sau bài này, bạn sẽ phân biệt rõ phân phối của dữ liệu gốc 
 
 ## Kiến thức cần nhớ: Biến thiên dữ liệu, Phân phối lấy mẫu và Độ bất định ước lượng
 
-Để không bao giờ nhầm lẫn giữa các loại "độ lệch chuẩn" trong thống kê, hãy đặt bài học này trên ba trụ cột:
+Để không bao giờ nhầm lẫn giữa các loại "độ lệch chuẩn" trong thống kê, hãy đặt bài học này trên ba phần chính:
 
 - **Thống kê mẫu như biến ngẫu nhiên (Sampling Distribution):** Một thống kê như $$\bar X$$ hay $$\hat p$$ là hàm của dữ liệu ngẫu nhiên, nên bản thân nó cũng có phân phối xác suất riêng khi lặp lại quá trình lấy mẫu.
 - **Độ lệch chuẩn (SD) so với Sai số chuẩn (SE):** SD đo mức độ phân tán giữa *các cá thể* trong dữ liệu ($$\sigma$$), còn SE đo mức độ dao động của *bản thân ước lượng* qua các lần lấy mẫu lặp lại ($$\sigma/\sqrt{n}$$).
-- **Cầu nối sang Thống kê Bayes:** Trong Bayes, ta không cần giả định lấy mẫu lặp vô hạn để đo bất định của tham số; thay vào đó, ta đọc trực tiếp độ lệch chuẩn hậu nghiệm $$\mathrm{SD}(\theta \mid y)$$ và sai số chuẩn Monte Carlo (MCSE) của chuỗi MCMC — hai đại lượng song hành với tư duy SE nhưng trả lời trực tiếp câu hỏi về tham số.
+- **Chuyển sang Thống kê Bayes:** Trong Bayes, ta không cần giả định lấy mẫu lặp vô hạn để đo bất định của tham số; thay vào đó, ta đọc trực tiếp độ lệch chuẩn hậu nghiệm $$\mathrm{SD}(\theta \mid y)$$ và sai số chuẩn Monte Carlo (MCSE) của chuỗi MCMC — hai đại lượng song hành với tư duy SE nhưng trả lời trực tiếp câu hỏi về tham số.
 
 ---
 
@@ -37,7 +37,7 @@ Trong thực tế, ta thường chỉ quan sát được một mẫu dữ liệu
 
 Giả sử ta lặp lại cùng một quy trình lấy mẫu nhiều lần và ở mỗi lần đều tính một ước lượng $$\hat\theta$$ (chẳng hạn trung bình mẫu $$\bar X$$). Tập hợp các giá trị $$\hat\theta$$ thu được qua các lần lặp tạo thành **phân phối lấy mẫu (sampling distribution)**.
 
-Điểm mấu chốt cần nhớ: phân phối lấy mẫu là phân phối của **ước lượng**, không phải phân phối của từng quan sát đơn lẻ.
+Điểm chính cần nhớ: phân phối lấy mẫu là phân phối của **ước lượng**, không phải phân phối của từng quan sát đơn lẻ.
 
 ![Sampling distribution của trung bình mẫu với n = 20]({{ site.baseurl }}/img/chapter_img/chapter00/sampling_distribution_n20.png)
 

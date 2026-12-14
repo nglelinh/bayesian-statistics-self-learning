@@ -100,7 +100,7 @@ Nếu vẽ phân phối hậu nghiệm đồng thời (joint posterior) của h�
 
 ## 6. Cơ chế phía sau dải chéo trong phân phối hậu nghiệm
 
-Trong góc nhìn Bayes, đa cộng tuyến hiện lên trực tiếp ở mối liên hệ âm giữa hai hệ số trong phân phối hậu nghiệm: tổng đóng góp của cả hai biến được dữ liệu xác định khá chắc chắn, nhưng tỷ lệ phân chia giữa từng biến lại có độ bất định lớn. Nhờ giữ lại toàn bộ phân phối hậu nghiệm thay vì chỉ một ước lượng điểm, phương pháp Bayes giúp ta nhìn thấy ngay sự bất định này thay vì bị đánh lừa bởi một con số duy nhất.
+Trong cách nhìn Bayes, đa cộng tuyến hiện lên trực tiếp ở mối liên hệ âm giữa hai hệ số trong phân phối hậu nghiệm: tổng đóng góp của cả hai biến được dữ liệu xác định khá chắc chắn, nhưng tỷ lệ phân chia giữa từng biến lại có độ bất định lớn. Nhờ giữ lại toàn bộ phân phối hậu nghiệm thay vì chỉ một ước lượng điểm, phương pháp Bayes giúp ta nhìn thấy ngay sự bất định này thay vì bị đánh lừa bởi một con số duy nhất.
 
 ### Thử nghiệm: tăng tương quan làm phân phối hậu nghiệm kéo thành dải chéo
 

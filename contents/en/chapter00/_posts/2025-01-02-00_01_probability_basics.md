@@ -15,7 +15,7 @@ This opening lesson builds the exact grammar of uncertainty—sample spaces, con
 
 ---
 
-## Key ideas: Four Axiomatic Pillars Behind Bayesian Reasoning
+## Key ideas: Four Axiomatic Main parts Behind Bayesian Reasoning
 
 Every Bayesian calculation in this entire course is built from just four elementary probability rules:
 

@@ -22,7 +22,7 @@ Sau bài học tùy chọn này, bạn sẽ nhìn nhận PPC, LOO/WAIC và phân
 
 ## Kiến thức cần nhớ: Bayesian Workflow trong MLOps, Thử nghiệm A/B và Quản trị Rủi ro
 
-Ba trụ cột ứng dụng khép lại Chương 8:
+Ba phần chính ứng dụng khép lại Chương 8:
 
 - **Kiểm tra mô hình tự động trong MLOps (Continuous PPC & Pareto-$$k$$ Monitoring):** Khi dữ liệu thực tế trôi dạt theo thời gian (*data drift*), các kiểm tra PPC định kỳ và theo dõi tỷ lệ điểm có Pareto $$\hat k > 0.7$$ đóng vai trò hệ thống cảnh báo sớm trước khi dự báo bị sai lệch nghiêm trọng.
 - **Thử nghiệm A/B Bayes với Tổn thất Kỳ vọng (Expected Loss Stopping Rule):** Thay vì chờ đủ cỡ mẫu cố định để kiểm định $$p < 0.05$$, các nền tảng A/B hiện đại dừng thí nghiệm ngay khi *tổn thất kỳ vọng của việc chọn phương án đang dẫn đầu* giảm xuống dưới một ngưỡng chấp nhận được (ví dụ $$< 0.1\%$$ tỷ lệ chuyển đổi).

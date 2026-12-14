@@ -21,7 +21,7 @@ Four concepts turn coin-flip math into a real-world statistical workhorse:
 
 1. **Bernoulli Trial ($$n=1$$):** Models a single binary outcome $$X \in \{0,1\}$$ with mean $$p$$ and variance $$p(1-p)$$ (maximized at $$p=0.5$$, where uncertainty is greatest).
 2. **Binomial Count ($$n$$ i.i.d. trials):** Counts $$K = \sum_{i=1}^n X_i$$ with PMF $$P(K=k\mid p) = \binom{n}{k} p^k (1-p)^{n-k}$$, mean $$np$$, and variance $$np(1-p)$$.
-3. **Combinatorial Multiplicity $$\binom{n}{k}$$:** Counts how many distinct sequences produce $$k$$ successes. Crucially, $$\binom{n}{k}$$ does **not** depend on $$p$$—so in Bayesian updating it cancels out as a constant!
+3. **Combinatorial Multiplicity $$\binom{n}{k}$$:** Counts how many distinct sequences produce $$k$$ successes. Importantly, $$\binom{n}{k}$$ does **not** depend on $$p$$—so in Bayesian updating it cancels out as a constant!
 4. **Likelihood View (Fixing $$k$$, Varying $$p$$):** Holding observed data $$(n, k)$$ fixed and reading $$L(p) \propto p^k(1-p)^{n-k}$$ as a function of $$p$$ turns the Binomial PMF into a Bayesian likelihood ready to multiply by a Beta prior.
 
 ---

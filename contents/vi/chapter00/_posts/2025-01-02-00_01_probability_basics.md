@@ -11,7 +11,7 @@ lesson_type: required
 
 Năm 1654, một quý tộc Pháp mê cờ bạc tên Chevalier de Méré viết thư cầu cứu Blaise Pascal về một câu đố tưởng chừng vụn vặt: nếu một ván xúc xắc buộc phải dừng giữa chừng, nên chia tiền cược thế nào cho công bằng? Từ bức thư ấy — và chuỗi thư trao đổi giữa Pascal với Pierre de Fermat — lý thuyết xác suất hiện đại ra đời. Ba thế kỷ sau, xác suất không còn là chuyện của sòng bạc: nó trở thành ngôn ngữ định lượng duy nhất giúp bác sĩ diễn giải xét nghiệm dương tính, kỹ sư máy học ước lượng bất định của mô hình, và nhà thống kê Bayes biến dữ liệu rời rạc thành tri thức có cấu trúc.
 
-Trong bài mở đầu này, ta không chỉ nhắc lại các tiên đề Kolmogorov như những định luật khô khan, mà nhìn chúng như **bộ quy tắc kế toán của niềm tin hợp lý** — nền móng trực tiếp dẫn tới công thức Bayes và toàn bộ quy trình cập nhật prior–likelihood–posterior.
+Trong bài mở đầu này, ta không chỉ nhắc lại các tiên đề Kolmogorov như những định luật khô khan, mà nhìn chúng như **bộ quy tắc kế toán của niềm tin hợp lý** — cơ sở trực tiếp dẫn tới công thức Bayes và toàn bộ quy trình cập nhật prior–likelihood–posterior.
 
 ---
 
@@ -21,11 +21,11 @@ Sau khi hoàn thành bài học này, bạn sẽ hiểu xác suất không chỉ
 
 ## Kiến thức cần nhớ: Lý thuyết độ đo, Xác suất có điều kiện và Suy diễn Bayes gặp nhau ở đâu?
 
-Với người học đã qua chương trình đại học, câu hỏi quan trọng nhất là: *xác suất cơ bản liên quan gì đến các phương pháp hiện đại như MCMC hay suy diễn biến phân (Variational Inference)?* Bức tranh tổng thể tựa trên ba trụ cột:
+Với người học đã qua chương trình đại học, câu hỏi quan trọng nhất là: *xác suất cơ bản liên quan gì đến các phương pháp hiện đại như MCMC hay suy diễn biến phân (Variational Inference)?* Tổng quan tựa trên ba phần chính:
 
 - **Lý thuyết xác suất tiên đề (Axiomatic Probability):** Xây dựng trên không gian mẫu $$\Omega$$, hệ biến cố và hàm độ đo xác suất $$P$$ thỏa mãn ba tiên đề Kolmogorov (không âm, chuẩn hóa bằng 1, cộng tính). Đây là "luật giao thông" đảm bảo mọi phép tính niềm tin đều nhất quán và không tự mâu thuẫn.
 - **Xác suất có điều kiện & Độc lập có điều kiện:** Nghiên cứu cách không gian mẫu co lại khi có bằng chứng mới. Trong thống kê Bayes, khái niệm **độc lập có điều kiện** (các quan sát $$y_1, \ldots, y_n$$ độc lập khi biết tham số $$\theta$$) chính là lý do ta có thể nhân các likelihood riêng lẻ thành tích $$\prod_i p(y_i \mid \theta)$$.
-- **Cầu nối sang Thống kê Bayes:** Định lý Bayes không phải là một tiên đề mới, mà là hệ quả đại số trực tiếp của định nghĩa xác suất có điều kiện $$P(A \cap B) = P(A \mid B)P(B) = P(B \mid A)P(A)$$. Từ đây, mọi mô hình Bayes — dù đơn giản như Beta–Binomial hay phức tạp đến mức phải dùng MCMC — đều chỉ là bài toán chuẩn hóa một tích *prior × likelihood* sao cho tổng (hoặc tích phân) bằng 1.
+- **Chuyển sang Thống kê Bayes:** Định lý Bayes không phải là một tiên đề mới, mà là hệ quả đại số trực tiếp của định nghĩa xác suất có điều kiện $$P(A \cap B) = P(A \mid B)P(B) = P(B \mid A)P(A)$$. Từ đây, mọi mô hình Bayes — dù đơn giản như Beta–Binomial hay phức tạp đến mức phải dùng MCMC — đều chỉ là bài toán chuẩn hóa một tích *prior × likelihood* sao cho tổng (hoặc tích phân) bằng 1.
 
 ---
 
@@ -41,7 +41,7 @@ Trước khi áp dụng xác suất vào suy diễn Bayesian, chúng ta cần n�
 
 Mọi phân tích xác suất đều bắt đầu từ việc xác định rõ những kết quả nào có thể xảy ra. Tập hợp tất cả các kết quả có thể có của một thí nghiệm hay quá trình ngẫu nhiên được gọi là **không gian mẫu** (sample space), thường ký hiệu là $$\Omega$$. Mỗi phần tử của không gian mẫu biểu diễn một kết quả cụ thể, đầy đủ và phân biệt được với các kết quả khác.
 
-Xét ví dụ đơn giản: tung một đồng xu công bằng. Không gian mẫu là $$\Omega = \{\text{Sấp}, \text{Ngửa}\}$$. Ở mỗi lần tung, ta quan sát được một trong hai mặt này và không có kết quả nào khác. Dù rất đơn giản, ví dụ này cho thấy một điểm cốt lõi: xác định đúng không gian mẫu luôn là bước đầu tiên và quan trọng nhất của mọi phân tích xác suất.
+Xét ví dụ đơn giản: tung một đồng xu công bằng. Không gian mẫu là $$\Omega = \{\text{Sấp}, \text{Ngửa}\}$$. Ở mỗi lần tung, ta quan sát được một trong hai mặt này và không có kết quả nào khác. Dù rất đơn giản, ví dụ này cho thấy một điểm chính: xác định đúng không gian mẫu luôn là bước đầu tiên và quan trọng nhất của mọi phân tích xác suất.
 
 Trong thực tế, không gian mẫu thường phức tạp hơn nhiều. Nếu tung đồng xu hai lần, không gian mẫu là $$\Omega = \{SS, SN, NS, NN\}$$, trong đó $$S$$ là Sấp và $$N$$ là Ngửa. Nếu đo chiều cao của một người được chọn ngẫu nhiên, không gian mẫu là tập hợp các số thực dương có thể có (trong thực tế nằm trong giới hạn sinh học); đây là không gian liên tục chứ không phải rời rạc.
 
@@ -101,7 +101,7 @@ Xét một ví dụ cụ thể: tung một đồng xu công bằng hai lần. Kh
 
 $$P(A \mid B) = \frac{P(A \cap B)}{P(B)} = \frac{P(\{SS\})}{P(\{SS, SN, NS\})} = \frac{1/4}{3/4} = \frac{1}{3}$$
 
-Xác suất tăng từ $$1/4$$ lên $$1/3$$ khi có thêm thông tin. Đây là ví dụ đơn giản về việc cập nhật niềm tin theo bằng chứng mới — ý tưởng cốt lõi của suy diễn Bayesian.
+Xác suất tăng từ $$1/4$$ lên $$1/3$$ khi có thêm thông tin. Đây là ví dụ đơn giản về việc cập nhật niềm tin theo bằng chứng mới — ý chính của suy diễn Bayesian.
 
 ### Một biến thể rất dễ nhầm
 

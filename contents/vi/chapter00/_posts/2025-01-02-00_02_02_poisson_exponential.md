@@ -17,15 +17,15 @@ Trong thực hành Bayes hiện đại — từ đếm số cuộc gọi tổng 
 
 ## Mục tiêu học tập
 
-Sau bài này, bạn sẽ biết cách mô hình hóa dữ liệu đếm bằng phân phối Poisson, mô hình hóa thời gian chờ bằng phân phối Exponential, và hiểu vì sao hai phân phối này là hai góc nhìn của cùng một quá trình sự kiện ngẫu nhiên theo thời gian.
+Sau bài này, bạn sẽ biết cách mô hình hóa dữ liệu đếm bằng phân phối Poisson, mô hình hóa thời gian chờ bằng phân phối Exponential, và hiểu vì sao hai phân phối này là hai cách nhìn của cùng một quá trình sự kiện ngẫu nhiên theo thời gian.
 
 ## Kiến thức cần nhớ: Quá trình điểm Poisson, Tính không nhớ và Cặp liên hợp Gamma–Poisson
 
-Ba trụ cột toán học đằng sau bài học này gồm:
+Ba phần chính toán học đằng sau bài học này gồm:
 
 - **Quá trình Poisson (Poisson Process):** Mô hình hóa các sự kiện xảy ra ngẫu nhiên, độc lập trên trục thời gian hoặc không gian với tốc độ trung bình không đổi $$\lambda$$. Nó là giới hạn của phân phối Binomial khi số khoảng thời gian nhỏ $$n \to \infty$$ và xác suất mỗi khoảng $$p \to 0$$ sao cho $$np = \lambda$$.
 - **Tính không nhớ (Memoryless Property) của Exponential:** $$P(T > t + s \mid T > t) = P(T > s)$$. Thời gian đã chờ không làm thay đổi phân phối thời gian phải chờ thêm — đây là lý do phân phối Exponential mô tả cực tốt sự kiện ngẫu nhiên thuần túy nhưng *không* phù hợp với thiết bị bị hao mòn theo tuổi thọ (khi đó cần phân phối Weibull).
-- **Cầu nối sang Thống kê Bayes (Gamma–Poisson):** Tốc độ $$\lambda$$ là tham số dương liên tục ($$\lambda > 0$$). Khi đặt prior $$\text{Gamma}(\alpha, \beta)$$ lên $$\lambda$$ và quan sát $$n$$ khoảng thời gian có tổng số sự kiện $$S = \sum_{i=1}^n y_i$$, hậu nghiệm lại là $$\text{Gamma}(\alpha + S, \beta + n)$$ — một cập nhật dạng đóng cực kỳ gọn gàng.
+- **Chuyển sang Thống kê Bayes (Gamma–Poisson):** Tốc độ $$\lambda$$ là tham số dương liên tục ($$\lambda > 0$$). Khi đặt prior $$\text{Gamma}(\alpha, \beta)$$ lên $$\lambda$$ và quan sát $$n$$ khoảng thời gian có tổng số sự kiện $$S = \sum_{i=1}^n y_i$$, hậu nghiệm lại là $$\text{Gamma}(\alpha + S, \beta + n)$$ — một cập nhật dạng đóng cực kỳ gọn gàng.
 
 ---
 
@@ -83,7 +83,7 @@ $$
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch00-03b-exponential-memoryless.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 2 giây: mật độ thời gian chờ Exp(λ), chứng minh trực quan tính không nhớ, ví dụ Gamma–Poisson lỗi máy chủ và cầu nối e^(-λt).
+Video dài khoảng 3 phút 2 giây: mật độ thời gian chờ Exp(λ), chứng minh trực quan tính không nhớ, ví dụ Gamma–Poisson lỗi máy chủ và liên kết e^(-λt).
 
 ## 3) Hằng số chuẩn hóa trong Poisson và Exponential
 
@@ -154,7 +154,7 @@ $$
 
 Nghĩa là trong 5 phút đầu, xác suất tổng đài nhận ít nhất một cuộc gọi vào khoảng 39.3%.
 
-Điểm mấu chốt là Poisson trả lời câu hỏi về số lần đếm trong một khoảng thời gian cố định, còn Exponential trả lời câu hỏi về thời gian chờ đến sự kiện kế tiếp; cả hai cùng dùng chung một tham số tốc độ $$\lambda$$.
+Điểm chính là Poisson trả lời câu hỏi về số lần đếm trong một khoảng thời gian cố định, còn Exponential trả lời câu hỏi về thời gian chờ đến sự kiện kế tiếp; cả hai cùng dùng chung một tham số tốc độ $$\lambda$$.
 
 ### Video ngắn: Ví dụ lịch sử: Bom bay V-1 ở London (1944) & Kỵ binh Phổ (1898)
 
