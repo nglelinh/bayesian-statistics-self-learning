@@ -59,7 +59,7 @@ $$p = P(T \geq t_{obs} \mid H_0)$$
 
 (và công thức tương tự cho kiểm định một phía bên trái hoặc hai phía).
 
-Định nghĩa này gồm ba thành phần Điểm chính:
+Định nghĩa này gồm ba thành phần quan trọng:
 
 1. **"Xác suất"**: p-value là một số nằm trong đoạn $$[0, 1]$$.
 2. **"Ít nhất bất thường như dữ liệu thực tế"**: không chỉ tính xác suất của riêng kết quả quan sát được mà gộp cả mọi kết quả cực đoan hơn theo hướng kiểm định.

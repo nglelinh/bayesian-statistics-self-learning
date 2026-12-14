@@ -22,7 +22,7 @@ Sau bài này, bạn sẽ hiểu rằng việc khớp mô hình (fitting) mới 
 
 ## Kiến thức cần nhớ: Tích phân dự báo hậu nghiệm, Thống kê kiểm tra và Giải phẫu phần dư
 
-Bước kiểm tra mô hình (model checking) và dự đoán trong thống kê Bayes dựa trên ba khái niệm Điểm chính:
+Bước kiểm tra mô hình (model checking) và dự đoán trong thống kê Bayes dựa trên ba khái niệm quan trọng:
 
 - **Phân phối dự báo hậu nghiệm (Posterior Predictive Distribution):** Tích phân $$p(\tilde y \mid y) = \int p(\tilde y \mid \theta)p(\theta \mid y)\,d\theta$$ gộp đồng thời bất định tham số $$p(\theta \mid y)$$ và nhiễu sinh dữ liệu $$p(\tilde y \mid \theta)$$. Trong thực hành, nó đóng hai vai trò: dự đoán cho quan sát mới ngoài mẫu và tạo tập dữ liệu tái lập $$y_{\text{rep}}$$ để kiểm tra mô hình.
 - **Thống kê kiểm tra $$T(y)$$ và giá trị $$p$$ dự báo hậu nghiệm (Bayesian $$p$$-value):** Thay vì chỉ nhìn mắt thường, ta chọn một hàm thống kê $$T(y)$$ phản ánh khía cạnh quan tâm (trung bình, phương sai, cực đại, độ lệch) rồi đo tỷ lệ mẫu mô phỏng vượt quá giá trị quan sát: $$p_B = P(T(y_{\text{rep}}) \ge T(y_{\text{obs}}) \mid y)$$. Nếu $$p_B$$ quá gần 0 hoặc 1 (chẳng hạn $$<0.05$$ hoặc $$>0.95$$), mô hình đang bỏ sót đặc trưng đó của dữ liệu.
