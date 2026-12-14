@@ -212,7 +212,7 @@ $$
 P(\text{Holmes crashes}\mid \text{Watson crashes})=0.8\times 0.95+0.1\times 0.05=0.765.
 $$
 
-Điểm phần chính của ví dụ này là ta cập nhật niềm tin về điều kiện môi trường (đường có đóng băng hay không), rồi dùng niềm tin mới đó để suy ra xác suất của sự kiện tiếp theo.
+Điểm chính của ví dụ này là ta cập nhật niềm tin về điều kiện môi trường (đường có đóng băng hay không), rồi dùng niềm tin mới đó để suy ra xác suất của sự kiện tiếp theo.
 
 ## 8. Vai trò của evidence
 

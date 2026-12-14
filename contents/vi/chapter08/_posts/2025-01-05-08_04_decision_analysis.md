@@ -150,7 +150,7 @@ Giả sử hai phiên bản sản phẩm A và B có phân phối hậu nghiệm
 
 Một quy trình chặt chẽ thường gồm bốn bước: (i) xác định tập hành động khả thi, (ii) xây dựng hàm mất mát hoặc lợi ích rõ ràng và hợp lý về mặt nghiệp vụ, (iii) tính mất mát kỳ vọng dựa trên phân phối hậu nghiệm hoặc dự báo hậu nghiệm, và (iv) kiểm tra độ nhạy của quyết định khi thay đổi giả định về chi phí. Bước thứ tư đặc biệt quan trọng vì nhiều quyết định có thể đảo chiều khi ước lượng chi phí thay đổi.
 
-Dưới cách nhìn khoa học, một quyết định Bayes tốt không phải là quyết định chắc chắn đúng tuyệt đối, mà là quyết định tối ưu dựa trên thông tin hiện có và cấu trúc mất mát được khai báo minh bạch.
+Theo cách nhìn khoa học, một quyết định Bayes tốt không phải là quyết định chắc chắn đúng tuyệt đối, mà là quyết định tối ưu dựa trên thông tin hiện có và cấu trúc mất mát được khai báo minh bạch.
 
 ## 8. Kết luận bài 8.4
 

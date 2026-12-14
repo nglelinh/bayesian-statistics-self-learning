@@ -9,7 +9,7 @@ categories:
 lesson_type: required
 ---
 
-Trong học máy truyền thống, điều chuẩn Ridge ($$L_2$$) và Lasso ($$L_1$$) thường được giới thiệu như những "hạng phạt thêm vào hàm mất mát" để chống quá khớp. Nhưng dưới cách nhìn thống kê Bayes, chúng không hề là thủ thuật tối ưu tùy hứng: tìm đỉnh hậu nghiệm (MAP) với prior Gaussian chính là hồi quy Ridge, còn với prior Laplace chính là hồi quy Lasso!
+Trong học máy truyền thống, điều chuẩn Ridge ($$L_2$$) và Lasso ($$L_1$$) thường được giới thiệu như những "hạng phạt thêm vào hàm mất mát" để chống quá khớp. Nhưng theo cách nhìn thống kê Bayes, chúng không hề là thủ thuật tối ưu tùy hứng: tìm đỉnh hậu nghiệm (MAP) với prior Gaussian chính là hồi quy Ridge, còn với prior Laplace chính là hồi quy Lasso!
 
 Bài mở đầu Chương 7 này bóc tách mối tương đương toán học tuyệt đẹp ấy, đồng thời cho thấy bước tiến của Bayes đầy đủ: thay vì chỉ lấy một điểm MAP duy nhất, ta giữ toàn bộ phân phối hậu nghiệm để vừa co cụm hệ số nhiễu vừa bảo toàn trọn vẹn độ bất định.
 
@@ -53,7 +53,7 @@ $$
 
 Trong biểu thức này, hạng tử đầu tiên yêu cầu mô hình khớp dữ liệu, còn hạng tử thứ hai phạt tổng bình phương các hệ số để giữ chúng ở quy mô vừa phải. Tham số $$\lambda$$ điều khiển mức độ phạt: $$\lambda$$ càng lớn thì điều chuẩn càng mạnh và các hệ số càng bị kéo gần về 0.
 
-Từ cách nhìn Bayes, hồi quy Ridge tương ứng với việc đặt **tiên nghiệm chuẩn (Normal prior)** lên các hệ số:
+Theo cách nhìn Bayes, hồi quy Ridge tương ứng với việc đặt **tiên nghiệm chuẩn (Normal prior)** lên các hệ số:
 
 $$
 \beta_j \sim \text{Normal}(0, \sigma^2)
@@ -321,9 +321,9 @@ y_test_z = (y_test - mu_y) / sd_y
 
 ## Tóm tắt
 
-Điều chuẩn giúp ngăn quá khớp bằng cách kiểm soát độ lớn của các hệ số thay vì để mô hình tự do bám theo mọi dao động của dữ liệu huấn luyện. Hồi quy Ridge tương ứng với việc đặt tiên nghiệm chuẩn để co các hệ số về gần 0, còn Lasso tương ứng với tiên nghiệm Laplace và khuyến khích lời giải thưa hơn. Từ cách nhìn Bayes, điều chuẩn không phải một thành phần gắn thêm bên ngoài, mà là hệ quả tự nhiên của việc chọn tiên nghiệm phù hợp với hiểu biết về quy mô và cấu trúc của các hệ số. Cường độ điều chuẩn có thể được điều chỉnh bằng kiểm định chéo hoặc kiểm tra dự báo tiên nghiệm tùy mục tiêu phân tích.
+Điều chuẩn giúp ngăn quá khớp bằng cách kiểm soát độ lớn của các hệ số thay vì để mô hình tự do bám theo mọi dao động của dữ liệu huấn luyện. Hồi quy Ridge tương ứng với việc đặt tiên nghiệm chuẩn để co các hệ số về gần 0, còn Lasso tương ứng với tiên nghiệm Laplace và khuyến khích lời giải thưa hơn. Theo cách nhìn Bayes, điều chuẩn không phải một thành phần gắn thêm bên ngoài, mà là hệ quả tự nhiên của việc chọn tiên nghiệm phù hợp với hiểu biết về quy mô và cấu trúc của các hệ số. Cường độ điều chuẩn có thể được điều chỉnh bằng kiểm định chéo hoặc kiểm tra dự báo tiên nghiệm tùy mục tiêu phân tích.
 
-Điểm phần chính của bài là trong thống kê Bayes, thực hiện điều chuẩn về bản chất chính là lựa chọn phân phối tiên nghiệm một cách có cơ sở.
+Điểm chính của bài là trong thống kê Bayes, thực hiện điều chuẩn về bản chất chính là lựa chọn phân phối tiên nghiệm một cách có cơ sở.
 
 Bài tiếp theo: **Đánh đổi giữa độ lệch và phương sai (Bias-Variance Tradeoff)** — đi sâu vào chiến lược kiểm định và tinh chỉnh độ phức tạp mô hình trên cùng nghiên cứu tình huống.
 

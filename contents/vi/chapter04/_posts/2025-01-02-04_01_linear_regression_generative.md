@@ -315,7 +315,7 @@ trong đó $$\mathbf w=(\alpha,\beta_1,\dots,\beta_p)^\top$$ là vector tham s�
 
 Mỗi khi gặp một bài toán hồi quy, hãy lần lượt trả lời năm câu hỏi: dữ liệu được sinh ra từ quá trình nào, đâu là xu hướng trung bình, đâu là phần nhiễu, những tham số nào chưa biết, và khi dự đoán cho quan sát mới thì cần giữ lại những nguồn bất định nào. Thực hành đều đặn chuỗi câu hỏi này sẽ giúp bạn tiếp cận bài toán như một người làm mô hình hóa Bayes thay vì chỉ chạy thuật toán khớp đường.
 
-> **3 ý cần nhớ.** Hồi quy tuyến tính Bayes là một mô hình sinh dữ liệu, trong đó các quan sát dao động quanh một xu hướng trung bình kèm nhiễu; hệ số chặn, hệ số dốc và độ nhiễu đều là các đại lượng chưa biết cần được suy luận bằng phân phối thay vì ước lượng điểm; và ưu điểm phần chính của hồi quy Bayes là giữ lại đầy đủ bất định của cả tham số lẫn dự đoán thay vì chỉ đưa ra một đường thẳng duy nhất.
+> **3 ý cần nhớ.** Hồi quy tuyến tính Bayes là một mô hình sinh dữ liệu, trong đó các quan sát dao động quanh một xu hướng trung bình kèm nhiễu; hệ số chặn, hệ số dốc và độ nhiễu đều là các đại lượng chưa biết cần được suy luận bằng phân phối thay vì ước lượng điểm; và ưu điểm chính của hồi quy Bayes là giữ lại đầy đủ bất định của cả tham số lẫn dự đoán thay vì chỉ đưa ra một đường thẳng duy nhất.
 
 ## Video tham khảo
 

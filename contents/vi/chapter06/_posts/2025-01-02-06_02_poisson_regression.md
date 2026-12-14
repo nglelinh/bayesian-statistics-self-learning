@@ -40,7 +40,7 @@ Làm chủ hồi quy dữ liệu đếm đòi hỏi nắm vững ba phần chín
 
 Khó khăn cơ bản của hồi quy tuyến tính trong bối cảnh này là mô hình có thể tạo ra dự đoán âm, trong khi số lần xảy ra của một sự kiện không thể nhỏ hơn 0. Hình minh họa cho thấy ở hình bên trái, đường hồi quy tuyến tính có thể đi vào vùng giá trị âm; còn ở hình bên phải, hồi quy Poisson dùng **hàm liên kết log (log link)** để bảo đảm tham số cường độ $$\lambda$$ luôn dương. Nói cách khác, thay vì dự đoán trực tiếp số đếm, ta mô hình hóa log của tốc độ kỳ vọng để đầu ra luôn phù hợp với bản chất dữ liệu.
 
-## 2. Hồi quy Poisson dưới cách nhìn mô hình sinh
+## 2. Hồi quy Poisson theo cách nhìn mô hình sinh
 
 ### 2.1. Hàm liên kết log (Log Link Function)
 
