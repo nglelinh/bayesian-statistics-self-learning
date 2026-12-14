@@ -44,7 +44,7 @@ Vấn đề xuất hiện ngay lập tức: hồi quy tuyến tính có thể d�
 
 ![Logistic Regression Basics]({{ site.baseurl }}/img/chapter_img/chapter06/logistic_regression_basics.png)
 
-Đối với dữ liệu nhị phân, hạn chế phần chính của hồi quy tuyến tính nằm ở chỗ mô hình này không bị ràng buộc để đầu ra là một xác suất. Ở hình bên trái, đường hồi quy tuyến tính có thể cho ra các dự đoán nhỏ hơn 0 hoặc lớn hơn 1, vốn không có ý nghĩa khi diễn giải dưới dạng xác suất. Ở hình bên phải, hồi quy logistic khắc phục nhược điểm này bằng cách dùng **hàm logistic (logistic function)** để chuyển **bộ dự báo tuyến tính (linear predictor)** thành xác suất hợp lệ, bảo đảm mọi giá trị dự đoán đều nằm trong đoạn $$[0,1]$$.
+Đối với dữ liệu nhị phân, hạn chế chính của hồi quy tuyến tính nằm ở chỗ mô hình này không bị ràng buộc để đầu ra là một xác suất. Ở hình bên trái, đường hồi quy tuyến tính có thể cho ra các dự đoán nhỏ hơn 0 hoặc lớn hơn 1, vốn không có ý nghĩa khi diễn giải dưới dạng xác suất. Ở hình bên phải, hồi quy logistic khắc phục nhược điểm này bằng cách dùng **hàm logistic (logistic function)** để chuyển **bộ dự báo tuyến tính (linear predictor)** thành xác suất hợp lệ, bảo đảm mọi giá trị dự đoán đều nằm trong đoạn $$[0,1]$$.
 
 ## 2. Hồi quy logistic dưới cách nhìn mô hình sinh
 

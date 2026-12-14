@@ -17,13 +17,13 @@ Trước khi đi vào các mô hình hồi quy hay MCMC phức tạp, bài học
 
 ## Mục tiêu học tập
 
-Sau bài này, bạn sẽ biết cách kiểm tra có hệ thống các giả định phần chính của mô hình (dạng phân phối, tính độc lập, cấu trúc sai số), nhận diện sớm dấu hiệu sai đặc tả mô hình (misspecification), và chuyển kết quả chẩn đoán thành bước cải tiến mô hình cụ thể.
+Sau bài này, bạn sẽ biết cách kiểm tra có hệ thống các giả định chính của mô hình (dạng phân phối, tính độc lập, cấu trúc sai số), nhận diện sớm dấu hiệu sai đặc tả mô hình (misspecification), và chuyển kết quả chẩn đoán thành bước cải tiến mô hình cụ thể.
 
 ## Kiến thức cần nhớ: Chẩn đoán giả định, Cơ chế sinh dữ liệu và Phản biện mô hình Bayes
 
 Kiểm tra giả định không phải thủ tục hình thức mà là sự giao thoa của ba phần chính:
 
-- **Bốn giả định phần chính của mô hình tuyến tính (LINE):** Tuyến tính (*Linearity*), Độc lập (*Independence*), Phân phối phần dư (*Normality*) và Phương sai đồng nhất (*Equal variance / Homoscedasticity*). Mỗi giả định tương ứng với một bộ phận cụ thể trong phương trình sinh dữ liệu.
+- **Bốn giả định chính của mô hình tuyến tính (LINE):** Tuyến tính (*Linearity*), Độc lập (*Independence*), Phân phối phần dư (*Normality*) và Phương sai đồng nhất (*Equal variance / Homoscedasticity*). Mỗi giả định tương ứng với một bộ phận cụ thể trong phương trình sinh dữ liệu.
 - **Chẩn đoán bằng đồ thị và kiểm định (Residual & Influence Diagnostics):** Biểu đồ phần dư theo giá trị dự đoán, Q-Q plot và chỉ số đòn bẩy giúp nhìn thấy ngay cấu trúc bị bỏ sót mà các chỉ số tổng hợp như $$R^2$$ thường che giấu.
 - **Chuyển sang Quy trình Bayes (Bayesian Workflow):** Trong thống kê Bayes, khi phát hiện giả định bị vi phạm, ta không vội "xóa điểm dữ liệu cho đẹp", mà chủ động nâng cấp mô hình sinh: thay Gaussian bằng Student-$$t$$ khi có đuôi dày/ngoại lai, thêm thành phần phân cấp khi dữ liệu gom cụm, hoặc chuyển sang GLM (Poisson/Negative Binomial) cho dữ liệu đếm.
 

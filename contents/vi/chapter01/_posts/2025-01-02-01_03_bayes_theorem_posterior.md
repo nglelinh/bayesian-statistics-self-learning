@@ -312,7 +312,7 @@ Cùng một bộ dữ liệu nhưng posterior khác nhau vì prior đưa thông 
 
 Video dài khoảng 20 giây (mô phỏng chuyển động liên tục, sẽ bổ sung thuyết minh): so sánh song song Prior yếu Beta(2,2) và Prior mạnh Beta(20,20) trước cùng luồng dữ liệu 80% Ngửa: mẫu nhỏ thì Prior mạnh kháng cự, mẫu lớn thì dữ liệu thắng áp đảo.
 
-## 11. Tư duy phần chính của định lý Bayes
+## 11. Tư duy chính của định lý Bayes
 
 Định lý Bayes không chỉ cung cấp một công thức tính xác suất có điều kiện, mà đề xuất một cách suy luận minh bạch: dữ liệu không tự mang ý nghĩa nếu tách khỏi mô hình, kiến thức ban đầu không phải điều cấm kỵ, dữ liệu mới có quyền điều chỉnh niềm tin cũ, và toàn bộ quá trình cập nhật đều được trình bày rõ ràng. Khi nắm được tinh thần đó, các khái niệm prior và posterior sẽ trở nên tự nhiên.
 

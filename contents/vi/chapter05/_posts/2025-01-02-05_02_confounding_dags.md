@@ -13,7 +13,7 @@ Mùa thu năm 1973, Đại học UC Berkeley đối diện một cáo buộc ngh
 
 ## Mục tiêu học tập
 
-Sau bài này, bạn sẽ hiểu hiện tượng gây nhiễu (confounding) là gì và vì sao nó dễ khiến ta rút ra kết luận sai từ dữ liệu quan sát. Bạn cũng sẽ biết cách sử dụng đồ thị nhân quả có hướng không chu trình (DAG) để quyết định biến nào cần điều chỉnh và biến nào không nên đưa vào mô hình — nền tảng phần chính của suy luận nhân quả (causal inference).
+Sau bài này, bạn sẽ hiểu hiện tượng gây nhiễu (confounding) là gì và vì sao nó dễ khiến ta rút ra kết luận sai từ dữ liệu quan sát. Bạn cũng sẽ biết cách sử dụng đồ thị nhân quả có hướng không chu trình (DAG) để quyết định biến nào cần điều chỉnh và biến nào không nên đưa vào mô hình — nền tảng chính của suy luận nhân quả (causal inference).
 
 > **Ví dụ ngắn.** Một bệnh viện ghi nhận nhóm bệnh nhân được điều trị tích cực có tỷ lệ hồi phục thấp hơn nhóm điều trị chuẩn. Kết luận rằng "điều trị tích cực làm bệnh nặng hơn" có thể hoàn toàn sai nếu các ca vốn nặng hơn ngay từ lúc nhập viện mới được chỉ định điều trị tích cực. Khi đó, mức độ nặng ban đầu của bệnh chính là biến gây nhiễu.
 >
@@ -221,7 +221,7 @@ Bạn nên thử vẽ ví dụ doanh số kem – đuối nước, ví dụ họ
 
 ## 12. Tổng kết bài học
 
-Hiện tượng gây nhiễu là vấn đề phần chính của mọi phân tích hướng đến nguyên nhân – kết quả. Nếu bỏ qua bước tư duy nhân quả, mô hình hồi quy vẫn có thể chạy hội tụ và cho khoảng hậu nghiệm rất hẹp, nhưng kết luận cuối cùng vẫn sai lệch hoàn toàn.
+Hiện tượng gây nhiễu là vấn đề chính của mọi phân tích hướng đến nguyên nhân – kết quả. Nếu bỏ qua bước tư duy nhân quả, mô hình hồi quy vẫn có thể chạy hội tụ và cho khoảng hậu nghiệm rất hẹp, nhưng kết luận cuối cùng vẫn sai lệch hoàn toàn.
 
 > **3 ý cần nhớ.** Biến gây nhiễu ảnh hưởng đồng thời tới cả biến can thiệp và biến kết quả nên cần được điều chỉnh để tránh ước lượng sai; DAG giúp tường minh hóa cấu trúc nhân quả trước khi chạy hồi quy; và nguyên tắc chọn biến là điều chỉnh đúng biến gây nhiễu, tránh kiểm soát tùy tiện biến trung gian hay collider.
 

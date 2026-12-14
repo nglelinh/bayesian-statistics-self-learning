@@ -24,7 +24,7 @@ $$p(\theta \mid \mathcal{D}) = \frac{p(\mathcal{D} \mid \theta)\,p(\theta)}{p(\m
 <figure class="textbook-figure" style="margin: 1.6rem 0; text-align: center;">
   <img src="{{ site.baseurl }}/img/home/intro_concept.svg" alt="Cập nhật phân phối Tiên nghiệm và Hàm hợp lý thành Hậu nghiệm kèm vùng HDI 94% và quỹ đạo lấy mẫu Hamiltonian Monte Carlo" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
   <figcaption style="margin-top: 0.6rem; font-size: 0.92rem; color: #475569; font-style: italic;">
-    Cơ chế phần chính của Thống kê Bayes hiện đại: (Trái) Nhân phân phối Tiên nghiệm \(p(\theta)\) với Hàm hợp lý \(p(\mathcal{D}\mid\theta)\) tạo ra phân phối Hậu nghiệm \(p(\theta\mid\mathcal{D})\) sắc nét hơn cùng khoảng mật độ cao nhất (94% HDI); (Phải) Trên không gian nhiều tham số tương quan \((\theta_1, \theta_2)\), thuật toán Hamiltonian Monte Carlo (HMC / NUTS) mượn động lực học vật lý để lấy mẫu mượt mà không bị kẹt như bước đi ngẫu nhiên cổ điển.
+    Cơ chế chính của Thống kê Bayes hiện đại: (Trái) Nhân phân phối Tiên nghiệm \(p(\theta)\) với Hàm hợp lý \(p(\mathcal{D}\mid\theta)\) tạo ra phân phối Hậu nghiệm \(p(\theta\mid\mathcal{D})\) sắc nét hơn cùng khoảng mật độ cao nhất (94% HDI); (Phải) Trên không gian nhiều tham số tương quan \((\theta_1, \theta_2)\), thuật toán Hamiltonian Monte Carlo (HMC / NUTS) mượn động lực học vật lý để lấy mẫu mượt mà không bị kẹt như bước đi ngẫu nhiên cổ điển.
   </figcaption>
 </figure>
 

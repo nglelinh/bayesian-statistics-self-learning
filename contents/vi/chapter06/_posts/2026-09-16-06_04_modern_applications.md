@@ -36,7 +36,7 @@ Các bài 6.1–6.3 đã trình bày hồi quy logistic, hồi quy Poisson và �
 
 ## Mở đầu
 
-Chương 6 ra đời vì giả định phân phối Gaussian của Chương 4 không phù hợp với dữ liệu nhị phân và dữ liệu đếm. Trong thực tế triển khai sản phẩm, hạn chế này xuất hiện ngay ở các bài toán quen thuộc: một giao dịch có vỡ nợ hay không, số đơn hàng phát sinh trong một giờ, hay số ca bệnh bị báo cáo trễ. Nếu vẫn tối ưu bình phương tối thiểu, ta đang áp đặt một cơ chế sinh dữ liệu không phù hợp với bản chất của quan sát. Vấn đề phần chính của bài học này là chọn họ phân phối cho dữ liệu quan sát trước khi nghĩ đến mạng nơ-ron sâu hay hạ tầng đặc trưng phức tạp.
+Chương 6 ra đời vì giả định phân phối Gaussian của Chương 4 không phù hợp với dữ liệu nhị phân và dữ liệu đếm. Trong thực tế triển khai sản phẩm, hạn chế này xuất hiện ngay ở các bài toán quen thuộc: một giao dịch có vỡ nợ hay không, số đơn hàng phát sinh trong một giờ, hay số ca bệnh bị báo cáo trễ. Nếu vẫn tối ưu bình phương tối thiểu, ta đang áp đặt một cơ chế sinh dữ liệu không phù hợp với bản chất của quan sát. Vấn đề chính của bài học này là chọn họ phân phối cho dữ liệu quan sát trước khi nghĩ đến mạng nơ-ron sâu hay hạ tầng đặc trưng phức tạp.
 
 ## Phát triển khái niệm
 

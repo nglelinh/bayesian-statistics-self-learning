@@ -184,7 +184,7 @@ Khoảng thứ nhất trả lời câu hỏi về điểm trung bình của cả
 
 ### Giải thích: Tính tay Bayesian $$p$$-value và phân tách hai nguồn phương sai dự đoán
 
-Hãy tự kiểm chứng hai phép tính phần chính của kiểm tra mô hình và dự đoán bằng những con số nhỏ gọn:
+Hãy tự kiểm chứng hai phép tính chính của kiểm tra mô hình và dự đoán bằng những con số nhỏ gọn:
 
 **1. Tự tính Bayesian $$p$$-value cho độ phân tán:**
 Giả sử trên tập dữ liệu thực tế, bạn đo được độ lệch chuẩn mẫu là $$T(y_{\text{obs}}) = 4.2$$. Bạn rút $$S = 10$$ tập dữ liệu giả lập $$y_{\text{rep}}^{(1)}, \dots, y_{\text{rep}}^{(10)}$$ từ phân phối dự báo hậu nghiệm và tính được 10 độ lệch chuẩn mô phỏng:

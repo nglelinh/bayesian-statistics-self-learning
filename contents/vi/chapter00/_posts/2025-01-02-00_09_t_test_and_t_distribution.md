@@ -265,7 +265,7 @@ $$
 
 ## Hạn chế của T-test và Hướng tiếp cận Bayesian
 
-T-test kế thừa các giới hạn phần chính của p-value: nó chỉ trả về $$P(\text{data} \mid H_0)$$ thay vì $$P(H_0 \mid \text{data})$$, dễ dẫn tới quyết định nhị phân theo ngưỡng cố định, không tích hợp được kiến thức tiên nghiệm và có thể sai lệch khi các giả định bị vi phạm.
+T-test kế thừa các giới hạn chính của p-value: nó chỉ trả về $$P(\text{data} \mid H_0)$$ thay vì $$P(H_0 \mid \text{data})$$, dễ dẫn tới quyết định nhị phân theo ngưỡng cố định, không tích hợp được kiến thức tiên nghiệm và có thể sai lệch khi các giả định bị vi phạm.
 
 ### Hướng tiếp cận Bayesian
 

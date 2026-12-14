@@ -13,7 +13,7 @@ Năm 1899, nhà thống kê người Anh Udny Yule đối diện một tranh lu�
 
 ## Mục tiêu học tập
 
-Sau bài này, bạn sẽ hiểu vì sao phần lớn bài toán thực tế không thể giải quyết thỏa đáng chỉ với một biến dự báo (predictor). Bạn cũng sẽ nắm nguyên tắc phần chính của hồi quy đa biến (multiple regression): mỗi hệ số phản ánh tác động của một biến khi tất cả các biến dự báo còn lại trong mô hình được giữ cố định. Đây là nền tảng để đọc đúng kết quả hồi quy trong toàn bộ Chương 5.
+Sau bài này, bạn sẽ hiểu vì sao phần lớn bài toán thực tế không thể giải quyết thỏa đáng chỉ với một biến dự báo (predictor). Bạn cũng sẽ nắm nguyên tắc chính của hồi quy đa biến (multiple regression): mỗi hệ số phản ánh tác động của một biến khi tất cả các biến dự báo còn lại trong mô hình được giữ cố định. Đây là nền tảng để đọc đúng kết quả hồi quy trong toàn bộ Chương 5.
 
 > **Ví dụ ngắn.** Một công ty muốn dự đoán mức lương của nhân viên. Nếu chỉ dựa vào số năm kinh nghiệm, mô hình sẽ bỏ sót trình độ học vấn, vị trí công việc và khu vực làm việc. Hồi quy đa biến cho phép đưa đồng thời các yếu tố này vào mô hình để so sánh công bằng và sát thực tế hơn.
 >
