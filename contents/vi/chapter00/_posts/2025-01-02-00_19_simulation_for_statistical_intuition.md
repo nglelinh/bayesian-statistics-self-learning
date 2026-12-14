@@ -77,7 +77,7 @@ Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung 
 
 ## 5) Liên hệ trực tiếp với thống kê Bayesian
 
-Mô phỏng là "phòng thí nghiệm" phần chính của quy trình làm việc Bayesian (Bayesian workflow): nó cho phép thực hiện kiểm tra dự báo tiên nghiệm (prior predictive check), kiểm tra dự báo hậu nghiệm (posterior predictive check) và đánh giá độ ổn định của quyết định khi thay đổi giả định đầu vào. Nói gọn lại, mô phỏng rèn luyện tư duy "mô hình quy định dạng dữ liệu sinh ra" (model implies data).
+Mô phỏng là "phòng thí nghiệm" chính của quy trình làm việc Bayesian (Bayesian workflow): nó cho phép thực hiện kiểm tra dự báo tiên nghiệm (prior predictive check), kiểm tra dự báo hậu nghiệm (posterior predictive check) và đánh giá độ ổn định của quyết định khi thay đổi giả định đầu vào. Nói gọn lại, mô phỏng rèn luyện tư duy "mô hình quy định dạng dữ liệu sinh ra" (model implies data).
 
 ### Video ngắn: Kiểm chứng Phục hồi Tham số (Parameter Recovery) & SBC
 

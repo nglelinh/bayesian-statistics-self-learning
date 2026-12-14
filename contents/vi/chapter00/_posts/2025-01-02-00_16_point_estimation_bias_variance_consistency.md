@@ -9,7 +9,7 @@ categories:
 lesson_type: required
 ---
 
-Trong phần lớn thế kỷ 20, thống kê học xoay quanh một câu hỏi tưởng như hiển nhiên: làm sao nén toàn bộ dữ liệu thành *một con số tốt nhất* đại diện cho tham số chưa biết — và "tốt nhất" nghĩa là gì? Ronald Fisher làm cơ sở cho ước lượng hợp lý cực đại (MLE), nhưng năm 1956 Charles Stein gây chấn động giới toán học khi chứng minh rằng ở từ 3 chiều trở lên, một bộ ước lượng *có chệch nhẹ* (co về gốc tọa độ) lại đạt sai số bình phương trung bình thấp hơn mọi bộ ước lượng không chệch cổ điển.
+Trong phần lớn thế kỷ 20, thống kê học xoay quanh một câu hỏi tưởng như hiển nhiên: làm sao nén toàn bộ dữ liệu thành *một con số tốt nhất* đại diện cho tham số chưa biết — và "tốt nhất" nghĩa là gì? Ronald Fisher mở đường cho ước lượng hợp lý cực đại (MLE), nhưng năm 1956 Charles Stein gây chấn động giới toán học khi chứng minh rằng ở từ 3 chiều trở lên, một bộ ước lượng *có chệch nhẹ* (co về gốc tọa độ) lại đạt sai số bình phương trung bình thấp hơn mọi bộ ước lượng không chệch cổ điển.
 
 Câu chuyện của Stein chính là cánh cửa tự nhiên dẫn sang tư duy Bayes: chấp nhận một chút độ chệch có kiểm soát (từ phân phối prior) để đổi lấy sự sụt giảm mạnh của phương sai khi dữ liệu còn ít.
 

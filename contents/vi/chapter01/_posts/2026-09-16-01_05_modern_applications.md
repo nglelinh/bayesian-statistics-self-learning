@@ -89,7 +89,7 @@ Posterior trong các hệ thống này trả lời câu hỏi: “giả thuyết
 
 ## Ứng dụng
 
-Cả ba lĩnh vực — lọc thư rác/lừa đảo, phát hiện gian lận thanh toán và định lượng bất định ngôn ngữ — đều là các bài toán ra quyết định dưới tỷ lệ nền mất cân bằng và chi phí sai sót không đối xứng. Chúng xây dựng cơ sở trực tiếp cho phân tích quyết định ở Chương 8, nhưng bản chất của chúng đã có thể hiểu rõ chỉ từ định lý Bayes.
+Cả ba lĩnh vực — lọc thư rác/lừa đảo, phát hiện gian lận thanh toán và định lượng bất định ngôn ngữ — đều là các bài toán ra quyết định dưới tỷ lệ nền mất cân bằng và chi phí sai sót không đối xứng. Chúng mở đường trực tiếp cho phân tích quyết định ở Chương 8, nhưng bản chất của chúng đã có thể hiểu rõ chỉ từ định lý Bayes.
 
 ## Giới hạn và hướng mở rộng
 

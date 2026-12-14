@@ -9,7 +9,7 @@ categories:
 lesson_type: required
 ---
 
-Đầu thế kỷ 20, William Sealy Gosset làm việc tại nhà máy bia Guinness ở Dublin với một bài toán hết sức thực tế: ông chỉ có thể thử nghiệm trên vài mẻ lúa mạch nhỏ, nhưng vẫn cần biết trung bình mẫu của mình dao động mạnh đến mức nào nếu lặp lại thí nghiệm. Công trình ký bút danh "Student" của ông đã làm rõ khái niệm **phân phối lấy mẫu (sampling distribution)** — chiếc liên kết giữa một mẫu hữu hạn ta cầm trên tay và quần thể ẩn phía sau.
+Đầu thế kỷ 20, William Sealy Gosset làm việc tại nhà máy bia Guinness ở Dublin với một bài toán hết sức thực tế: ông chỉ có thể thử nghiệm trên vài mẻ lúa mạch nhỏ, nhưng vẫn cần biết trung bình mẫu của mình dao động mạnh đến mức nào nếu lặp lại thí nghiệm. Công trình ký bút danh "Student" của ông đã làm rõ khái niệm **phân phối lấy mẫu (sampling distribution)** — mối liên kết giữa một mẫu hữu hạn ta cầm trên tay và quần thể ẩn phía sau.
 
 Dù thống kê Bayes sử dụng phân phối hậu nghiệm thay cho phân phối lấy mẫu tần suất để suy luận trực tiếp về tham số, việc hiểu rạch ròi sự khác biệt giữa độ lệch chuẩn của dữ liệu (SD), sai số chuẩn của ước lượng (SE) và độ lệch chuẩn hậu nghiệm là điều kiện bắt buộc để đọc đúng mọi bảng kết quả thống kê.
 

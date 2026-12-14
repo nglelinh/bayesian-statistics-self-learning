@@ -15,7 +15,7 @@ Bài học này rèn luyện thành phản xạ các quy tắc tuyến tính c�
 
 ---
 
-## Kiến thức cần nhớ: Bốn đồng nhất thức Moment phần chính trong Thống kê Bayes
+## Kiến thức cần nhớ: Bốn đồng nhất thức Moment chính trong Thống kê Bayes
 
 1. **Tính tuyến tính của Kỳ vọng (Luôn đúng mọi lúc!):** $$\mathbb{E}[aX + bY + c] = a\mathbb{E}[X] + b\mathbb{E}[Y] + c$$ đúng **kể cả khi $$X$$ và $$Y$$ phụ thuộc chặt vào nhau**!
 2. **Quy tắc biến đổi & tổng Phương sai:** $$\mathrm{Var}(aX + b) = a^2\mathrm{Var}(X)$$, và với hai biến bất kỳ: $$\mathrm{Var}(X + Y) = \mathrm{Var}(X) + \mathrm{Var}(Y) + 2\mathrm{Cov}(X, Y)$$.

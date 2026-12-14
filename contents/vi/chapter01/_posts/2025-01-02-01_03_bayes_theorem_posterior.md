@@ -9,7 +9,7 @@ categories:
 lesson_type: required
 ---
 
-Năm 1763 — hai năm sau khi mục sư Thomas Bayes qua đời — người bạn thân Richard Price tìm thấy trong di cảo của ông một bản thảo ngắn về bài toán "xác suất ngược": biết kết quả quan sát được trên bàn bi-a, làm sao suy ngược lại vị trí ban đầu của quả bóng ẩn? Bản thảo ấy, cùng công trình độc lập và tổng quát hơn của Pierre-Simon Laplace năm 1774, đã làm cơ sở cho phương trình nổi tiếng nhất của thống kê hiện đại: **Định lý Bayes**.
+Năm 1763 — hai năm sau khi mục sư Thomas Bayes qua đời — người bạn thân Richard Price tìm thấy trong di cảo của ông một bản thảo ngắn về bài toán "xác suất ngược": biết kết quả quan sát được trên bàn bi-a, làm sao suy ngược lại vị trí ban đầu của quả bóng ẩn? Bản thảo ấy, cùng công trình độc lập và tổng quát hơn của Pierre-Simon Laplace năm 1774, đã mở đường cho phương trình nổi tiếng nhất của thống kê hiện đại: **Định lý Bayes**.
 
 Sức mạnh của công thức Bayes nằm ở sự kết hợp rõ ràng: nó biến trực giác học hỏi từ kinh nghiệm thành một phép nhân tường minh giữa *kiến thức ban đầu* (prior) và *bằng chứng dữ liệu* (likelihood), rồi chuẩn hóa bằng *bằng chứng toàn phần* (evidence).
 

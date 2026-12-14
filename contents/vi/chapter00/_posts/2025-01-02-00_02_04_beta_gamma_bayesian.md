@@ -72,7 +72,7 @@ $$
 
 Video dài khoảng 3 phút 2 giây: các hình dáng Beta(1,1), chữ U Beta(0.5,0.5), lệch Beta(2,8), so sánh Beta(7,3) với Beta(70,30) và tính ổn định số log-beta.
 
-## 3) Hàm Gamma và chuyển tới hàm Beta
+## 3) Hàm Gamma và liên hệ với hàm Beta
 
 Để biểu diễn hằng số chuẩn hóa của Beta, ta sử dụng hàm Gamma:
 

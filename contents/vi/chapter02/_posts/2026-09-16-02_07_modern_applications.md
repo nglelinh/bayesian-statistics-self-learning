@@ -9,7 +9,7 @@ categories:
 lesson_type: optional
 ---
 
-Dù các mô hình học sâu ngày nay có hàng tỷ tham số, những cặp liên hợp giản dị như Beta–Binomial hay Gamma–Poisson vẫn đang chạy trong phần chính của nhiều hệ thống công nghiệp khổng lồ: từ thuật toán *Thompson Sampling* phân bổ quảng cáo theo thời gian thực, hệ thống ước lượng tỷ lệ lỗi vi dịch vụ (microservices) đến các bộ lọc dự báo nhu cầu bán lẻ có hàng triệu mã hàng.
+Dù các mô hình học sâu ngày nay có hàng tỷ tham số, những cặp liên hợp giản dị như Beta–Binomial hay Gamma–Poisson vẫn đang chạy bên trong nhiều hệ thống công nghiệp khổng lồ: từ thuật toán *Thompson Sampling* phân bổ quảng cáo theo thời gian thực, hệ thống ước lượng tỷ lệ lỗi vi dịch vụ (microservices) đến các bộ lọc dự báo nhu cầu bán lẻ có hàng triệu mã hàng.
 
 Bài tổng kết Chương 2 này kết nối các khái niệm chính — prior, likelihood, posterior, liên hợp và xấp xỉ lưới — với cách kỹ sư dữ liệu ứng dụng chúng để ra quyết định nhanh, ổn định và có kiểm soát bất định trong thực tế.
 
