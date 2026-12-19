@@ -120,7 +120,7 @@ Bốn tình huống điển hình dưới đây giúp bạn nhận diện nhanh 
 
 ![Residual distribution: quan sát vs posterior predictive]({{ site.baseurl }}/img/chapter_img/chapter04/chapter04_ppc_residual_distribution.png)
 
-Ở biểu đồ phân tán dữ liệu gốc, bốn kịch bản này có dạng như sau:
+Ở biểu đồ phân tán dữ liệu gốc, bốn trường hợp này có dạng như sau:
 
 ![Scatter plot của mô hình tốt]({{ site.baseurl }}/img/chapter_img/chapter04/chapter04_good_model_scatter.png)
 

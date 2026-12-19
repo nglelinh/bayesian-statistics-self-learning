@@ -55,7 +55,7 @@ Trên toàn bộ 244 quan sát:
 
 Một điểm đáng lưu ý cho bước kiểm tra phía sau: chỉ khoảng 2.9% quan sát có `tip > 6`, nhưng đây lại là vùng phản ánh hành vi đuôi phải (tail behavior) — nơi mô hình tuyến tính Gaussian thường dễ sai lệch:
 
-- **Vì sao tỷ lệ 2.9% vẫn quan trọng?** Các trường hợp ở đuôi phải thường gắn với những giao dịch có giá trị lớn; dù ít gặp, chúng quyết định độ chính xác của dự báo trong các kịch bản rủi ro hoặc doanh thu cao.
+- **Vì sao tỷ lệ 2.9% vẫn quan trọng?** Các trường hợp ở đuôi phải thường gắn với những giao dịch có giá trị lớn; dù ít gặp, chúng quyết định độ chính xác của dự báo trong các trường hợp rủi ro hoặc doanh thu cao.
 - **Vì sao mô hình Gaussian cơ sở dễ lệch ở đuôi?** Mô hình giả định sai số đối xứng và dùng một độ lệch chuẩn nhiễu $$\sigma$$ cố định cho mọi mức hóa đơn. Trong dữ liệu dịch vụ, độ phân tán tiền boa thường tăng theo mức hóa đơn, khiến đuôi phải dày hơn so với dự báo của phân phối Chuẩn đồng phương sai.
 - **Hệ quả nếu bỏ qua vùng đuôi:** mô hình có thể khớp tốt giá trị trung bình nhưng đánh giá thấp xác suất xuất hiện tiền boa cao, khiến khoảng dự đoán ở vùng hóa đơn lớn bị hẹp hơn thực tế.
 - **Cách kiểm tra trong PPC:** bên cạnh trung bình và phương sai, cần bổ sung các thống kê kiểm tra vùng đuôi như:

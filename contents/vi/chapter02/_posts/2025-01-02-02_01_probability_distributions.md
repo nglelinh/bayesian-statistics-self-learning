@@ -248,7 +248,7 @@ Ngay cả khi dữ liệu rất lớn, phân phối vẫn cần thiết để di
 
 ## Tóm tắt
 
-**Phân phối xác suất là ngôn ngữ chính của thống kê Bayes.** Nó cho phép ta biểu diễn đồng thời giá trị hợp lý nhất, mức độ chắc chắn và khả năng xảy ra của các kịch bản cực đoan. Trong Chương 2, bạn cần ghi nhớ ba vai trò: prior là phân phối của niềm tin ban đầu, likelihood mô tả mức độ phù hợp của dữ liệu với từng giả thuyết, còn posterior là phân phối niềm tin sau khi đã cập nhật bằng dữ liệu. Nắm vững vai trò của phân phối sẽ giúp các bài học tiếp theo về likelihood, prior và posterior trở nên dễ tiếp thu hơn nhiều.
+**Phân phối xác suất là ngôn ngữ chính của thống kê Bayes.** Nó cho phép ta biểu diễn đồng thời giá trị hợp lý nhất, mức độ chắc chắn và khả năng xảy ra của các trường hợp cực đoan. Trong Chương 2, bạn cần ghi nhớ ba vai trò: prior là phân phối của niềm tin ban đầu, likelihood mô tả mức độ phù hợp của dữ liệu với từng giả thuyết, còn posterior là phân phối niềm tin sau khi đã cập nhật bằng dữ liệu. Nắm vững vai trò của phân phối sẽ giúp các bài học tiếp theo về likelihood, prior và posterior trở nên dễ tiếp thu hơn nhiều.
 
 > **3 ý cần nhớ.** Phân phối luôn giàu thông tin hơn ước lượng điểm vì nó giữ lại toàn bộ độ bất định; hai phân phối có cùng trung tâm vẫn mang ý nghĩa rất khác nếu độ rộng khác nhau; và trong thống kê Bayes, prior, likelihood và posterior đều là những phân phối đảm nhận các vai trò riêng biệt trong suy luận.
 

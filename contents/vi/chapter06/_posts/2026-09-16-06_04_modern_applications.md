@@ -109,7 +109,7 @@ Một sàn thương mại điện tử dùng GLM hai phần để ước lượn
 
 **Hiểu lầm cần tránh:** Dùng một mô hình hồi quy tuyến tính Gaussian duy nhất cho dữ liệu có 65% giá trị bằng 0 — kết quả vừa dự báo số âm vô nghĩa vừa bỏ sót cơ chế tách biệt giữa "có mua hay không" và "mua bao nhiêu".
 
-**Kiểm tra nhanh:** Nếu ta xét kịch bản thận trọng ở cận dưới 95% của xác suất mua ($$p_{\text{mua}} = 0.25$$), doanh thu kỳ vọng giảm xuống $$0.25 \times 2.4 \times 500 = 300\text{ nghìn VNĐ}$$, kéo ngân sách marketing an toàn xuống $$60\text{ nghìn VNĐ/khách}$$.
+**Kiểm tra nhanh:** Nếu ta xét trường hợp thận trọng ở cận dưới 95% của xác suất mua ($$p_{\text{mua}} = 0.25$$), doanh thu kỳ vọng giảm xuống $$0.25 \times 2.4 \times 500 = 300\text{ nghìn VNĐ}$$, kéo ngân sách marketing an toàn xuống $$60\text{ nghìn VNĐ/khách}$$.
 
 ---
 

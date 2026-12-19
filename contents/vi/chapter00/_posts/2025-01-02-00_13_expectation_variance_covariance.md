@@ -147,9 +147,9 @@ Trong suy diễn Bayesian, trung bình hậu nghiệm (posterior mean) chính l�
 
 ### Ví dụ tính tay làm từng bước: Kiểm chứng công thức Phương sai của Tổng với Hiệp phương sai âm
 
-Xét hai tài sản $$(X, Y)$$ trong 3 kịch bản thị trường có xác suất bằng nhau (mỗi kịch bản $$1/3$$):
+Xét hai tài sản $$(X, Y)$$ trong 3 trường hợp thị trường có xác suất bằng nhau (mỗi trường hợp $$1/3$$):
 
-| Kịch bản | Xác suất | Lợi suất $$X$$ | Lợi suất $$Y$$ | Tổng $$X + Y$$ |
+| Trường hợp | Xác suất | Lợi suất $$X$$ | Lợi suất $$Y$$ | Tổng $$X + Y$$ |
 | :--- | :--- | :--- | :--- | :--- |
 | Tăng mạnh | $$1/3$$ | $$+6$$ | $$-2$$ | $$+4$$ |
 | Đi ngang | $$1/3$$ | $$0$$ | $$0$$ | $$0$$ |
@@ -171,7 +171,7 @@ Xét hai tài sản $$(X, Y)$$ trong 3 kịch bản thị trường có xác su�
 3. **Trong hồi quy Bayes, hệ số chặn $$\alpha$$ và hệ số góc $$\beta$$ thường có hiệp phương sai âm mạnh:** Chuẩn hóa (đưa biến giải thích về trung bình 0) sẽ kéo $$\mathrm{Cov}(\alpha, \beta) \approx 0$$, giúp MCMC chạy mượt hơn hẳn!
 4. **Monte Carlo biến mọi kỳ vọng phức tạp thành trung bình cộng:** Khi có $$S$$ mẫu hậu nghiệm $$\theta^{(s)}$$, $$\mathbb{E}[g(\theta)\mid y] \approx \frac{1}{S}\sum g(\theta^{(s)})$$ hoạt động cho mọi hàm phi tuyến $$g$$!
 
-**Kiểm tra nhanh.** Trong bảng 3 kịch bản ở trên, hãy tính hệ số tương quan chính xác $$\rho(X, Y) = \frac{\mathrm{Cov}(X,Y)}{\sqrt{\mathrm{Var}(X)\mathrm{Var}(Y)}}$$!
+**Kiểm tra nhanh.** Trong bảng 3 trường hợp ở trên, hãy tính hệ số tương quan chính xác $$\rho(X, Y) = \frac{\mathrm{Cov}(X,Y)}{\sqrt{\mathrm{Var}(X)\mathrm{Var}(Y)}}$$!
 
 ---
 

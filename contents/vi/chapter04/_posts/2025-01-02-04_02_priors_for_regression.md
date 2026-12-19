@@ -155,7 +155,7 @@ Trước khi cần đến máy tính mô phỏng hàng nghìn đường thẳng,
    $$\operatorname{Var}(\mu) = \operatorname{Var}(\alpha) + 2^2 \operatorname{Var}(\beta) = 1 + 4\sigma_\beta^2.$$
 3. **So sánh hai lựa chọn tiên nghiệm cho $$\beta$$:**
    - **Lựa chọn A (prior "phẳng" $$\sigma_\beta = 10$$):** $$\operatorname{Var}(\mu) = 1 + 4(100) = 401 \implies \mathrm{SD}(\mu) \approx 20.02$$. Khoảng 95% tiên nghiệm của $$\mu$$ tại $$x_z = 2$$ rộng tới $$[-39.2,\ +39.2]$$ độ lệch chuẩn! Nếu $$y$$ là cân nặng có $$\bar y = 65$$ kg và $$\mathrm{SD}(y) = 10$$ kg, mô hình trước khi thấy dữ liệu đã gán xác suất đáng kể cho những người cao 1m85 nhưng nặng **âm 320 kg** hoặc **dương 450 kg**.
-   - **Lựa chọn B (weakly informative $$\sigma_\beta = 0.5$$):** $$\operatorname{Var}(\mu) = 1 + 4(0.25) = 2 \implies \mathrm{SD}(\mu) = \sqrt{2} \approx 1.414$$. Khoảng 95% tiên nghiệm của $$\mu$$ tại $$x_z = 2$$ là $$[-2.77,\ +2.77]$$ độ lệch chuẩn — tức quanh $$37$$–$$93$$ kg, vừa đủ rộng để dữ liệu quyết định xu hướng, vừa loại trừ các kịch bản vô lý.
+   - **Lựa chọn B (weakly informative $$\sigma_\beta = 0.5$$):** $$\operatorname{Var}(\mu) = 1 + 4(0.25) = 2 \implies \mathrm{SD}(\mu) = \sqrt{2} \approx 1.414$$. Khoảng 95% tiên nghiệm của $$\mu$$ tại $$x_z = 2$$ là $$[-2.77,\ +2.77]$$ độ lệch chuẩn — tức quanh $$37$$–$$93$$ kg, vừa đủ rộng để dữ liệu quyết định xu hướng, vừa loại trừ các trường hợp vô lý.
 4. **Bài học chính:** Một phân phối tiên nghiệm "phẳng" trên không gian tham số thường biến thành một phân phối cực kỳ **điên rồ** trên không gian dự đoán. Luôn kiểm tra bằng phép tính nhẩm phương sai hoặc mô phỏng prior predictive trước khi bấm chạy MCMC.
 
 ### Video ngắn: Chọn Prior cho Hồi quy: Prior Quá rộng vs Chuẩn hóa Dữ liệu
@@ -168,7 +168,7 @@ Video dài khoảng 19 giây (mô phỏng chuyển động liên tục + nhạc 
 
 ## 8. Ví dụ trực quan: chi phí quảng cáo và doanh thu
 
-Giả sử $$x$$ là chi phí quảng cáo và $$y$$ là doanh thu. Nếu phân phối tiên nghiệm của hệ số dốc quá rộng, mô hình sẽ ngầm cho phép kịch bản tăng rất ít ngân sách nhưng doanh thu tăng đột biến phi thực tế, hoặc ngược lại, tăng nhẹ ngân sách nhưng doanh thu sụt giảm nghiêm trọng. Trước khi nhìn vào dữ liệu, kiến thức thực tế đã cho thấy những kịch bản đó không hợp lý, và phân phối tiên nghiệm cần phản ánh điều này.
+Giả sử $$x$$ là chi phí quảng cáo và $$y$$ là doanh thu. Nếu phân phối tiên nghiệm của hệ số dốc quá rộng, mô hình sẽ ngầm cho phép trường hợp tăng rất ít ngân sách nhưng doanh thu tăng đột biến phi thực tế, hoặc ngược lại, tăng nhẹ ngân sách nhưng doanh thu sụt giảm nghiêm trọng. Trước khi nhìn vào dữ liệu, kiến thức thực tế đã cho thấy những trường hợp đó không hợp lý, và phân phối tiên nghiệm cần phản ánh điều này.
 
 ### 8.1. Đọc kết quả kiểm tra dự báo tiên nghiệm bằng con số
 

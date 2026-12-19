@@ -99,8 +99,8 @@ Video dài khoảng 3 phút 4 giây (bản hình ảnh trước, sẽ bổ sung 
 Khi gặp một câu hỏi xác suất khó hoặc nghi ngờ một bộ ước lượng, hãy dùng quy trình mô phỏng 4 bước:
 
 1. **Cố định "chân lý ẩn" (Ground truth):** Tự chọn giá trị tham số thật biết trước (ví dụ $$\theta_{\text{true}} = 0.30$$) để có mốc đối chiếu tuyệt đối.
-2. **Sinh $$M$$ tập dữ liệu giả lập:** Dùng bộ sinh số ngẫu nhiên (cố định `seed` để tái lập) tạo ra $$M$$ kịch bản độc lập theo đúng giả định mô hình.
-3. **Áp dụng đúng quy trình suy diễn lên từng kịch bản:** Tính thống kê quan tâm (trung bình mẫu, khoảng tin cậy, xác suất sự kiện).
+2. **Sinh $$M$$ tập dữ liệu giả lập:** Dùng bộ sinh số ngẫu nhiên (cố định `seed` để tái lập) tạo ra $$M$$ trường hợp độc lập theo đúng giả định mô hình.
+3. **Áp dụng đúng quy trình suy diễn lên từng trường hợp:** Tính thống kê quan tâm (trung bình mẫu, khoảng tin cậy, xác suất sự kiện).
 4. **Đo sai số Monte Carlo:** Kiểm tra $$\mathrm{MCSE} = \sqrt{\hat p(1-\hat p)/M}$$ để chắc chắn số lần mô phỏng $$M$$ đủ lớn nhằm kết luận đáng tin cậy.
 
 ### Ví dụ tính toán làm từng bước: Đo độ chính xác ước lượng xác suất bằng Monte Carlo

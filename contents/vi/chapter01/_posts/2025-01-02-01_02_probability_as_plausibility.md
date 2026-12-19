@@ -164,11 +164,11 @@ Nhiều người nghĩ tính nhất quán xác suất chỉ là lý thuyết su�
 1. **Liên hệ niềm tin với giá cược công bằng:** Nếu bạn tin biến cố $$A$$ có độ hợp lý $$q$$, bạn sẵn sàng mua/bán một vé trả $$100\text{ nghìn}$$ khi $$A$$ xảy ra với giá $$100q\text{ nghìn}$$.
 2. **Giả sử niềm tin bị bất nhất:** Bạn gán xác suất đội X thắng là $$0.60$$ và đội X không thắng là $$0.50$$ — tổng bằng $$1.10 > 1$$ (vi phạm tiên đề chuẩn hóa).
 3. **Đối thủ thiết lập bộ kèo Dutch Book:** Đối thủ bán cho bạn cả hai vé (một vé "đội X thắng" giá $$60\text{ nghìn}$$, một vé "đội X không thắng" giá $$50\text{ nghìn}$$).
-4. **Kiểm tra mọi kịch bản thực tế:** Tổng tiền bạn bỏ ra là $$110\text{ nghìn}$$, nhưng dù kết quả trận đấu thế nào bạn cũng chỉ thắng đúng một vé và nhận lại $$100\text{ nghìn}$$ — lỗ chắc chắn $$10\text{ nghìn}$$!
+4. **Kiểm tra mọi trường hợp thực tế:** Tổng tiền bạn bỏ ra là $$110\text{ nghìn}$$, nhưng dù kết quả trận đấu thế nào bạn cũng chỉ thắng đúng một vé và nhận lại $$100\text{ nghìn}$$ — lỗ chắc chắn $$10\text{ nghìn}$$!
 
 ### Ví dụ tính toán làm từng bước: Bảng kết quả của một Dutch Book
 
-| Kịch bản thực tế | Tiền bạn bỏ ra mua 2 vé | Tiền nhận về từ vé thắng | Lãi / Lỗ ròng của bạn |
+| Trường hợp thực tế | Tiền bạn bỏ ra mua 2 vé | Tiền nhận về từ vé thắng | Lãi / Lỗ ròng của bạn |
 | --- | --- | --- | --- |
 | Đội X thắng ($$A$$) | $$60 + 50 = 110\text{ nghìn}$$ | $$100\text{ nghìn}$$ | $$-10\text{ nghìn}$$ |
 | Đội X không thắng ($$A^c$$) | $$60 + 50 = 110\text{ nghìn}$$ | $$100\text{ nghìn}$$ | $$-10\text{ nghìn}$$ |

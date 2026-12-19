@@ -75,7 +75,7 @@ $$
 0.58\times 52 + 0.42\times 56 = 53.68.
 $$
 
-Giá trị này phản ánh đồng thời tín hiệu từ cả hai mô hình lẫn độ bất định cấu trúc giữa chúng, thay vì cưỡng ép chọn 52 hoặc 56 như hai kịch bản loại trừ nhau.
+Giá trị này phản ánh đồng thời tín hiệu từ cả hai mô hình lẫn độ bất định cấu trúc giữa chúng, thay vì cưỡng ép chọn 52 hoặc 56 như hai trường hợp loại trừ nhau.
 
 ![Selection vs Stacking predictive distributions]({{ site.baseurl }}/img/chapter_img/chapter08/chapter08_selection_vs_stacking.png)
 
@@ -93,7 +93,7 @@ Thay đổi tiên nghiệm $$\text{Beta}(c, c)$$ của $$M_1$$ và quan sát $$B
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ch08-03a-stacking-vs-selection.mp4"></video>
 </div>
 
-Video dài khoảng 16 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): biến đổi phân phối dự báo từ chọn cứng 100% Mô hình 1 sang trộn 65% M₁ + 35% M₂ để bao trọn cả hai kịch bản hợp lý.
+Video dài khoảng 16 giây (mô phỏng chuyển động liên tục + nhạc nền nhẹ nhàng): biến đổi phân phối dự báo từ chọn cứng 100% Mô hình 1 sang trộn 65% M₁ + 35% M₂ để bao trọn cả hai trường hợp hợp lý.
 
 ## 4. Chiến lược C — Mở rộng mô hình (Model Expansion)
 
