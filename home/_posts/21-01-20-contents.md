@@ -5,7 +5,7 @@ chapter: home
 order: 2
 ---
 
-# Tổng quan 13 chương (85 bài học)
+## Tổng quan 13 chương (85 bài học)
 
 Khóa học bao quát từ xác suất nền tảng, MCMC, mô hình hồi quy và suy luận nhân quả đến mô hình phân cấp và học máy Bayes.
 

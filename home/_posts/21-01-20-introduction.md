@@ -63,9 +63,9 @@ Lấy cảm hứng từ lối dẫn dắt sâu sắc của giáo trình *Statist
 - **Giải tích hàm trên Không gian Hilbert nhân tái tạo (*Gaussian Processes & RKHS*):** Ở Chương 10, Quá trình Gaussian nâng tiên nghiệm Bayes từ vector tham số hữu hạn chiều lên **không gian hàm vô hạn chiều** thông qua hàm nhân hiệp phương sai nửa xác định dương (Định lý Mercer).
 
 ### Liên thông trực tiếp trong hệ sinh thái khóa học
-- **[Xác suất và Thống kê tính toán](https://nglelinh.github.io/probability-and-statistics-self-learning/):** Đối chiếu trực tiếp hai trường phái Tần suất (*Frequentist*) và *Bayesian* — giúp bạn hiểu rõ khi nào MLE trùng với ước lượng MAP (tiên nghiệm đều), và khi nào tiên nghiệm chính quy hóa vượt trội hoàn toàn trên mẫu nhỏ hoặc mô hình phân cấp.
-- **[Giải tích 1 và 2](https://nglelinh.github.io/calculus-self-learning/) & [Đại số tuyến tính](https://nglelinh.github.io/linear-algebra-self-learning/):** Cung cấp tích phân nhiều chiều, định thức Jacobian khi đổi biến tham số (như biến đổi log/logit để HMC chạy trên $$\mathbb{R}^d$$ không bị chặn) và phân rã Cholesky cho ma trận hiệp phương sai của Quá trình Gaussian.
-- **[Tối ưu hóa](https://nglelinh.github.io/optimization-for-data-science-self-learning/) & [Học sâu](https://nglelinh.github.io/deep-learning-self-learning/):** Nối sang xấp xỉ Laplace (dùng Hessian tại cực đại MAP), Vi phân tự động (*AutoDiff* bên dưới PyMC/JAX để tính gradient cho HMC) và Tối ưu hóa Bayes cho siêu tham số mô hình học sâu.
+- **[Xác suất và Thống kê tính toán](https://probability-and-statistics-self-learning.pages.dev/):** Đối chiếu trực tiếp hai trường phái Tần suất (*Frequentist*) và *Bayesian* — giúp bạn hiểu rõ khi nào MLE trùng với ước lượng MAP (tiên nghiệm đều), và khi nào tiên nghiệm chính quy hóa vượt trội hoàn toàn trên mẫu nhỏ hoặc mô hình phân cấp.
+- **[Giải tích 1 và 2](https://calculus-self-learning.pages.dev/) & [Đại số tuyến tính](https://linear-algebra-self-learning.pages.dev/):** Cung cấp tích phân nhiều chiều, định thức Jacobian khi đổi biến tham số (như biến đổi log/logit để HMC chạy trên $$\mathbb{R}^d$$ không bị chặn) và phân rã Cholesky cho ma trận hiệp phương sai của Quá trình Gaussian.
+- **[Tối ưu hóa](https://optimization-for-data-science-self-learning.pages.dev/) & [Học sâu](https://deep-learning-self-learning.pages.dev/):** Nối sang xấp xỉ Laplace (dùng Hessian tại cực đại MAP), Vi phân tự động (*AutoDiff* bên dưới PyMC/JAX để tính gradient cho HMC) và Tối ưu hóa Bayes cho siêu tham số mô hình học sâu.
 
 ---
 
